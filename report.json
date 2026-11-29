@@ -1,25 +1,41 @@
 {
-  "generated": "2026-11-28T15:27:45Z",
+  "generated": "2026-11-29T15:29:22Z",
   "publish": true,
   "companies": 369,
-  "jobs": 33203,
+  "jobs": 33178,
   "before": {
-    "greenhouse": 12972,
+    "greenhouse": 12984,
     "workable": 9,
-    "lever": 1964,
-    "ashby": 3653,
-    "moka": 14599
+    "lever": 1969,
+    "ashby": 3649,
+    "moka": 14557
   },
   "after": {
-    "greenhouse": 12984,
-    "ashby": 3649,
-    "lever": 1969,
-    "moka": 14592,
+    "greenhouse": 12988,
+    "ashby": 3647,
+    "lever": 1974,
+    "moka": 14560,
     "workable": 9
   },
   "dropped": [],
-  "hidden": [],
+  "hidden": [
+    {
+      "ats": "moka",
+      "board": "eyugame",
+      "slug": "eyugame"
+    }
+  ],
   "stale": [
+    {
+      "ats": "lever",
+      "board": "arootah",
+      "slug": "arootah"
+    },
+    {
+      "ats": "lever",
+      "board": "bpmcpa",
+      "slug": "bpm-llp"
+    },
     {
       "ats": "moka",
       "board": "eyugame",
