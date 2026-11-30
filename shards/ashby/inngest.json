@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-11-29T15:29:22Z",
+  "checked_at": "2026-11-30T19:04:32Z",
   "failed_at": null,
-  "etag": "W/\"job-board:26a1e1e879bc49bdb79b6cfaf0dc3b3592e3132eb2bca0322d5d546c771cbb74\"",
+  "etag": "W/\"job-board:7688ed47dd4769793bc1c71bc13137b44fd20d8289d6fc9ece9b08a8924b2d71\"",
   "jobs": [
     {
       "id": "33b9f4ae-3be8-4a00-8548-8a00c276fd88",
@@ -20,7 +20,25 @@
       "source_url": "https://jobs.ashbyhq.com/inngest/33b9f4ae-3be8-4a00-8548-8a00c276fd88",
       "apply_url": "https://jobs.ashbyhq.com/inngest/33b9f4ae-3be8-4a00-8548-8a00c276fd88/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-11-29T15:29:22Z"
+      "last_checked": "2026-11-30T19:04:32Z"
+    },
+    {
+      "id": "37d1d560-465b-40eb-8add-493894ab268d",
+      "title": "Systems Engineer - Distributed Systems (Golang)",
+      "company": "Inngest",
+      "location": "US/San Francisco",
+      "remote": "hybrid",
+      "department": "Engineering",
+      "employment_type": "FULL_TIME",
+      "salary_text": "$170K - $245K",
+      "salary_source": "ashby",
+      "posted": "2026-11-30",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/inngest/37d1d560-465b-40eb-8add-493894ab268d",
+      "apply_url": "https://jobs.ashbyhq.com/inngest/37d1d560-465b-40eb-8add-493894ab268d/application",
+      "first_seen": "2026-11-30T19:04:32Z",
+      "last_checked": "2026-11-30T19:04:32Z"
     }
   ],
   "ats": "ashby",

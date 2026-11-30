@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-11-29T15:29:22Z",
+  "checked_at": "2026-11-30T19:04:32Z",
   "failed_at": null,
-  "etag": "W/\"4c673d2bb6bd13616464232ae774cba6\"",
+  "etag": "W/\"747c98843fbaa9405291b1712e4ab718\"",
   "jobs": [
     {
       "id": "8213368",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/wooga/jobs/8213368",
       "apply_url": "https://job-boards.greenhouse.io/wooga/jobs/8213368",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-29T15:29:22Z"
+      "last_checked": "2026-11-30T19:04:32Z"
     },
     {
       "id": "8213462",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-24",
-      "updated": "2026-11-17",
+      "updated": "2026-11-29",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/wooga/jobs/8213462",
       "apply_url": "https://job-boards.greenhouse.io/wooga/jobs/8213462",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-29T15:29:22Z"
+      "last_checked": "2026-11-30T19:04:32Z"
     },
     {
       "id": "8305649",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/wooga/jobs/8305649",
       "apply_url": "https://job-boards.greenhouse.io/wooga/jobs/8305649",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-29T15:29:22Z"
+      "last_checked": "2026-11-30T19:04:32Z"
     }
   ],
   "ats": "greenhouse",

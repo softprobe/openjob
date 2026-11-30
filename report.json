@@ -1,20 +1,20 @@
 {
-  "generated": "2026-11-29T15:29:22Z",
+  "generated": "2026-11-30T19:04:32Z",
   "publish": true,
   "companies": 369,
-  "jobs": 33178,
+  "jobs": 33081,
   "before": {
-    "greenhouse": 12984,
+    "greenhouse": 12988,
     "workable": 9,
-    "lever": 1969,
-    "ashby": 3649,
-    "moka": 14557
+    "lever": 1974,
+    "ashby": 3647,
+    "moka": 14560
   },
   "after": {
-    "greenhouse": 12988,
-    "ashby": 3647,
-    "lever": 1974,
-    "moka": 14560,
+    "greenhouse": 12900,
+    "ashby": 3630,
+    "lever": 1963,
+    "moka": 14579,
     "workable": 9
   },
   "dropped": [],
@@ -28,13 +28,8 @@
   "stale": [
     {
       "ats": "lever",
-      "board": "arootah",
-      "slug": "arootah"
-    },
-    {
-      "ats": "lever",
-      "board": "bpmcpa",
-      "slug": "bpm-llp"
+      "board": "brevo",
+      "slug": "brevo"
     },
     {
       "ats": "moka",

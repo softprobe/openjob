@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-11-29T15:29:22Z",
+  "checked_at": "2026-11-30T19:04:32Z",
   "failed_at": null,
-  "etag": "W/\"17cf-I4Vsh5Nof6U3nr6mCFU9uw\"",
+  "etag": "W/\"17cf-Wcs5OXtahsZzdD4Uy1TxqA\"",
   "jobs": [
     {
       "id": "2641bac7-6432-4764-b40a-305577f3a3f6",
@@ -15,12 +15,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-28",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://app.mokahr.com/social-recruitment/manbang/46269#/job/2641bac7-6432-4764-b40a-305577f3a3f6",
       "apply_url": "https://app.mokahr.com/apply/manbang/46269#/job/2641bac7-6432-4764-b40a-305577f3a3f6/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-11-29T15:29:22Z"
+      "last_checked": "2026-11-30T19:04:32Z"
     },
     {
       "id": "7f855d1b-1868-417f-9301-513c6e791a07",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-28",
-      "updated": "2026-11-29",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://app.mokahr.com/social-recruitment/manbang/46269#/job/7f855d1b-1868-417f-9301-513c6e791a07",
       "apply_url": "https://app.mokahr.com/apply/manbang/46269#/job/7f855d1b-1868-417f-9301-513c6e791a07/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-11-29T15:29:22Z"
+      "last_checked": "2026-11-30T19:04:32Z"
     }
   ],
   "ats": "moka",

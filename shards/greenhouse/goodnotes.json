@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-11-29T15:29:22Z",
+  "checked_at": "2026-11-30T19:04:32Z",
   "failed_at": null,
-  "etag": "W/\"e3a202ae88bec100e4ce8250bd3b8aab\"",
+  "etag": "W/\"98538076acbf8ac206d4ca4fd3c61e6c\"",
   "jobs": [
     {
       "id": "6216615004",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6216615004",
       "apply_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6216615004",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-11-29T15:29:22Z"
+      "last_checked": "2026-11-30T19:04:32Z"
     },
     {
       "id": "6229304004",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-20",
-      "updated": "2026-10-22",
+      "updated": "2026-11-29",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6229304004",
       "apply_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6229304004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-29T15:29:22Z"
+      "last_checked": "2026-11-30T19:04:32Z"
     },
     {
       "id": "6234324004",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6234324004",
       "apply_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6234324004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-29T15:29:22Z"
+      "last_checked": "2026-11-30T19:04:32Z"
     },
     {
       "id": "6234388004",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6234388004",
       "apply_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6234388004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-29T15:29:22Z"
+      "last_checked": "2026-11-30T19:04:32Z"
     }
   ],
   "ats": "greenhouse",
