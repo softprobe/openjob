@@ -29,7 +29,7 @@ The work is end to end: from the data model and the API to the interface someone
 ## The role
 
 - Take projects from problem to production and own the technical approach for major features front to back.
-- Build interfaces people trust with dense, real-world data: planning views, dashboards, and reports.
+- Build interfaces people trust with dense, real-world data — planning views, dashboards, and reports.
 - Design the data and API layer those views depend on, and own performance as a feature, end to end.
 - Write code others can work in, with sensible components and services and real test coverage where it earns its keep.
 - Shape solutions with product and design, prototype early, and stay close to users and evidence.
