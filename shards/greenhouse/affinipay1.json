@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-11-30T19:04:32Z",
+  "checked_at": "2026-12-02T02:16:13Z",
   "failed_at": null,
-  "etag": "W/\"72113f063560342fe5171bc98159f9d7\"",
+  "etag": "W/\"d9cb87265f5fa41736d15bcd387b3308\"",
   "jobs": [
     {
       "id": "4000172006",
@@ -20,7 +20,7 @@
       "source_url": "https://www.8am.com/openings/?gh_jid=4000172006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4000172006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4594626006",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2025-08-19",
-      "updated": "2026-11-11",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4594626006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4594626006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4657335006",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-02-24",
-      "updated": "2026-11-16",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4657335006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4657335006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4663439006",
@@ -69,12 +69,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-16",
-      "updated": "2026-10-21",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4663439006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4663439006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4663446006",
@@ -87,12 +87,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-16",
-      "updated": "2026-10-21",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4663446006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4663446006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4663749006",
@@ -105,12 +105,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-16",
-      "updated": "2026-10-21",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4663749006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4663749006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4663896006",
@@ -123,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-23",
-      "updated": "2026-11-18",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4663896006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4663896006",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4665129006",
@@ -141,12 +141,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-19",
-      "updated": "2026-11-05",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4665129006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4665129006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4669789006",
@@ -159,12 +159,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-04-07",
-      "updated": "2026-10-21",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4669789006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4669789006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4670709006",
@@ -177,12 +177,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-04-06",
-      "updated": "2026-10-21",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4670709006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4670709006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4678802006",
@@ -195,12 +195,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-05-04",
-      "updated": "2026-10-21",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4678802006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4678802006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4699344006",
@@ -213,12 +213,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-27",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4699344006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4699344006",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4706661006",
@@ -231,12 +231,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-19",
-      "updated": "2026-10-21",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4706661006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4706661006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4709303006",
@@ -249,12 +249,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-04",
-      "updated": "2026-10-23",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4709303006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4709303006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4709310006",
@@ -267,12 +267,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-28",
-      "updated": "2026-11-10",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4709310006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4709310006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4714925006",
@@ -285,12 +285,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-20",
-      "updated": "2026-10-22",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4714925006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4714925006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4715688006",
@@ -303,66 +303,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-23",
-      "updated": "2026-10-19",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4715688006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4715688006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
-    },
-    {
-      "id": "4716628006",
-      "title": "Staff Accountant",
-      "company": "8am",
-      "location": "Austin, TX",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-25",
-      "updated": "2026-11-16",
-      "deadline": "",
-      "source_url": "https://www.8am.com/openings/?gh_jid=4716628006",
-      "apply_url": "https://www.8am.com/openings/?gh_jid=4716628006",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-11-30T19:04:32Z"
-    },
-    {
-      "id": "4716643006",
-      "title": "Staff Accountant",
-      "company": "8am",
-      "location": "Remote - Colombia",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-25",
-      "updated": "2026-11-16",
-      "deadline": "",
-      "source_url": "https://www.8am.com/openings/?gh_jid=4716643006",
-      "apply_url": "https://www.8am.com/openings/?gh_jid=4716643006",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-11-30T19:04:32Z"
-    },
-    {
-      "id": "4719548006",
-      "title": "Business Operations Manager, Partnerships",
-      "company": "8am",
-      "location": "Remote - US",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-06",
-      "updated": "2026-10-06",
-      "deadline": "",
-      "source_url": "https://www.8am.com/openings/?gh_jid=4719548006",
-      "apply_url": "https://www.8am.com/openings/?gh_jid=4719548006",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4723801006",
@@ -375,12 +321,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-21",
-      "updated": "2026-10-22",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4723801006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4723801006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4724462006",
@@ -393,12 +339,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-23",
-      "updated": "2026-10-23",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4724462006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4724462006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4726199006",
@@ -411,12 +357,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-30",
-      "updated": "2026-10-30",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4726199006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4726199006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4726547006",
@@ -429,12 +375,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-02",
-      "updated": "2026-11-02",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4726547006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4726547006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4726880006",
@@ -447,12 +393,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-03",
-      "updated": "2026-11-10",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4726880006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4726880006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4726885006",
@@ -465,12 +411,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-03",
-      "updated": "2026-11-10",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4726885006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4726885006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4727934006",
@@ -483,12 +429,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-06",
-      "updated": "2026-11-10",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4727934006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4727934006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4729069006",
@@ -501,12 +447,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-12",
-      "updated": "2026-11-13",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4729069006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4729069006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4729551006",
@@ -519,12 +465,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-13",
-      "updated": "2026-11-16",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4729551006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4729551006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4729866006",
@@ -537,12 +483,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-16",
-      "updated": "2026-11-16",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4729866006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4729866006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4730277006",
@@ -555,12 +501,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4730277006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4730277006",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4730314006",
@@ -573,16 +519,16 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-11-24",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://www.8am.com/openings/?gh_jid=4730314006",
       "apply_url": "https://www.8am.com/openings/?gh_jid=4730314006",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
-      "id": "4730796006",
-      "title": "Enablement Program Manager - Learning Strategy, Design & Effectiveness",
+      "id": "4732904006",
+      "title": "Customer Onboarding Manager",
       "company": "8am",
       "location": "Remote - US",
       "remote": "remote",
@@ -590,31 +536,31 @@
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-11-18",
-      "updated": "2026-11-19",
+      "posted": "2026-12-01",
+      "updated": "2026-12-01",
       "deadline": "",
-      "source_url": "https://www.8am.com/openings/?gh_jid=4730796006",
-      "apply_url": "https://www.8am.com/openings/?gh_jid=4730796006",
-      "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "source_url": "https://www.8am.com/openings/?gh_jid=4732904006",
+      "apply_url": "https://www.8am.com/openings/?gh_jid=4732904006",
+      "first_seen": "2026-12-02T02:16:13Z",
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
-      "id": "4730798006",
-      "title": "Sales Training Facilitator",
+      "id": "4732908006",
+      "title": "Customer Onboarding Manager",
       "company": "8am",
-      "location": "Austin TX",
-      "remote": "unspecified",
+      "location": "Remote - Colombia",
+      "remote": "remote",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-11-18",
-      "updated": "2026-11-19",
+      "posted": "2026-12-01",
+      "updated": "2026-12-01",
       "deadline": "",
-      "source_url": "https://www.8am.com/openings/?gh_jid=4730798006",
-      "apply_url": "https://www.8am.com/openings/?gh_jid=4730798006",
-      "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "source_url": "https://www.8am.com/openings/?gh_jid=4732908006",
+      "apply_url": "https://www.8am.com/openings/?gh_jid=4732908006",
+      "first_seen": "2026-12-02T02:16:13Z",
+      "last_checked": "2026-12-02T02:16:13Z"
     }
   ],
   "ats": "greenhouse",

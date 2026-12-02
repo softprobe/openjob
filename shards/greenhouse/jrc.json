@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-11-30T19:04:32Z",
+  "checked_at": "2026-12-02T02:16:13Z",
   "failed_at": null,
-  "etag": "W/\"cea03441e0b186bbe5ec86f29ff11a4d\"",
+  "etag": "W/\"63812bfd90a0591f95ac7a1a139b4a14\"",
   "jobs": [
     {
       "id": "4424272009",
@@ -15,18 +15,18 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-23",
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4424272009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4424272009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4436503009",
       "title": "Flight Systems Engineer",
       "company": "JRC Careers",
-      "location": "Washington, United States",
+      "location": "District of Columbia, United States",
       "remote": "unspecified",
       "department": "",
       "employment_type": "FULL_TIME",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4436503009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4436503009",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4465461009",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-23",
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4465461009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4465461009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4465466009",
@@ -69,12 +69,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-28",
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4465466009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4465466009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4474187009",
@@ -87,12 +87,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4474187009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4474187009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4475905009",
@@ -105,12 +105,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-02",
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4475905009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4475905009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4485922009",
@@ -123,30 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-09",
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4485922009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4485922009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
-    },
-    {
-      "id": "4485964009",
-      "title": "Logistics Analyst",
-      "company": "JRC Careers",
-      "location": "Kings Bay, Georgia, United States",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-12",
-      "updated": "2026-11-18",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4485964009",
-      "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4485964009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4488565009",
@@ -159,12 +141,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4488565009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4488565009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4488594009",
@@ -177,12 +159,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4488594009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4488594009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4506477009",
@@ -195,12 +177,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-13",
-      "updated": "2026-11-18",
+      "updated": "2026-12-01",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4506477009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4506477009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4512159009",
@@ -213,12 +195,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4512159009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4512159009",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4512199009",
@@ -231,12 +213,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4512199009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4512199009",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4512282009",
@@ -249,12 +231,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4512282009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4512282009",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4513768009",
@@ -267,12 +249,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-19",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4513768009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4513768009",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4518218009",
@@ -285,12 +267,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-23",
-      "updated": "2026-11-23",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4518218009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4518218009",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4519311009",
@@ -303,12 +285,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-23",
-      "updated": "2026-11-23",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4519311009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4519311009",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4520560009",
@@ -321,12 +303,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-24",
-      "updated": "2026-11-24",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4520560009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4520560009",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4520597009",
@@ -339,12 +321,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4520597009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4520597009",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4520616009",
@@ -357,12 +339,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-24",
-      "updated": "2026-11-24",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4520616009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4520616009",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
     },
     {
       "id": "4522487009",
@@ -375,12 +357,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-11-30",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4522487009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4522487009",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-11-30T19:04:32Z"
+      "last_checked": "2026-12-02T02:16:13Z"
+    },
+    {
+      "id": "4526563009",
+      "title": "Senior Systems Engineer – Ground-based Midcourse Defense (GMD)",
+      "company": "JRC Careers",
+      "location": "Huntsville, Alabama, United States",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-11-30",
+      "updated": "2026-11-30",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4526563009",
+      "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4526563009",
+      "first_seen": "2026-12-02T02:16:13Z",
+      "last_checked": "2026-12-02T02:16:13Z"
     }
   ],
   "ats": "greenhouse",
