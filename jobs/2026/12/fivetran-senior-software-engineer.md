@@ -8,7 +8,7 @@ location: "Oakland, California, United States"
 remote: remote
 languages: [en]
 tags: [orchestration, python, rust, distributed-systems]
-apply: https://www.fivetran.com/careers/job?gh_jid=8007249003
+apply: https://www.fivetran.com/careers
 salary:
   min: 174915
   max: 209906.5
