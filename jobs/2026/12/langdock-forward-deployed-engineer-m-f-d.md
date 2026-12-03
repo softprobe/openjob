@@ -8,7 +8,7 @@ location: "Berlin"
 remote: false
 employment_type: FULL_TIME
 languages: [en]
-tags: [forward-deployed-engineering, ai-agents, solutions-engineering]
+tags: [forward-deployed, ai-agents, solutions-engineering]
 apply: https://jobs.ashbyhq.com/langdock/e27922a1-5484-410e-ada9-1d4f744b4ad6
 compensation: "€100,000–€150,000 per year"
 posted: 2026-12-03
