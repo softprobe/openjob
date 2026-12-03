@@ -15,7 +15,7 @@ posted: 2026-12-03
 posted_by: zwobill
 ---
 
-Langdock is hiring a Forward Deployed Engineer to take its most valuable customer AI use cases from idea to production. The role is on-site in Berlin.
+Langdock is hiring a Forward Deployed Engineer to take its most valuable customer AI use cases from idea to production, working directly with customers to ship them. The role is on-site in Berlin.
 
 ## How to apply
 
