@@ -2,7 +2,7 @@
 # so a pull request cannot rewrite the checker that decides to merge it.
 # The head tree is data only: do not pip-install it and do not run its scripts.
 # A fork's commit is not on a branch of this repository. actions/checkout refuses
-# that commit in a pull_request_target job. Fetch refs/pull/<n>/head from this
+# that commit in a pull_request_target job. Fetch refs/pull/<n>/merge from this
 # repository over HTTPS, with no token, and do not run the checker if that fetch fails.
 #
 # A pull request merges on its own when every changed path is a post file under
@@ -44,6 +44,7 @@ jobs:
         env:
           PR_NUMBER: ${{ github.event.pull_request.number }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
           GIT_TERMINAL_PROMPT: "0"
         run: |
           set -euo pipefail
@@ -56,14 +57,15 @@ jobs:
           trap cleanup EXIT
           git init -b main head
           git -C head remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
-          # No token. This ref is this repository's copy of the head commit,
-          # for a branch in this repository and for a fork.
+          # Validate the merge result so base changes are not mistaken for PR deletions.
+          # The synthetic merge must correspond to both event commits.
           git -C head -c credential.helper= -c http.extraheader= \
-            fetch --depth=1 origin "refs/pull/${PR_NUMBER}/head"
+            fetch --depth=2 origin "refs/pull/${PR_NUMBER}/merge"
           git -C head checkout --detach FETCH_HEAD
-          got="$(git -C head rev-parse HEAD)"
-          if [ "$got" != "$HEAD_SHA" ]; then
-            echo "Fetched ${got}, which is not the pull request head ${HEAD_SHA}." >&2
+          base_parent="$(git -C head rev-parse HEAD^1)"
+          head_parent="$(git -C head rev-parse HEAD^2)"
+          if [ "$base_parent" != "$BASE_SHA" ] || [ "$head_parent" != "$HEAD_SHA" ]; then
+            echo "The merge ref does not match the pull request base and head." >&2
             exit 1
           fi
           rm -rf head/.git

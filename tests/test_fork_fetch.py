@@ -20,7 +20,7 @@ WORKFLOW = ROOT / ".github" / "workflows" / "automerge.yml"
 class WorkflowTests(unittest.TestCase):
     def test_trusted_validate_fetches_the_pull_ref_without_a_token(self) -> None:
         text = WORKFLOW.read_text(encoding="utf-8")
-        self.assertIn('fetch --depth=1 origin "refs/pull/${PR_NUMBER}/head"', text)
+        self.assertIn('fetch --depth=2 origin "refs/pull/${PR_NUMBER}/merge"', text)
         self.assertIn("-c credential.helper=", text)
         self.assertNotIn("allow-unsafe-pr-checkout", text)
         self.assertIn("steps.head.outcome == 'success'", text)
