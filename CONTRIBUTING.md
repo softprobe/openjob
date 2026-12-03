@@ -8,7 +8,7 @@ English is the normative set of rules. A short Chinese walkthrough is at the bot
 
 ## Reviews
 
-A content pull request adds one new Markdown file, or edits or removes a Markdown file, under `jobs/`, `talents/`, or `companies/`. `validate` runs the unit tests and `python -m validator check-pr`. When that check succeeds for the same head commit, `automerge` squash-merges the pull request and comments with each permalink. Posts are not reviewed by hand.
+A content pull request adds one new Markdown file, or edits or removes a Markdown file, under `jobs/`, `talents/`, or `companies/`. The trusted auto-merge workflow runs unit tests and `python -m validator check-pr` from the base branch against the pull request head. When the checks accept an eligible post, it squash-merges that exact head commit and comments with each permalink. New company pages require domain verification or maintainer review.
 
 A pull request that also changes code, the site, docs, schemas, or workflows does not auto-merge. It needs approval from `@softprobe/openjob-maintainers`. The bot comment names the files outside the post folders. `@zwobill` remains a maintainer in the checker.
 
@@ -185,25 +185,11 @@ On a pull request the `validate` workflow runs the unit tests and `python -m val
 
 If the pull request also edits workflows, docs, or the site, the post checks can still pass, but auto-merge stays off. The bot comment says the Softprobe team (`@softprobe/openjob-maintainers`) has to approve it. `@zwobill` remains a maintainer in the checker.
 
-After this workflow file is on `main`, `.github/workflows/automerge.yml` repeats the check from the base branch (so a pull request cannot swap in a weaker checker). A pull request that only changes post files squash-merges itself when that trusted check accepts every file and the `validate` check succeeded for the same head commit. The workflow then comments with the permalink and the share links for each added or edited post. A deletion has no permalink to share, so that comment is skipped.
+The auto-merge workflow runs unit tests and checks the pull request with code from the base branch. It fetches the exact pull request head as data, checks ownership and post rules, and squash-merges eligible posts pinned to that head SHA. This trusted check runs for fork submissions without requiring approval to run untrusted pull request code. The separate Validate workflow provides feedback but is not required for auto-merge. GitHub branch protection must allow the trusted workflow to merge.
 
-Posts are not reviewed by hand. The checker is the gate. If `validate` fails, is still running when the wait ends, is missing, or belongs to a different commit, auto-merge comments and leaves the pull request open. Push a fix and both checks run again. Edits to workflows, the checker, the site, or the docs are not auto-merged; the Softprobe team merges those.
+New company pages require domain verification or maintainer review. Changes outside post folders also require maintainer review. After a successful merge the workflow dispatches the board publication and posts the permalink and share links for additions and edits.
 
-Pull requests #2 and #3 merged while `validate` was red, because auto-merge did not look at that check and branch protection was off. The merge job now waits for the `validate` check on the pull request head SHA and runs `python -m validator merge-gate` before it calls the merge API. The squash is pinned to that SHA. The gate exits 0 only when the conclusion is `success` and the check SHA is that head SHA. Any other conclusion, a missing check, or a different SHA exits 1, the job comments, and the squash step does not run.
-
-`tests/test_gate.py` is the automated proof. The same command is the manual check:
-
-```bash
-python -m validator merge-gate \
-  --automerge true \
-  --validate-conclusion failure \
-  --validate-sha aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa \
-  --head-sha aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
-```
-
-That exits 1 and prints the “left this pull request open” comment. Repeat it with `--validate-conclusion success` and the same SHA twice: it exits 0. A green Validate on a different SHA still exits 1. In the workflow, exit 0 is what allows the squash; exit 1 stops the job first.
-
-The expiry workflow opens its own pull request as `github-actions[bot]`. Pull requests created with `GITHUB_TOKEN` do not trigger other workflows, so that pull request will not receive the `validate` check. Merge it by hand, or allow the Actions bot to bypass branch protection. The bot may only delete posts that are already expired.
+The expiry workflow opens its own pull request with `GITHUB_TOKEN`, which does not trigger other workflows. Merge that pull request by hand or use an authorized automation identity to trigger validation. The bot may only delete posts that are already expired.
 
 ## Share your post
 
