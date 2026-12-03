@@ -19,7 +19,7 @@ languages: [en]
 
 tags: ["enterprise-ai", "ai-agents", "search", "saas"]
 
-apply: https://job-boards.greenhouse.io/gleanwork/jobs/4006734005
+apply: https://www.glean.com/careers
 
 posted: 2026-12-03
 
