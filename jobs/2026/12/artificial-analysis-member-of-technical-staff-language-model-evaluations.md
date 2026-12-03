@@ -5,7 +5,7 @@ company: artificial-analysis
 company_name: Artificial Analysis
 role_slug: member-of-technical-staff-language-model-evaluations
 location: "San Francisco, CA, US"
-remote: on-site
+remote: onsite
 employment_type: FULL_TIME
 languages: [en]
 tags: ["llm-evaluations", "benchmarks", "python", "research"]
