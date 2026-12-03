@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-02T02:16:13Z",
+  "checked_at": "2026-12-03T07:08:55Z",
   "failed_at": null,
-  "etag": "W/\"job-board:1c0c2e5d7496a164141af7936bd0867510ba7ffb7adb3e5c3c3ba83128658bb5\"",
+  "etag": "W/\"job-board:e9aa26eb2629f4ef5f0d01dfbf86810eecc268ddbc2161eae8f035ae865897eb\"",
   "jobs": [
     {
       "id": "244b2337-7b43-4be7-9ef1-f7659ba7b0af",
@@ -12,15 +12,15 @@
       "remote": "remote",
       "department": "Engineering",
       "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
+      "salary_text": "$80K - $125K",
+      "salary_source": "ashby",
       "posted": "2026-07-29",
       "updated": "",
       "deadline": "",
       "source_url": "https://jobs.ashbyhq.com/Neon/244b2337-7b43-4be7-9ef1-f7659ba7b0af",
       "apply_url": "https://jobs.ashbyhq.com/Neon/244b2337-7b43-4be7-9ef1-f7659ba7b0af/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     }
   ],
   "ats": "ashby",

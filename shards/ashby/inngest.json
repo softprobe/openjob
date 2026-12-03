@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-02T02:16:13Z",
+  "checked_at": "2026-12-03T07:08:55Z",
   "failed_at": null,
   "etag": "W/\"job-board:7688ed47dd4769793bc1c71bc13137b44fd20d8289d6fc9ece9b08a8924b2d71\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://jobs.ashbyhq.com/inngest/33b9f4ae-3be8-4a00-8548-8a00c276fd88",
       "apply_url": "https://jobs.ashbyhq.com/inngest/33b9f4ae-3be8-4a00-8548-8a00c276fd88/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "37d1d560-465b-40eb-8add-493894ab268d",
@@ -38,7 +38,7 @@
       "source_url": "https://jobs.ashbyhq.com/inngest/37d1d560-465b-40eb-8add-493894ab268d",
       "apply_url": "https://jobs.ashbyhq.com/inngest/37d1d560-465b-40eb-8add-493894ab268d/application",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     }
   ],
   "ats": "ashby",

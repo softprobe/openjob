@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-02T02:16:13Z",
+  "checked_at": "2026-12-03T07:08:55Z",
   "failed_at": null,
   "etag": "W/\"d04360df3fe405640be80f3cc20db407\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5209314008",
       "apply_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5209314008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "5257514008",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5257514008",
       "apply_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5257514008",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "5448216008",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5448216008",
       "apply_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5448216008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "5479730008",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5479730008",
       "apply_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5479730008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "5492281008",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5492281008",
       "apply_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5492281008",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "5492351008",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5492351008",
       "apply_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5492351008",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     }
   ],
   "ats": "greenhouse",

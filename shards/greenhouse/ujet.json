@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-02T02:16:13Z",
+  "checked_at": "2026-12-03T07:08:55Z",
   "failed_at": null,
   "etag": "W/\"aa8c1494fc1e2ac6409e98af9841b8b0\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4011657005",
       "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4011657005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "4664987005",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4664987005",
       "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4664987005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "4709322005",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4709322005",
       "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4709322005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "4735529005",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4735529005",
       "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4735529005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "4736284005",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4736284005",
       "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4736284005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "4736897005",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4736897005",
       "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4736897005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "4741300005",
@@ -128,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4741300005",
       "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4741300005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     }
   ],
   "ats": "greenhouse",

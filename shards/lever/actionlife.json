@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-02T02:16:13Z",
+  "checked_at": "2026-12-03T07:08:55Z",
   "failed_at": null,
-  "etag": "W/\"a2872-qaoj4ylFuSI3hXl2fJ4Y/KXRYlw\"",
+  "etag": "W/\"aced2-JM3Gw3qhwa4SGLMx9G/rfao3Zlo\"",
   "jobs": [
     {
       "id": "0477754a-f0de-4a9c-b58a-f80e0d2a9695",
@@ -20,7 +20,25 @@
       "source_url": "https://jobs.lever.co/actionlife/0477754a-f0de-4a9c-b58a-f80e0d2a9695",
       "apply_url": "https://jobs.lever.co/actionlife/0477754a-f0de-4a9c-b58a-f80e0d2a9695/apply",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
+    },
+    {
+      "id": "0a43a350-053d-4cf9-92af-75b6f4e2c7cf",
+      "title": "Front Desk Associate - 188 West St. James",
+      "company": "Action Property Management",
+      "location": "San Jose, CA",
+      "remote": "onsite",
+      "department": "Onsite / High Rise Community Management",
+      "employment_type": "FULL_TIME",
+      "salary_text": "22-24 USD / per-hour-wage",
+      "salary_source": "lever",
+      "posted": "2026-12-02",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.lever.co/actionlife/0a43a350-053d-4cf9-92af-75b6f4e2c7cf",
+      "apply_url": "https://jobs.lever.co/actionlife/0a43a350-053d-4cf9-92af-75b6f4e2c7cf/apply",
+      "first_seen": "2026-12-03T07:08:55Z",
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "125001b5-eba9-4ed2-a747-d48cbbb09532",
@@ -38,7 +56,7 @@
       "source_url": "https://jobs.lever.co/actionlife/125001b5-eba9-4ed2-a747-d48cbbb09532",
       "apply_url": "https://jobs.lever.co/actionlife/125001b5-eba9-4ed2-a747-d48cbbb09532/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "142bf862-9fba-44d7-8a95-b8112de5bf47",
@@ -56,7 +74,7 @@
       "source_url": "https://jobs.lever.co/actionlife/142bf862-9fba-44d7-8a95-b8112de5bf47",
       "apply_url": "https://jobs.lever.co/actionlife/142bf862-9fba-44d7-8a95-b8112de5bf47/apply",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "1d0e1e00-64b9-4b2a-9709-fa1dd0ddaafe",
@@ -66,7 +84,7 @@
       "remote": "onsite",
       "department": "Onsite / High Rise Community Management",
       "employment_type": "FULL_TIME",
-      "salary_text": "30-35 USD / per-hour-wage",
+      "salary_text": "33-36 USD / per-hour-wage",
       "salary_source": "lever",
       "posted": "2026-11-02",
       "updated": "",
@@ -74,7 +92,7 @@
       "source_url": "https://jobs.lever.co/actionlife/1d0e1e00-64b9-4b2a-9709-fa1dd0ddaafe",
       "apply_url": "https://jobs.lever.co/actionlife/1d0e1e00-64b9-4b2a-9709-fa1dd0ddaafe/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "1dca6392-e549-4413-90f3-538b05bffe0e",
@@ -92,7 +110,7 @@
       "source_url": "https://jobs.lever.co/actionlife/1dca6392-e549-4413-90f3-538b05bffe0e",
       "apply_url": "https://jobs.lever.co/actionlife/1dca6392-e549-4413-90f3-538b05bffe0e/apply",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "1f3fe8f8-44cd-4303-a276-ce3fd275a21a",
@@ -110,7 +128,7 @@
       "source_url": "https://jobs.lever.co/actionlife/1f3fe8f8-44cd-4303-a276-ce3fd275a21a",
       "apply_url": "https://jobs.lever.co/actionlife/1f3fe8f8-44cd-4303-a276-ce3fd275a21a/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "20393b30-ddc4-40c4-bf69-6369c7ad7f38",
@@ -128,7 +146,7 @@
       "source_url": "https://jobs.lever.co/actionlife/20393b30-ddc4-40c4-bf69-6369c7ad7f38",
       "apply_url": "https://jobs.lever.co/actionlife/20393b30-ddc4-40c4-bf69-6369c7ad7f38/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "216ef330-031f-4cbb-9804-d682dc5461be",
@@ -146,7 +164,7 @@
       "source_url": "https://jobs.lever.co/actionlife/216ef330-031f-4cbb-9804-d682dc5461be",
       "apply_url": "https://jobs.lever.co/actionlife/216ef330-031f-4cbb-9804-d682dc5461be/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "21d9570f-f1df-4ec3-b07b-cbddbca4a0a3",
@@ -164,7 +182,7 @@
       "source_url": "https://jobs.lever.co/actionlife/21d9570f-f1df-4ec3-b07b-cbddbca4a0a3",
       "apply_url": "https://jobs.lever.co/actionlife/21d9570f-f1df-4ec3-b07b-cbddbca4a0a3/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "24801ef7-8f8b-490b-9c9b-1573cdc3fbd7",
@@ -182,7 +200,7 @@
       "source_url": "https://jobs.lever.co/actionlife/24801ef7-8f8b-490b-9c9b-1573cdc3fbd7",
       "apply_url": "https://jobs.lever.co/actionlife/24801ef7-8f8b-490b-9c9b-1573cdc3fbd7/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "2d168f66-1c97-4128-be50-d4ce978bcc5d",
@@ -200,7 +218,7 @@
       "source_url": "https://jobs.lever.co/actionlife/2d168f66-1c97-4128-be50-d4ce978bcc5d",
       "apply_url": "https://jobs.lever.co/actionlife/2d168f66-1c97-4128-be50-d4ce978bcc5d/apply",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "42318690-9544-43f0-a4b3-675583a641d4",
@@ -218,7 +236,7 @@
       "source_url": "https://jobs.lever.co/actionlife/42318690-9544-43f0-a4b3-675583a641d4",
       "apply_url": "https://jobs.lever.co/actionlife/42318690-9544-43f0-a4b3-675583a641d4/apply",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "46eded4d-3b4e-468b-84b4-8d484330c6da",
@@ -236,7 +254,7 @@
       "source_url": "https://jobs.lever.co/actionlife/46eded4d-3b4e-468b-84b4-8d484330c6da",
       "apply_url": "https://jobs.lever.co/actionlife/46eded4d-3b4e-468b-84b4-8d484330c6da/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "4d9a55ef-d1a4-4e89-a343-2cb668c5ee97",
@@ -254,7 +272,7 @@
       "source_url": "https://jobs.lever.co/actionlife/4d9a55ef-d1a4-4e89-a343-2cb668c5ee97",
       "apply_url": "https://jobs.lever.co/actionlife/4d9a55ef-d1a4-4e89-a343-2cb668c5ee97/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "5027292c-7604-4198-b473-7db21a9167df",
@@ -272,7 +290,7 @@
       "source_url": "https://jobs.lever.co/actionlife/5027292c-7604-4198-b473-7db21a9167df",
       "apply_url": "https://jobs.lever.co/actionlife/5027292c-7604-4198-b473-7db21a9167df/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "53cda221-9118-45ab-b9c4-1ff1f6b717c6",
@@ -290,7 +308,7 @@
       "source_url": "https://jobs.lever.co/actionlife/53cda221-9118-45ab-b9c4-1ff1f6b717c6",
       "apply_url": "https://jobs.lever.co/actionlife/53cda221-9118-45ab-b9c4-1ff1f6b717c6/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "546e6f1d-b953-4133-91e9-6933652450d3",
@@ -308,7 +326,7 @@
       "source_url": "https://jobs.lever.co/actionlife/546e6f1d-b953-4133-91e9-6933652450d3",
       "apply_url": "https://jobs.lever.co/actionlife/546e6f1d-b953-4133-91e9-6933652450d3/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "5fa849be-5c24-4fa9-97f2-eddb25c15b38",
@@ -326,7 +344,7 @@
       "source_url": "https://jobs.lever.co/actionlife/5fa849be-5c24-4fa9-97f2-eddb25c15b38",
       "apply_url": "https://jobs.lever.co/actionlife/5fa849be-5c24-4fa9-97f2-eddb25c15b38/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "6578e8a5-9536-4f0a-a97e-0be5fa4875eb",
@@ -344,7 +362,7 @@
       "source_url": "https://jobs.lever.co/actionlife/6578e8a5-9536-4f0a-a97e-0be5fa4875eb",
       "apply_url": "https://jobs.lever.co/actionlife/6578e8a5-9536-4f0a-a97e-0be5fa4875eb/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "6f0a4ad3-7379-427f-97a8-b39347964fe7",
@@ -362,25 +380,25 @@
       "source_url": "https://jobs.lever.co/actionlife/6f0a4ad3-7379-427f-97a8-b39347964fe7",
       "apply_url": "https://jobs.lever.co/actionlife/6f0a4ad3-7379-427f-97a8-b39347964fe7/apply",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
-      "id": "70ce7627-2268-4488-afe1-daa8d3964d52",
-      "title": "Front Desk Associate - The Pacific",
+      "id": "7d1d70a5-c2f7-4f8f-b6b0-766fd738a598",
+      "title": "Front Desk Associate (Weekends) - 188 West St. James",
       "company": "Action Property Management",
-      "location": "Long Beach, CA",
+      "location": "San Jose, CA",
       "remote": "onsite",
       "department": "Onsite / High Rise Community Management",
-      "employment_type": "FULL_TIME",
-      "salary_text": "21-23 USD / per-hour-wage",
+      "employment_type": "PART_TIME",
+      "salary_text": "20-22 USD / per-hour-wage",
       "salary_source": "lever",
-      "posted": "2026-12-01",
+      "posted": "2026-12-02",
       "updated": "",
       "deadline": "",
-      "source_url": "https://jobs.lever.co/actionlife/70ce7627-2268-4488-afe1-daa8d3964d52",
-      "apply_url": "https://jobs.lever.co/actionlife/70ce7627-2268-4488-afe1-daa8d3964d52/apply",
-      "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "source_url": "https://jobs.lever.co/actionlife/7d1d70a5-c2f7-4f8f-b6b0-766fd738a598",
+      "apply_url": "https://jobs.lever.co/actionlife/7d1d70a5-c2f7-4f8f-b6b0-766fd738a598/apply",
+      "first_seen": "2026-12-03T07:08:55Z",
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "7dd7fc4d-0a61-47f1-b6d3-a72e59fc733d",
@@ -398,7 +416,7 @@
       "source_url": "https://jobs.lever.co/actionlife/7dd7fc4d-0a61-47f1-b6d3-a72e59fc733d",
       "apply_url": "https://jobs.lever.co/actionlife/7dd7fc4d-0a61-47f1-b6d3-a72e59fc733d/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "7febb464-cb47-434d-b5bb-e505db38637c",
@@ -416,7 +434,7 @@
       "source_url": "https://jobs.lever.co/actionlife/7febb464-cb47-434d-b5bb-e505db38637c",
       "apply_url": "https://jobs.lever.co/actionlife/7febb464-cb47-434d-b5bb-e505db38637c/apply",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "8029d6f3-ffa7-4bef-b126-a13503b17a90",
@@ -434,7 +452,7 @@
       "source_url": "https://jobs.lever.co/actionlife/8029d6f3-ffa7-4bef-b126-a13503b17a90",
       "apply_url": "https://jobs.lever.co/actionlife/8029d6f3-ffa7-4bef-b126-a13503b17a90/apply",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "80b37ea2-ada7-4007-991b-bc99490edb53",
@@ -452,7 +470,7 @@
       "source_url": "https://jobs.lever.co/actionlife/80b37ea2-ada7-4007-991b-bc99490edb53",
       "apply_url": "https://jobs.lever.co/actionlife/80b37ea2-ada7-4007-991b-bc99490edb53/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "8134b891-ee7d-469c-a012-ad10aba6a3cf",
@@ -470,7 +488,7 @@
       "source_url": "https://jobs.lever.co/actionlife/8134b891-ee7d-469c-a012-ad10aba6a3cf",
       "apply_url": "https://jobs.lever.co/actionlife/8134b891-ee7d-469c-a012-ad10aba6a3cf/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "8291e6ff-1013-40d1-a025-f3af9869db5e",
@@ -488,7 +506,7 @@
       "source_url": "https://jobs.lever.co/actionlife/8291e6ff-1013-40d1-a025-f3af9869db5e",
       "apply_url": "https://jobs.lever.co/actionlife/8291e6ff-1013-40d1-a025-f3af9869db5e/apply",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "8788193f-1f5c-4877-a9f8-13541a1b4d2a",
@@ -506,7 +524,25 @@
       "source_url": "https://jobs.lever.co/actionlife/8788193f-1f5c-4877-a9f8-13541a1b4d2a",
       "apply_url": "https://jobs.lever.co/actionlife/8788193f-1f5c-4877-a9f8-13541a1b4d2a/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
+    },
+    {
+      "id": "93f4acc3-3d83-4b0a-b2d2-f88b780f034b",
+      "title": "Manager Assistant - 188 West St. James",
+      "company": "Action Property Management",
+      "location": "San Jose, CA",
+      "remote": "onsite",
+      "department": "Onsite / High Rise Community Management",
+      "employment_type": "FULL_TIME",
+      "salary_text": "27-30 USD / per-hour-wage",
+      "salary_source": "lever",
+      "posted": "2026-12-02",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.lever.co/actionlife/93f4acc3-3d83-4b0a-b2d2-f88b780f034b",
+      "apply_url": "https://jobs.lever.co/actionlife/93f4acc3-3d83-4b0a-b2d2-f88b780f034b/apply",
+      "first_seen": "2026-12-03T07:08:55Z",
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "98f9fba8-928c-43ed-a20f-073738950217",
@@ -524,7 +560,25 @@
       "source_url": "https://jobs.lever.co/actionlife/98f9fba8-928c-43ed-a20f-073738950217",
       "apply_url": "https://jobs.lever.co/actionlife/98f9fba8-928c-43ed-a20f-073738950217/apply",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
+    },
+    {
+      "id": "a7e87228-0e08-4584-826b-19e7985b5462",
+      "title": "Front Desk Associate (Weekends) - 188 West St. James",
+      "company": "Action Property Management",
+      "location": "San Jose, CA",
+      "remote": "onsite",
+      "department": "Onsite / High Rise Community Management",
+      "employment_type": "PART_TIME",
+      "salary_text": "20-22 USD / per-hour-wage",
+      "salary_source": "lever",
+      "posted": "2026-12-02",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.lever.co/actionlife/a7e87228-0e08-4584-826b-19e7985b5462",
+      "apply_url": "https://jobs.lever.co/actionlife/a7e87228-0e08-4584-826b-19e7985b5462/apply",
+      "first_seen": "2026-12-03T07:08:55Z",
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "b8f3d649-da83-455e-b4cf-db2d9a7d0f07",
@@ -542,7 +596,7 @@
       "source_url": "https://jobs.lever.co/actionlife/b8f3d649-da83-455e-b4cf-db2d9a7d0f07",
       "apply_url": "https://jobs.lever.co/actionlife/b8f3d649-da83-455e-b4cf-db2d9a7d0f07/apply",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "c8b4e653-8601-4c4a-86ea-65870ce6371c",
@@ -560,7 +614,7 @@
       "source_url": "https://jobs.lever.co/actionlife/c8b4e653-8601-4c4a-86ea-65870ce6371c",
       "apply_url": "https://jobs.lever.co/actionlife/c8b4e653-8601-4c4a-86ea-65870ce6371c/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "ceeada43-2825-46af-b083-72fa1e76f5a7",
@@ -578,7 +632,7 @@
       "source_url": "https://jobs.lever.co/actionlife/ceeada43-2825-46af-b083-72fa1e76f5a7",
       "apply_url": "https://jobs.lever.co/actionlife/ceeada43-2825-46af-b083-72fa1e76f5a7/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "d2b8fb8a-c25a-4e61-9aae-d904164d151d",
@@ -596,7 +650,7 @@
       "source_url": "https://jobs.lever.co/actionlife/d2b8fb8a-c25a-4e61-9aae-d904164d151d",
       "apply_url": "https://jobs.lever.co/actionlife/d2b8fb8a-c25a-4e61-9aae-d904164d151d/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "d67ef2e5-18ea-4a73-a953-a3724271c2c1",
@@ -614,7 +668,7 @@
       "source_url": "https://jobs.lever.co/actionlife/d67ef2e5-18ea-4a73-a953-a3724271c2c1",
       "apply_url": "https://jobs.lever.co/actionlife/d67ef2e5-18ea-4a73-a953-a3724271c2c1/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "d7d78a02-86c9-4533-8312-85c9fbc2faf5",
@@ -632,7 +686,7 @@
       "source_url": "https://jobs.lever.co/actionlife/d7d78a02-86c9-4533-8312-85c9fbc2faf5",
       "apply_url": "https://jobs.lever.co/actionlife/d7d78a02-86c9-4533-8312-85c9fbc2faf5/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "df0a4120-1550-49ff-9154-8c30e2b9e85a",
@@ -650,7 +704,7 @@
       "source_url": "https://jobs.lever.co/actionlife/df0a4120-1550-49ff-9154-8c30e2b9e85a",
       "apply_url": "https://jobs.lever.co/actionlife/df0a4120-1550-49ff-9154-8c30e2b9e85a/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "e1e4c082-d529-4ed7-b4a3-ec74299cfcfd",
@@ -668,7 +722,7 @@
       "source_url": "https://jobs.lever.co/actionlife/e1e4c082-d529-4ed7-b4a3-ec74299cfcfd",
       "apply_url": "https://jobs.lever.co/actionlife/e1e4c082-d529-4ed7-b4a3-ec74299cfcfd/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "e4725fb2-1bb4-4fc6-8a3e-b3a96efa18f6",
@@ -686,7 +740,7 @@
       "source_url": "https://jobs.lever.co/actionlife/e4725fb2-1bb4-4fc6-8a3e-b3a96efa18f6",
       "apply_url": "https://jobs.lever.co/actionlife/e4725fb2-1bb4-4fc6-8a3e-b3a96efa18f6/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "e55c322e-9846-4b19-b74c-0a78568dc18a",
@@ -704,7 +758,7 @@
       "source_url": "https://jobs.lever.co/actionlife/e55c322e-9846-4b19-b74c-0a78568dc18a",
       "apply_url": "https://jobs.lever.co/actionlife/e55c322e-9846-4b19-b74c-0a78568dc18a/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "e7701f06-5256-4ed4-b3c2-3d4d7347bedb",
@@ -722,7 +776,7 @@
       "source_url": "https://jobs.lever.co/actionlife/e7701f06-5256-4ed4-b3c2-3d4d7347bedb",
       "apply_url": "https://jobs.lever.co/actionlife/e7701f06-5256-4ed4-b3c2-3d4d7347bedb/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "e992e43a-ac1e-4bc2-90c5-a52390cd0a17",
@@ -740,7 +794,7 @@
       "source_url": "https://jobs.lever.co/actionlife/e992e43a-ac1e-4bc2-90c5-a52390cd0a17",
       "apply_url": "https://jobs.lever.co/actionlife/e992e43a-ac1e-4bc2-90c5-a52390cd0a17/apply",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "f5b6a871-fed8-4337-b6ca-2d0ee8931bea",
@@ -758,7 +812,7 @@
       "source_url": "https://jobs.lever.co/actionlife/f5b6a871-fed8-4337-b6ca-2d0ee8931bea",
       "apply_url": "https://jobs.lever.co/actionlife/f5b6a871-fed8-4337-b6ca-2d0ee8931bea/apply",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "f78294d2-68e1-48f3-9eb4-4db3c4dbd848",
@@ -776,7 +830,25 @@
       "source_url": "https://jobs.lever.co/actionlife/f78294d2-68e1-48f3-9eb4-4db3c4dbd848",
       "apply_url": "https://jobs.lever.co/actionlife/f78294d2-68e1-48f3-9eb4-4db3c4dbd848/apply",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
+    },
+    {
+      "id": "fa3ef758-f6e3-4553-8adf-851e9005373d",
+      "title": "Overnight Weekend Front Desk Associate - Century Plaza North Tower",
+      "company": "Action Property Management",
+      "location": "Los Angeles, CA",
+      "remote": "onsite",
+      "department": "Onsite / High Rise Community Management",
+      "employment_type": "PART_TIME",
+      "salary_text": "23-23 USD / per-hour-wage",
+      "salary_source": "lever",
+      "posted": "2026-12-03",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.lever.co/actionlife/fa3ef758-f6e3-4553-8adf-851e9005373d",
+      "apply_url": "https://jobs.lever.co/actionlife/fa3ef758-f6e3-4553-8adf-851e9005373d/apply",
+      "first_seen": "2026-12-03T07:08:55Z",
+      "last_checked": "2026-12-03T07:08:55Z"
     },
     {
       "id": "ff7b5246-5ced-443f-96ac-c49b2abefc90",
@@ -794,7 +866,7 @@
       "source_url": "https://jobs.lever.co/actionlife/ff7b5246-5ced-443f-96ac-c49b2abefc90",
       "apply_url": "https://jobs.lever.co/actionlife/ff7b5246-5ced-443f-96ac-c49b2abefc90/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-02T02:16:13Z"
+      "last_checked": "2026-12-03T07:08:55Z"
     }
   ],
   "ats": "lever",
