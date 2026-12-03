@@ -17,7 +17,7 @@ employment_type: FULL_TIME
 
 languages: [en]
 
-tags: ["enterprise-ai", "ai agents", "search", "saas"]
+tags: ["enterprise-ai", "ai-agents", "search", "saas"]
 
 apply: https://www.glean.com/careers
 
