@@ -11,8 +11,6 @@ role_slug: senior-software-engineer-backend-ai-agent-runtime
 
 location: "US and Canada"
 
-remote: unspecified
-
 employment_type: FULL_TIME
 
 languages: [en]
