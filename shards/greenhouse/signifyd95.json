@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-03T07:08:55Z",
+  "checked_at": "2026-12-04T14:45:47Z",
   "failed_at": null,
-  "etag": "W/\"03a36feba41a6a39553f217adbef15bd\"",
+  "etag": "W/\"cade6475e039d7edf4d2ca6b62f3b7d7\"",
   "jobs": [
     {
       "id": "5003363",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/signifyd95/jobs/5003363",
       "apply_url": "https://job-boards.greenhouse.io/signifyd95/jobs/5003363",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7586185",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-04-13",
-      "updated": "2026-11-30",
+      "updated": "2026-12-03",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/signifyd95/jobs/7586185",
       "apply_url": "https://job-boards.greenhouse.io/signifyd95/jobs/7586185",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8046396",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-09",
-      "updated": "2026-11-30",
+      "updated": "2026-12-03",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8046396",
       "apply_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8046396",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8130353",
@@ -69,12 +69,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-03",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8130353",
       "apply_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8130353",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8301266",
@@ -87,12 +87,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-20",
-      "updated": "2026-11-30",
+      "updated": "2026-12-03",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8301266",
       "apply_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8301266",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8311261",
@@ -105,12 +105,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-28",
-      "updated": "2026-11-30",
+      "updated": "2026-12-03",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8311261",
       "apply_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8311261",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8412261",
@@ -123,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8412261",
       "apply_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8412261",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8417127",
@@ -141,12 +141,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8417127",
       "apply_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8417127",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "8434239",
+      "title": "Senior Technical Program Manager",
+      "company": "Signifyd",
+      "location": "United States (Remote);",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8434239",
+      "apply_url": "https://job-boards.greenhouse.io/signifyd95/jobs/8434239",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     }
   ],
   "ats": "greenhouse",

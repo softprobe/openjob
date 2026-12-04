@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-03T07:08:55Z",
+  "checked_at": "2026-12-04T14:45:47Z",
   "failed_at": null,
-  "etag": "W/\"aa8c1494fc1e2ac6409e98af9841b8b0\"",
+  "etag": "W/\"fc9f45fa4c0bb579d0517ef93435ad4a\"",
   "jobs": [
     {
       "id": "4011657005",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4011657005",
       "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4011657005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4664987005",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4664987005",
       "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4664987005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4709322005",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4709322005",
       "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4709322005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4735529005",
@@ -74,25 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4735529005",
       "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4735529005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "4736284005",
-      "title": "Senior Software Engineer - Fullstack",
-      "company": "UJET",
-      "location": "Porto, Portugal",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-27",
-      "updated": "2026-11-04",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4736284005",
-      "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4736284005",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4736897005",
@@ -110,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4736897005",
       "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4736897005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4741300005",
@@ -128,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/ujet/jobs/4741300005",
       "apply_url": "https://job-boards.greenhouse.io/ujet/jobs/4741300005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     }
   ],
   "ats": "greenhouse",

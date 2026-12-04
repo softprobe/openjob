@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-03T07:08:55Z",
+  "checked_at": "2026-12-04T14:45:47Z",
   "failed_at": null,
-  "etag": "W/\"b631b623e389c1d1367fbe153d6f5aa7\"",
+  "etag": "W/\"73f9334c5c54af81a5c3dd684301ee6a\"",
   "jobs": [
     {
       "id": "4391425009",
@@ -20,25 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4391425009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4391425009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "4423057009",
-      "title": "Licensed Practical Nurse (Canton/Akron)",
-      "company": "Tuesday Health",
-      "location": "Canton, Ohio",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-28",
-      "updated": "2026-10-01",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4423057009",
-      "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4423057009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4449128009",
@@ -56,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4449128009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4449128009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4449133009",
@@ -74,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4449133009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4449133009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4449140009",
@@ -92,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4449140009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4449140009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4454973009",
@@ -110,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4454973009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4454973009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4454977009",
@@ -128,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4454977009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4454977009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4455756009",
@@ -146,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4455756009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4455756009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4455770009",
@@ -164,25 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4455770009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4455770009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "4457728009",
-      "title": "Clinical Supervisor (Massachusetts)",
-      "company": "Tuesday Health",
-      "location": "Massachusetts, United States",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-19",
-      "updated": "2026-10-19",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4457728009",
-      "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4457728009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4471417009",
@@ -200,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4471417009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4471417009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4471492009",
@@ -218,25 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4471492009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4471492009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "4474709009",
-      "title": "Licensed Practical Nurse (Dayton)",
-      "company": "Tuesday Health",
-      "location": "Dayton, Ohio",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-30",
-      "updated": "2026-10-30",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4474709009",
-      "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4474709009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4507890009",
@@ -254,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4507890009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4507890009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4515718009",
@@ -272,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4515718009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4515718009",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4515721009",
@@ -290,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4515721009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4515721009",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4516982009",
@@ -308,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4516982009",
       "apply_url": "https://job-boards.greenhouse.io/tuesdayhealth/jobs/4516982009",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     }
   ],
   "ats": "greenhouse",

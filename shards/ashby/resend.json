@@ -1,27 +1,9 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-03T07:08:55Z",
+  "checked_at": "2026-12-04T14:45:47Z",
   "failed_at": null,
-  "etag": "W/\"job-board:078521a84a2854de0f3b52b3f69b851a4e66d2b89b2b859e97e07ef279142e0f\"",
+  "etag": "W/\"job-board:93d91e4b30952c6d718952277782f2739526934fc69bbc8e44b91527bbb22959\"",
   "jobs": [
-    {
-      "id": "50cc0eb8-4a93-455d-bcdb-fe8eb080b55d",
-      "title": "Technical Account Executive",
-      "company": "Resend",
-      "location": "Americas",
-      "remote": "remote",
-      "department": "Sales",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-29",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/resend/50cc0eb8-4a93-455d-bcdb-fe8eb080b55d",
-      "apply_url": "https://jobs.ashbyhq.com/resend/50cc0eb8-4a93-455d-bcdb-fe8eb080b55d/application",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
     {
       "id": "6589bee8-3ec9-4620-90b6-890b23464c4d",
       "title": "Backend Engineer",
@@ -38,7 +20,7 @@
       "source_url": "https://jobs.ashbyhq.com/resend/6589bee8-3ec9-4620-90b6-890b23464c4d",
       "apply_url": "https://jobs.ashbyhq.com/resend/6589bee8-3ec9-4620-90b6-890b23464c4d/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "729ad3fa-10a2-4a07-ba9c-13b6eec6adb1",
@@ -56,7 +38,7 @@
       "source_url": "https://jobs.ashbyhq.com/resend/729ad3fa-10a2-4a07-ba9c-13b6eec6adb1",
       "apply_url": "https://jobs.ashbyhq.com/resend/729ad3fa-10a2-4a07-ba9c-13b6eec6adb1/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "73a37f4c-02d9-40e4-a116-70507ed413b9",
@@ -74,7 +56,7 @@
       "source_url": "https://jobs.ashbyhq.com/resend/73a37f4c-02d9-40e4-a116-70507ed413b9",
       "apply_url": "https://jobs.ashbyhq.com/resend/73a37f4c-02d9-40e4-a116-70507ed413b9/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "76dcf582-cf8b-49dd-899b-d453d6af430e",
@@ -92,7 +74,7 @@
       "source_url": "https://jobs.ashbyhq.com/resend/76dcf582-cf8b-49dd-899b-d453d6af430e",
       "apply_url": "https://jobs.ashbyhq.com/resend/76dcf582-cf8b-49dd-899b-d453d6af430e/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8c290ac4-22b4-4072-86e0-b6f5a97213d6",
@@ -110,7 +92,7 @@
       "source_url": "https://jobs.ashbyhq.com/resend/8c290ac4-22b4-4072-86e0-b6f5a97213d6",
       "apply_url": "https://jobs.ashbyhq.com/resend/8c290ac4-22b4-4072-86e0-b6f5a97213d6/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "a9fc1d02-cace-4be9-8d3d-16f4fb137b39",
@@ -128,7 +110,7 @@
       "source_url": "https://jobs.ashbyhq.com/resend/a9fc1d02-cace-4be9-8d3d-16f4fb137b39",
       "apply_url": "https://jobs.ashbyhq.com/resend/a9fc1d02-cace-4be9-8d3d-16f4fb137b39/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "cde17f7c-4c70-435f-be38-ef5abe94ff22",
@@ -146,7 +128,7 @@
       "source_url": "https://jobs.ashbyhq.com/resend/cde17f7c-4c70-435f-be38-ef5abe94ff22",
       "apply_url": "https://jobs.ashbyhq.com/resend/cde17f7c-4c70-435f-be38-ef5abe94ff22/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "df2fe05d-87ca-4e87-a66d-50bb2c9c4859",
@@ -164,7 +146,7 @@
       "source_url": "https://jobs.ashbyhq.com/resend/df2fe05d-87ca-4e87-a66d-50bb2c9c4859",
       "apply_url": "https://jobs.ashbyhq.com/resend/df2fe05d-87ca-4e87-a66d-50bb2c9c4859/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     }
   ],
   "ats": "ashby",

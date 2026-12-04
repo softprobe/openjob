@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-03T07:08:55Z",
+  "checked_at": "2026-12-04T14:45:47Z",
   "failed_at": null,
-  "etag": "W/\"eb6d749dd38b9710c01782d4b53258f6\"",
+  "etag": "W/\"6cdd89e9ced739537888a138b83e9378\"",
   "jobs": [
     {
       "id": "8431554002",
@@ -20,7 +20,25 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8431554002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8431554002",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "8635455002",
+      "title": "Seasonal Sales Associate",
+      "company": "Tecovas",
+      "location": "Salt Lake City, UT",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-07-15",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8635455002",
+      "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8635455002",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8756968002",
@@ -38,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8756968002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8756968002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8778402002",
@@ -56,7 +74,25 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8778402002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8778402002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "8779952002",
+      "title": "Seasonal Sales Associate- Alamo Heights",
+      "company": "Tecovas",
+      "location": "San Antonio, TX",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-09-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8779952002",
+      "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8779952002",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8784476002",
@@ -74,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8784476002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8784476002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8784935002",
@@ -92,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8784935002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8784935002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8785476002",
@@ -110,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8785476002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8785476002",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8811892002",
@@ -128,7 +164,25 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8811892002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8811892002",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "8821275002",
+      "title": "Seasonal Sales Associate 2026",
+      "company": "Tecovas",
+      "location": "Baton Rouge, LA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-09-18",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8821275002",
+      "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8821275002",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8828048002",
@@ -146,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8828048002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8828048002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8845080002",
@@ -164,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8845080002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8845080002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8856844002",
@@ -182,25 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8856844002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8856844002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8861930002",
-      "title": "Sales Associate",
-      "company": "Tecovas",
-      "location": "Tigard, OR",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-02",
-      "updated": "2026-10-19",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8861930002",
-      "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8861930002",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8864376002",
@@ -218,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8864376002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8864376002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8876600002",
@@ -236,7 +272,25 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8876600002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8876600002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "8876620002",
+      "title": "Seasonal Team Lead - Fredericksburg, TX",
+      "company": "Tecovas",
+      "location": "Fredericksburg, TX",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-10-07",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8876620002",
+      "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8876620002",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8876645002",
@@ -254,25 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8876645002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8876645002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8878057002",
-      "title": "Seasonal Sales Associate- San Juan Capistrano",
-      "company": "Tecovas",
-      "location": "San Juan Capistrano, CA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-08",
-      "updated": "2026-10-19",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8878057002",
-      "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8878057002",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8879853002",
@@ -290,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8879853002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8879853002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8883459002",
@@ -308,61 +344,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8883459002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8883459002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8886606002",
-      "title": "Seasonal Sales Associate- South Congress Austin",
-      "company": "Tecovas",
-      "location": "Austin, TX",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-13",
-      "updated": "2026-10-19",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8886606002",
-      "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8886606002",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8906161002",
-      "title": "Team Lead",
-      "company": "Tecovas",
-      "location": "Memphis, TN",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-21",
-      "updated": "2026-10-21",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8906161002",
-      "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8906161002",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8907312002",
-      "title": "Seasonal Sales Associate 2026",
-      "company": "Tecovas",
-      "location": "St. Louis, MO",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-21",
-      "updated": "2026-10-21",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8907312002",
-      "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8907312002",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8908872002",
@@ -380,61 +362,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8908872002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8908872002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8923578002",
-      "title": "Team Lead",
-      "company": "Tecovas",
-      "location": "Pittsburgh, PA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-29",
-      "updated": "2026-10-29",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8923578002",
-      "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8923578002",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8923850002",
-      "title": "Team Lead - Somerset Collection",
-      "company": "Tecovas",
-      "location": "Troy, MI",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-29",
-      "updated": "2026-10-29",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8923850002",
-      "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8923850002",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8927593002",
-      "title": "Seasonal Sales Associate - New Orleans",
-      "company": "Tecovas",
-      "location": "New Orleans, LA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-02",
-      "updated": "2026-11-02",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8927593002",
-      "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8927593002",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8927756002",
@@ -452,25 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8927756002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8927756002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8929169002",
-      "title": "Sales Associate - New Orleans",
-      "company": "Tecovas",
-      "location": "New Orleans, LA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-03",
-      "updated": "2026-11-03",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8929169002",
-      "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8929169002",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8932467002",
@@ -488,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8932467002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8932467002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8933991002",
@@ -506,7 +416,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8933991002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8933991002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8935721002",
@@ -524,7 +434,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8935721002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8935721002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8935811002",
@@ -542,7 +452,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8935811002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8935811002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8936517002",
@@ -560,7 +470,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8936517002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8936517002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8944191002",
@@ -578,7 +488,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8944191002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8944191002",
       "first_seen": "2026-11-29T15:29:22Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8945138002",
@@ -596,7 +506,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8945138002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8945138002",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8945683002",
@@ -614,7 +524,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8945683002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8945683002",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8947948002",
@@ -632,7 +542,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8947948002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8947948002",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8950219002",
@@ -650,7 +560,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8950219002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8950219002",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8950399002",
@@ -668,7 +578,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8950399002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8950399002",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8950862002",
@@ -686,7 +596,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8950862002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8950862002",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8952847002",
@@ -704,7 +614,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8952847002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8952847002",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8952901002",
@@ -722,7 +632,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8952901002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8952901002",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8957361002",
@@ -740,7 +650,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8957361002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8957361002",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8958628002",
@@ -758,7 +668,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8958628002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8958628002",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8958790002",
@@ -776,7 +686,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8958790002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8958790002",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8967000002",
@@ -794,7 +704,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8967000002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8967000002",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8967877002",
@@ -812,7 +722,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8967877002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8967877002",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8968742002",
@@ -830,7 +740,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8968742002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8968742002",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8969359002",
@@ -848,7 +758,7 @@
       "source_url": "https://job-boards.greenhouse.io/tecovas/jobs/8969359002",
       "apply_url": "https://job-boards.greenhouse.io/tecovas/jobs/8969359002",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     }
   ],
   "ats": "greenhouse",

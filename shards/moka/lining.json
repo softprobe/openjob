@@ -1,9 +1,27 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-03T07:08:55Z",
+  "checked_at": "2026-12-04T14:45:47Z",
   "failed_at": null,
-  "etag": "W/\"39939-tDczx33KcyP4PiJKTgFvaQ\"",
+  "etag": "W/\"3e175-mp952PTWD9YwVrhY71mXtg\"",
   "jobs": [
+    {
+      "id": "01955aec-47c6-4aca-adbf-f6fe17f3e73e",
+      "title": "高薪诚聘李宁服装导购/销售-正佳旗舰店",
+      "company": "Li-Ning",
+      "location": "广州市, 广东, 中国",
+      "remote": "unspecified",
+      "department": "RFL9-正佳旗舰店",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/01955aec-47c6-4aca-adbf-f6fe17f3e73e",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/01955aec-47c6-4aca-adbf-f6fe17f3e73e/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
     {
       "id": "02d5a817-f71c-4c78-bab0-93abf2ab94de",
       "title": "李宁门店店长-番禺永旺童装",
@@ -20,7 +38,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/02d5a817-f71c-4c78-bab0-93abf2ab94de",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/02d5a817-f71c-4c78-bab0-93abf2ab94de/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "03022b7d-c85a-4e3a-afce-c5235e7b8be2",
+      "title": "李宁徐东销品茂，招销售顾问",
+      "company": "Li-Ning",
+      "location": "武汉市, 湖北, 中国",
+      "remote": "unspecified",
+      "department": "QG73-武汉中商团结销品茂店",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/03022b7d-c85a-4e3a-afce-c5235e7b8be2",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/03022b7d-c85a-4e3a-afce-c5235e7b8be2/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "066ad27b-e205-4b3c-8c7d-8a39d24c0a78",
@@ -38,7 +74,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/066ad27b-e205-4b3c-8c7d-8a39d24c0a78",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/066ad27b-e205-4b3c-8c7d-8a39d24c0a78/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "092db485-4074-41dd-b129-54759ed446e5",
@@ -56,7 +92,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/092db485-4074-41dd-b129-54759ed446e5",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/092db485-4074-41dd-b129-54759ed446e5/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "0a565b85-bdaa-4fdb-a3ee-cc5f108ceef9",
@@ -74,7 +110,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/0a565b85-bdaa-4fdb-a3ee-cc5f108ceef9",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/0a565b85-bdaa-4fdb-a3ee-cc5f108ceef9/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "0a9b42b6-5da0-4ac0-b84e-e114797941fd",
@@ -92,7 +128,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/0a9b42b6-5da0-4ac0-b84e-e114797941fd",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/0a9b42b6-5da0-4ac0-b84e-e114797941fd/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "0e293703-3614-4a0d-9e09-9c844de1027c",
@@ -110,7 +146,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/0e293703-3614-4a0d-9e09-9c844de1027c",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/0e293703-3614-4a0d-9e09-9c844de1027c/apply?pure=1",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "1057f53f-b1da-413c-804b-8e3a66aa3974",
@@ -128,7 +164,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/1057f53f-b1da-413c-804b-8e3a66aa3974",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/1057f53f-b1da-413c-804b-8e3a66aa3974/apply?pure=1",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "125056fa-d69f-493a-a4e5-5348ad31f74e",
@@ -146,7 +182,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/125056fa-d69f-493a-a4e5-5348ad31f74e",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/125056fa-d69f-493a-a4e5-5348ad31f74e/apply?pure=1",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "146b7458-8e49-415d-b41f-f3515f91b716",
+      "title": "店长-西溪印象城",
+      "company": "Li-Ning",
+      "location": "杭州市, 浙江, 中国",
+      "remote": "unspecified",
+      "department": "VGF6-浙江省杭州市余杭区杭州西溪印象城店",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-11-11",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/146b7458-8e49-415d-b41f-f3515f91b716",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/146b7458-8e49-415d-b41f-f3515f91b716/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "21111180-43a6-4ce8-a18d-38b2973dcb20",
@@ -164,7 +218,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/21111180-43a6-4ce8-a18d-38b2973dcb20",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/21111180-43a6-4ce8-a18d-38b2973dcb20/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "2693b552-a436-4173-820e-b9ae7416e34a",
@@ -182,25 +236,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/2693b552-a436-4173-820e-b9ae7416e34a",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/2693b552-a436-4173-820e-b9ae7416e34a/apply?pure=1",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
-      "id": "2d36ff89-5000-41c3-b39a-0290cb3d26c9",
-      "title": "店长-广百中怡",
+      "id": "29f24094-afc3-45a4-a671-87b854a47448",
+      "title": "汉阳经开永旺-库管",
       "company": "Li-Ning",
-      "location": "广州市, 广东, 中国",
+      "location": "武汉市, 湖北, 中国",
       "remote": "unspecified",
-      "department": "R12G-天河广百中怡专柜",
+      "department": "QF4U-经开永旺",
       "employment_type": "FULL_TIME",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-10-22",
-      "updated": "2026-10-27",
+      "posted": "2026-11-27",
+      "updated": "2026-12-03",
       "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/2d36ff89-5000-41c3-b39a-0290cb3d26c9",
-      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/2d36ff89-5000-41c3-b39a-0290cb3d26c9/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/29f24094-afc3-45a4-a671-87b854a47448",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/29f24094-afc3-45a4-a671-87b854a47448/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "378eba5e-27fa-4cc0-aa4b-78f0f703c1c6",
@@ -218,7 +272,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/378eba5e-27fa-4cc0-aa4b-78f0f703c1c6",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/378eba5e-27fa-4cc0-aa4b-78f0f703c1c6/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "38cf3b5c-5250-46d8-a0c8-d97fc6a28fac",
@@ -236,7 +290,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/38cf3b5c-5250-46d8-a0c8-d97fc6a28fac",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/38cf3b5c-5250-46d8-a0c8-d97fc6a28fac/apply?pure=1",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "39581534-7681-41f9-95ce-6efa7da7bbc5",
@@ -254,7 +308,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/39581534-7681-41f9-95ce-6efa7da7bbc5",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/39581534-7681-41f9-95ce-6efa7da7bbc5/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "395e3107-a13f-4cde-9ffb-e9558ead1263",
+      "title": "销售顾问-丽影广场",
+      "company": "Li-Ning",
+      "location": "广州市, 广东, 中国",
+      "remote": "unspecified",
+      "department": "RG77-广州丽影广场店",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/395e3107-a13f-4cde-9ffb-e9558ead1263",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/395e3107-a13f-4cde-9ffb-e9558ead1263/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "39c36efa-0b40-43dd-b7e4-011598d9d650",
@@ -272,7 +344,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/39c36efa-0b40-43dd-b7e4-011598d9d650",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/39c36efa-0b40-43dd-b7e4-011598d9d650/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "3a34f845-29aa-490a-84a3-eb369b6ab14d",
@@ -290,25 +362,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/3a34f845-29aa-490a-84a3-eb369b6ab14d",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/3a34f845-29aa-490a-84a3-eb369b6ab14d/apply?pure=1",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "3f44d12e-4e3d-45bd-8e6a-180181c823b5",
-      "title": "长春红旗街万达导购",
-      "company": "Li-Ning",
-      "location": "长春市, 吉林, 中国",
-      "remote": "unspecified",
-      "department": "CG69-红旗街万达旗舰店",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-24",
-      "updated": "2026-11-24",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/3f44d12e-4e3d-45bd-8e6a-180181c823b5",
-      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/3f44d12e-4e3d-45bd-8e6a-180181c823b5/apply?pure=1",
-      "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "409b092f-d3a9-43fe-ada5-bc55ffde28de",
@@ -321,12 +375,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-11-10",
+      "updated": "2026-12-03",
       "deadline": "",
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/409b092f-d3a9-43fe-ada5-bc55ffde28de",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/409b092f-d3a9-43fe-ada5-bc55ffde28de/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4349a43f-b527-4603-936c-3ba312d89ec6",
@@ -339,12 +393,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-27",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/4349a43f-b527-4603-936c-3ba312d89ec6",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/4349a43f-b527-4603-936c-3ba312d89ec6/apply?pure=1",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4561d68e-fdef-44c2-a762-65a8db3a1334",
@@ -362,7 +416,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/4561d68e-fdef-44c2-a762-65a8db3a1334",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/4561d68e-fdef-44c2-a762-65a8db3a1334/apply?pure=1",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "489916ec-70ea-4cda-8f49-740f1315c3a8",
+      "title": "呼市-新城区如意小镇-李宁直营导购",
+      "company": "Li-Ning",
+      "location": "呼和浩特市, 内蒙古, 中国",
+      "remote": "unspecified",
+      "department": "DG12-呼市如意小镇",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/489916ec-70ea-4cda-8f49-740f1315c3a8",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/489916ec-70ea-4cda-8f49-740f1315c3a8/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "49ad8640-9f72-4403-a5bb-d7844522e19e",
@@ -380,7 +452,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/49ad8640-9f72-4403-a5bb-d7844522e19e",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/49ad8640-9f72-4403-a5bb-d7844522e19e/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "49e8e620-fab2-49e8-a183-be009f8e28a0",
@@ -398,7 +470,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/49e8e620-fab2-49e8-a183-be009f8e28a0",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/49e8e620-fab2-49e8-a183-be009f8e28a0/apply?pure=1",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4bba33e0-3758-40b7-bbfe-cf960ba8d9c3",
@@ -416,7 +488,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/4bba33e0-3758-40b7-bbfe-cf960ba8d9c3",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/4bba33e0-3758-40b7-bbfe-cf960ba8d9c3/apply?pure=1",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4c7dd513-213b-4e0d-8df5-c21dd9649a57",
@@ -434,25 +506,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/4c7dd513-213b-4e0d-8df5-c21dd9649a57",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/4c7dd513-213b-4e0d-8df5-c21dd9649a57/apply?pure=1",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
-      "id": "4e09208c-6411-4d96-830c-f81265f530d3",
-      "title": "销售顾问--白云机场龙店",
+      "id": "4d6496bc-07e0-4960-b09f-23758c09c000",
+      "title": "厦门集美尚柏奥莱导购",
       "company": "Li-Ning",
-      "location": "广州市, 广东, 中国",
+      "location": "厦门市, 福建, 中国",
       "remote": "unspecified",
-      "department": "RG0R-广州天河城旗舰店",
+      "department": "TF80-集美尚柏奥莱店",
       "employment_type": "FULL_TIME",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-08-28",
-      "updated": "2026-10-23",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
       "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/4e09208c-6411-4d96-830c-f81265f530d3",
-      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/4e09208c-6411-4d96-830c-f81265f530d3/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/4d6496bc-07e0-4960-b09f-23758c09c000",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/4d6496bc-07e0-4960-b09f-23758c09c000/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4f4419e7-16ef-45ac-8a49-ae845c36aa7d",
@@ -470,7 +542,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/4f4419e7-16ef-45ac-8a49-ae845c36aa7d",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/4f4419e7-16ef-45ac-8a49-ae845c36aa7d/apply?pure=1",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "50e1ddba-e757-4cbc-8749-e065f727f7f5",
@@ -488,25 +560,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/50e1ddba-e757-4cbc-8749-e065f727f7f5",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/50e1ddba-e757-4cbc-8749-e065f727f7f5/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "517351df-8613-4901-8ce7-0ac2b38ac268",
-      "title": "西安龙湖星悦荟李宁专卖店导购",
-      "company": "Li-Ning",
-      "location": "西安市, 陕西, 中国",
-      "remote": "unspecified",
-      "department": "IF2N-西安龙湖星悦荟李宁专卖店",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-09",
-      "updated": "2026-10-27",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/517351df-8613-4901-8ce7-0ac2b38ac268",
-      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/517351df-8613-4901-8ce7-0ac2b38ac268/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "54520a3e-5aa3-41be-ab5b-32e1fba83aa4",
@@ -524,7 +578,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/54520a3e-5aa3-41be-ab5b-32e1fba83aa4",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/54520a3e-5aa3-41be-ab5b-32e1fba83aa4/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "560dadb8-a02d-41b1-be94-ce7fc5c43472",
@@ -542,7 +596,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/560dadb8-a02d-41b1-be94-ce7fc5c43472",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/560dadb8-a02d-41b1-be94-ce7fc5c43472/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "57798afa-dd88-4228-99d8-342cc8cc701f",
@@ -560,7 +614,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/57798afa-dd88-4228-99d8-342cc8cc701f",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/57798afa-dd88-4228-99d8-342cc8cc701f/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "58e9a455-df12-43db-be4f-c07a8387c5b5",
@@ -578,25 +632,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/58e9a455-df12-43db-be4f-c07a8387c5b5",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/58e9a455-df12-43db-be4f-c07a8387c5b5/apply?pure=1",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "594bf7d2-3b53-4566-bf8b-a31eb207a5f8",
-      "title": "朝阳区-燕莎奥莱-李宁直营导购",
-      "company": "Li-Ning",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "A1EU-燕莎奥特莱斯商场",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-09",
-      "updated": "2026-11-19",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/594bf7d2-3b53-4566-bf8b-a31eb207a5f8",
-      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/594bf7d2-3b53-4566-bf8b-a31eb207a5f8/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "5eea64c8-fb16-4b40-97bb-45f2ec5b6f89",
@@ -614,25 +650,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/5eea64c8-fb16-4b40-97bb-45f2ec5b6f89",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/5eea64c8-fb16-4b40-97bb-45f2ec5b6f89/apply?pure=1",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "60d34175-eeaf-4819-b294-e7b0b2000dcd",
-      "title": "销售顾问-义乌万达",
-      "company": "Li-Ning",
-      "location": "金华市, 浙江, 中国",
-      "remote": "unspecified",
-      "department": "VGCE-义乌万达",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-20",
-      "updated": "2026-10-21",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/60d34175-eeaf-4819-b294-e7b0b2000dcd",
-      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/60d34175-eeaf-4819-b294-e7b0b2000dcd/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "61d943bc-6628-47e7-bb02-ea8d7c6bc500",
@@ -650,7 +668,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/61d943bc-6628-47e7-bb02-ea8d7c6bc500",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/61d943bc-6628-47e7-bb02-ea8d7c6bc500/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "673d68e9-3fcf-4808-8933-843bbbfc27c3",
+      "title": "李宁门店店长/店经理-佛罗伦萨",
+      "company": "Li-Ning",
+      "location": "佛山市, 广东, 中国",
+      "remote": "unspecified",
+      "department": "RGD3-佛罗伦萨中国李宁店",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/673d68e9-3fcf-4808-8933-843bbbfc27c3",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/673d68e9-3fcf-4808-8933-843bbbfc27c3/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "685cd924-4487-48a4-8ef1-1a3e940b7c63",
@@ -668,7 +704,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/685cd924-4487-48a4-8ef1-1a3e940b7c63",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/685cd924-4487-48a4-8ef1-1a3e940b7c63/apply?pure=1",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "6a66163c-7e34-430f-9489-c080152d00e2",
@@ -686,7 +722,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/6a66163c-7e34-430f-9489-c080152d00e2",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/6a66163c-7e34-430f-9489-c080152d00e2/apply?pure=1",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "71fd7b9c-9a83-4f04-8a53-c72198761b9c",
@@ -704,7 +740,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/71fd7b9c-9a83-4f04-8a53-c72198761b9c",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/71fd7b9c-9a83-4f04-8a53-c72198761b9c/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "77355b5b-178d-4b31-9b6a-2df9cacc8a1b",
@@ -722,7 +758,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/77355b5b-178d-4b31-9b6a-2df9cacc8a1b",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/77355b5b-178d-4b31-9b6a-2df9cacc8a1b/apply?pure=1",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7747510a-967d-4b6b-bb37-e54d731ff370",
@@ -735,12 +771,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-27",
-      "updated": "2026-11-27",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/7747510a-967d-4b6b-bb37-e54d731ff370",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/7747510a-967d-4b6b-bb37-e54d731ff370/apply?pure=1",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7a66096b-7c00-454f-bbb8-a290fe6e3c4b",
@@ -758,7 +794,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/7a66096b-7c00-454f-bbb8-a290fe6e3c4b",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/7a66096b-7c00-454f-bbb8-a290fe6e3c4b/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7a9e4d41-d5da-4007-b357-4e4a03e37c2b",
@@ -776,7 +812,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/7a9e4d41-d5da-4007-b357-4e4a03e37c2b",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/7a9e4d41-d5da-4007-b357-4e4a03e37c2b/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7bae1ffa-1374-4465-9b4f-56157dc37579",
@@ -794,7 +830,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/7bae1ffa-1374-4465-9b4f-56157dc37579",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/7bae1ffa-1374-4465-9b4f-56157dc37579/apply?pure=1",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "7f9dfeaf-9300-497e-a872-745fe436f851",
+      "title": "店长-西溪龙湖",
+      "company": "Li-Ning",
+      "location": "杭州市, 浙江, 中国",
+      "remote": "unspecified",
+      "department": "VGGS-浙江省杭州市西湖区龙湖杭州西溪天街店",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/7f9dfeaf-9300-497e-a872-745fe436f851",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/7f9dfeaf-9300-497e-a872-745fe436f851/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "82d25c54-c972-4da4-877d-54d5899f5abe",
@@ -812,7 +866,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/82d25c54-c972-4da4-877d-54d5899f5abe",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/82d25c54-c972-4da4-877d-54d5899f5abe/apply?pure=1",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "83250db6-d689-4896-87b0-d4b4d01007fa",
@@ -830,7 +884,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/83250db6-d689-4896-87b0-d4b4d01007fa",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/83250db6-d689-4896-87b0-d4b4d01007fa/apply?pure=1",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "8460f4e7-5b7b-4900-907f-503f1db71067",
+      "title": "赛特奥莱-导购",
+      "company": "Li-Ning",
+      "location": "北京市, 中国",
+      "remote": "unspecified",
+      "department": "AFS1-北京赛特奥莱工厂店",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/8460f4e7-5b7b-4900-907f-503f1db71067",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/8460f4e7-5b7b-4900-907f-503f1db71067/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "85c3a014-9087-4eaa-8afe-1f1eb2aaf91b",
@@ -848,25 +920,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/85c3a014-9087-4eaa-8afe-1f1eb2aaf91b",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/85c3a014-9087-4eaa-8afe-1f1eb2aaf91b/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "85f7c06c-160b-403e-b245-b412265d4c98",
-      "title": "门店店长-宁波杉井奥莱",
-      "company": "Li-Ning",
-      "location": "宁波市, 浙江, 中国",
-      "remote": "unspecified",
-      "department": "VGGW-浙江省宁波市海曙区宁波杉井奥特莱斯广场工厂2店",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-27",
-      "updated": "2026-11-16",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/85f7c06c-160b-403e-b245-b412265d4c98",
-      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/85f7c06c-160b-403e-b245-b412265d4c98/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8c1a6364-3037-4c10-ab28-d191dfd934f6",
@@ -884,7 +938,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/8c1a6364-3037-4c10-ab28-d191dfd934f6",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/8c1a6364-3037-4c10-ab28-d191dfd934f6/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "8f303050-103e-420c-a9c8-7baa4ea218f8",
+      "title": "大店-高薪聘李宁导购/店员/服装销售北京路",
+      "company": "Li-Ning",
+      "location": "广州市, 广东, 中国",
+      "remote": "unspecified",
+      "department": "RGD2-北京路旗舰店",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/8f303050-103e-420c-a9c8-7baa4ea218f8",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/8f303050-103e-420c-a9c8-7baa4ea218f8/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "91c06705-9452-4633-8d54-d4ce9fb14d38",
@@ -902,7 +974,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/91c06705-9452-4633-8d54-d4ce9fb14d38",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/91c06705-9452-4633-8d54-d4ce9fb14d38/apply?pure=1",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "933cb8b3-c31a-44bc-8fbe-e310f790e23c",
+      "title": "急聘服装销售（首创奥莱童装）",
+      "company": "Li-Ning",
+      "location": "昆明市, 云南, 中国",
+      "remote": "unspecified",
+      "department": "NG0F-昆明首创奥莱童装店",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-04",
+      "updated": "2026-12-04",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/933cb8b3-c31a-44bc-8fbe-e310f790e23c",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/933cb8b3-c31a-44bc-8fbe-e310f790e23c/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "963f1478-9ac4-417c-a54a-7e7e12524787",
@@ -920,7 +1010,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/963f1478-9ac4-417c-a54a-7e7e12524787",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/963f1478-9ac4-417c-a54a-7e7e12524787/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "96b73d74-a95b-4960-94fd-a1dad53662fc",
+      "title": "店铺直招-李宁导购/服装销售（番禺天河城）",
+      "company": "Li-Ning",
+      "location": "广州市, 广东, 中国",
+      "remote": "unspecified",
+      "department": "RFNX-番禺天河城店",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-04",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/96b73d74-a95b-4960-94fd-a1dad53662fc",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/96b73d74-a95b-4960-94fd-a1dad53662fc/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "98ada348-1cc4-4690-8473-228bc13de625",
@@ -938,7 +1046,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/98ada348-1cc4-4690-8473-228bc13de625",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/98ada348-1cc4-4690-8473-228bc13de625/apply?pure=1",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "9bfa00d2-3275-45ff-992b-cf12405dec35",
@@ -956,7 +1064,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/9bfa00d2-3275-45ff-992b-cf12405dec35",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/9bfa00d2-3275-45ff-992b-cf12405dec35/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "9cd21020-186b-42ff-9021-1c9f3fb043f2",
@@ -974,7 +1082,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/9cd21020-186b-42ff-9021-1c9f3fb043f2",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/9cd21020-186b-42ff-9021-1c9f3fb043f2/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "9e988309-e133-432e-824a-18265e589e67",
@@ -992,7 +1100,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/9e988309-e133-432e-824a-18265e589e67",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/9e988309-e133-432e-824a-18265e589e67/apply?pure=1",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "9f01c4f6-cb5a-4bac-aabe-79289741f9a7",
@@ -1010,7 +1118,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/9f01c4f6-cb5a-4bac-aabe-79289741f9a7",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/9f01c4f6-cb5a-4bac-aabe-79289741f9a7/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "a0bac2db-bed9-4758-b89a-f2608d2ae253",
@@ -1028,7 +1136,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/a0bac2db-bed9-4758-b89a-f2608d2ae253",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/a0bac2db-bed9-4758-b89a-f2608d2ae253/apply?pure=1",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "a523259e-0747-41ac-b4e4-82beb8db6722",
@@ -1046,25 +1154,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/a523259e-0747-41ac-b4e4-82beb8db6722",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/a523259e-0747-41ac-b4e4-82beb8db6722/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "a5a868d7-f91e-4950-95cd-a2634dd3eb93",
-      "title": "销售顾问-万国",
-      "company": "Li-Ning",
-      "location": "南宁市, 广西, 中国",
-      "remote": "unspecified",
-      "department": "SG19-南宁万国旗舰店",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-18",
-      "updated": "2026-09-18",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/a5a868d7-f91e-4950-95cd-a2634dd3eb93",
-      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/a5a868d7-f91e-4950-95cd-a2634dd3eb93/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "a779ed7a-d0ea-4312-a7b4-90d9e3ca2434",
@@ -1082,7 +1172,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/a779ed7a-d0ea-4312-a7b4-90d9e3ca2434",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/a779ed7a-d0ea-4312-a7b4-90d9e3ca2434/apply?pure=1",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "ac0d48de-b13c-449b-82cb-c7f9d5cff28c",
@@ -1100,7 +1190,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/ac0d48de-b13c-449b-82cb-c7f9d5cff28c",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/ac0d48de-b13c-449b-82cb-c7f9d5cff28c/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "b048a074-9bac-48f9-ab7d-b2f6b5e2eb2a",
@@ -1118,25 +1208,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/b048a074-9bac-48f9-ab7d-b2f6b5e2eb2a",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/b048a074-9bac-48f9-ab7d-b2f6b5e2eb2a/apply?pure=1",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
-      "id": "b1cd67b7-8140-4b2d-8c35-da1cc03e4fe5",
-      "title": "李宁门店店员/导购/销售顾问-天河城童装",
+      "id": "b133be4b-8b0e-4612-8ca5-002d98860fd6",
+      "title": "佛罗伦萨李宁店，服装导购",
       "company": "Li-Ning",
-      "location": "广州市, 广东, 中国",
+      "location": "鄂州市, 湖北, 中国",
       "remote": "unspecified",
-      "department": "RFLE-天河城童装",
+      "department": "QF8U-武汉佛罗伦萨",
       "employment_type": "FULL_TIME",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-11-13",
-      "updated": "2026-11-13",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
       "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/b1cd67b7-8140-4b2d-8c35-da1cc03e4fe5",
-      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/b1cd67b7-8140-4b2d-8c35-da1cc03e4fe5/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/b133be4b-8b0e-4612-8ca5-002d98860fd6",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/b133be4b-8b0e-4612-8ca5-002d98860fd6/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "b23591d8-9d3a-4a43-a7b2-9347057baac2",
@@ -1154,7 +1244,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/b23591d8-9d3a-4a43-a7b2-9347057baac2",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/b23591d8-9d3a-4a43-a7b2-9347057baac2/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "b3d75cac-ab96-4940-ac68-547dad9b1d03",
@@ -1172,7 +1262,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/b3d75cac-ab96-4940-ac68-547dad9b1d03",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/b3d75cac-ab96-4940-ac68-547dad9b1d03/apply?pure=1",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "b5afbc73-d816-4c80-8054-40ed024704c0",
@@ -1190,7 +1280,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/b5afbc73-d816-4c80-8054-40ed024704c0",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/b5afbc73-d816-4c80-8054-40ed024704c0/apply?pure=1",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "be61eda5-5b75-4ae8-96bf-6a035ad53262",
@@ -1208,7 +1298,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/be61eda5-5b75-4ae8-96bf-6a035ad53262",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/be61eda5-5b75-4ae8-96bf-6a035ad53262/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "c35a320b-a759-4486-926f-747c22dcb0f8",
@@ -1226,25 +1316,43 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/c35a320b-a759-4486-926f-747c22dcb0f8",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/c35a320b-a759-4486-926f-747c22dcb0f8/apply?pure=1",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
-      "id": "d0743760-7c34-42fb-aea6-9b28e792cbd6",
-      "title": "店长--白云机场龙店",
+      "id": "c7aa061d-b103-4bd0-9d1e-4355d7ae9c02",
+      "title": "李宁，汉阳杉杉奥莱-导购",
       "company": "Li-Ning",
-      "location": "广州市, 广东, 中国",
+      "location": "武汉市, 湖北, 中国",
       "remote": "unspecified",
-      "department": "RG0R-广州天河城旗舰店",
+      "department": "QGBE-湖北省武汉市汉阳区武汉杉杉工厂店",
       "employment_type": "FULL_TIME",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-08-28",
-      "updated": "2026-10-23",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
       "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/d0743760-7c34-42fb-aea6-9b28e792cbd6",
-      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/d0743760-7c34-42fb-aea6-9b28e792cbd6/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/c7aa061d-b103-4bd0-9d1e-4355d7ae9c02",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/c7aa061d-b103-4bd0-9d1e-4355d7ae9c02/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "cc67c844-c875-43e6-bc6c-fb97ca7b443d",
+      "title": "宜昌兴发广场，招导购",
+      "company": "Li-Ning",
+      "location": "宜昌市, 湖北, 中国",
+      "remote": "unspecified",
+      "department": "QFBY-宜昌兴发广场店",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/cc67c844-c875-43e6-bc6c-fb97ca7b443d",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/cc67c844-c875-43e6-bc6c-fb97ca7b443d/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "d19a03f8-54cb-4d86-a03c-37e28d026a77",
@@ -1262,7 +1370,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/d19a03f8-54cb-4d86-a03c-37e28d026a77",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/d19a03f8-54cb-4d86-a03c-37e28d026a77/apply?pure=1",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "d5ca5384-46dd-4f2f-be88-b2ecdd6826b7",
@@ -1280,7 +1388,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/d5ca5384-46dd-4f2f-be88-b2ecdd6826b7",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/d5ca5384-46dd-4f2f-be88-b2ecdd6826b7/apply?pure=1",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "d60f9a10-fa9e-4ec6-84a8-3f97adb4dec5",
@@ -1298,7 +1406,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/d60f9a10-fa9e-4ec6-84a8-3f97adb4dec5",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/d60f9a10-fa9e-4ec6-84a8-3f97adb4dec5/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "d73a0bcf-adbc-459a-92fe-08e88fdceb4b",
@@ -1316,7 +1424,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/d73a0bcf-adbc-459a-92fe-08e88fdceb4b",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/d73a0bcf-adbc-459a-92fe-08e88fdceb4b/apply?pure=1",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "ddec13a7-964d-4530-8c08-8754b31164dc",
@@ -1334,7 +1442,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/ddec13a7-964d-4530-8c08-8754b31164dc",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/ddec13a7-964d-4530-8c08-8754b31164dc/apply?pure=1",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "dfe61808-a5fb-4117-9fc2-e73f36592180",
+      "title": "销售顾问-广百中怡",
+      "company": "Li-Ning",
+      "location": "",
+      "remote": "unspecified",
+      "department": "R12G-天河广百中怡专柜",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-04",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/dfe61808-a5fb-4117-9fc2-e73f36592180",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/dfe61808-a5fb-4117-9fc2-e73f36592180/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "e6b4d0db-ca9d-44d2-91ee-95085c218a25",
@@ -1352,7 +1478,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/e6b4d0db-ca9d-44d2-91ee-95085c218a25",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/e6b4d0db-ca9d-44d2-91ee-95085c218a25/apply?pure=1",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "e894776a-7e78-4d9f-8f64-d0b660590a60",
@@ -1370,7 +1496,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/e894776a-7e78-4d9f-8f64-d0b660590a60",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/e894776a-7e78-4d9f-8f64-d0b660590a60/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "ead36f3c-9129-4fc4-8561-e818810626a6",
@@ -1388,7 +1514,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/ead36f3c-9129-4fc4-8561-e818810626a6",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/ead36f3c-9129-4fc4-8561-e818810626a6/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "eb744265-5c67-42a1-833b-ecc02c026d88",
@@ -1406,7 +1532,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/eb744265-5c67-42a1-833b-ecc02c026d88",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/eb744265-5c67-42a1-833b-ecc02c026d88/apply?pure=1",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "ec684f26-3e68-4118-af62-2a68cbfe12a8",
@@ -1424,7 +1550,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/ec684f26-3e68-4118-af62-2a68cbfe12a8",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/ec684f26-3e68-4118-af62-2a68cbfe12a8/apply?pure=1",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "ecad1e04-0075-4e1b-8d82-fdcdabbfa949",
@@ -1442,7 +1568,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/ecad1e04-0075-4e1b-8d82-fdcdabbfa949",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/ecad1e04-0075-4e1b-8d82-fdcdabbfa949/apply?pure=1",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "f47f033c-8aad-49d2-9608-d2ec996709f4",
@@ -1460,7 +1586,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/f47f033c-8aad-49d2-9608-d2ec996709f4",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/f47f033c-8aad-49d2-9608-d2ec996709f4/apply?pure=1",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "fb3b7e63-3540-4b71-b2fa-7df980c294bf",
@@ -1478,25 +1604,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/fb3b7e63-3540-4b71-b2fa-7df980c294bf",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/fb3b7e63-3540-4b71-b2fa-7df980c294bf/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "fb97c18d-251d-4f26-ad9b-fd48539e657c",
-      "title": "李宁，新荣天街-导购",
-      "company": "Li-Ning",
-      "location": "武汉市, 湖北, 中国",
-      "remote": "unspecified",
-      "department": "QGBL-湖北省武汉市江岸区龙湖新荣天街店",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-12",
-      "updated": "2026-10-12",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/fb97c18d-251d-4f26-ad9b-fd48539e657c",
-      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/fb97c18d-251d-4f26-ad9b-fd48539e657c/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "fcd25396-b83f-4a9f-958f-b99b54564a7c",
@@ -1514,7 +1622,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/fcd25396-b83f-4a9f-958f-b99b54564a7c",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/fcd25396-b83f-4a9f-958f-b99b54564a7c/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "fd0087d9-c840-4ee0-a1e4-fd4b8fe07711",
@@ -1532,7 +1640,25 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/fd0087d9-c840-4ee0-a1e4-fd4b8fe07711",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/fd0087d9-c840-4ee0-a1e4-fd4b8fe07711/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "fdd13b19-1f22-470f-8213-d4dfb9da5f5d",
+      "title": "李宁，新荣天街-导购",
+      "company": "Li-Ning",
+      "location": "武汉市, 湖北, 中国",
+      "remote": "unspecified",
+      "department": "QGBL-湖北省武汉市江岸区龙湖新荣天街店",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/fdd13b19-1f22-470f-8213-d4dfb9da5f5d",
+      "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/fdd13b19-1f22-470f-8213-d4dfb9da5f5d/apply?pure=1",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "fe2580b3-c576-4505-9fcf-652167714032",
@@ -1550,7 +1676,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/fe2580b3-c576-4505-9fcf-652167714032",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/fe2580b3-c576-4505-9fcf-652167714032/apply?pure=1",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "ffa49f1c-64e7-4fea-86ba-9a61da57301a",
@@ -1563,12 +1689,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://app.mokahr.com/social-recruitment/lining/166080#/job/ffa49f1c-64e7-4fea-86ba-9a61da57301a",
       "apply_url": "https://app.mokahr.com/apply/lining/166080#/job/ffa49f1c-64e7-4fea-86ba-9a61da57301a/apply?pure=1",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     }
   ],
   "ats": "moka",

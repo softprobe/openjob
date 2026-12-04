@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-03T07:08:55Z",
+  "checked_at": "2026-12-04T14:45:47Z",
   "failed_at": null,
-  "etag": "W/\"3705f223bfbccbd24f46731f4d1e07c3\"",
+  "etag": "W/\"9543055211d67bc4ccd1bd086774d764\"",
   "jobs": [
     {
       "id": "4134865009",
@@ -20,7 +20,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4134865009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4134865009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4267145009",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-02",
-      "updated": "2026-11-17",
+      "updated": "2026-12-03",
       "deadline": "",
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4267145009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4267145009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4322558009",
@@ -56,7 +56,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4322558009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4322558009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4387933009",
@@ -74,7 +74,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4387933009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4387933009",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4397621009",
@@ -92,25 +92,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4397621009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4397621009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "4418273009",
-      "title": "Senior Software Engineer | Kimchi Studio",
-      "company": "Cast AI",
-      "location": "Bulgaria; Croatia; Cyprus; Estonia; Finland; Greece; Hungary; Ireland; Latvia; Lithuania; Malta; Moldova; Montenegro; North Macedonia; Poland; Romania; Slovakia; Slovenia; Sweden; Ukraine",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-23",
-      "updated": "2026-11-26",
-      "deadline": "",
-      "source_url": "https://cast.ai/careers/apply/?gh_jid=4418273009",
-      "apply_url": "https://cast.ai/careers/apply/?gh_jid=4418273009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4422166009",
@@ -128,7 +110,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4422166009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4422166009",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4423837009",
@@ -146,7 +128,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4423837009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4423837009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4423859009",
@@ -164,7 +146,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4423859009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4423859009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4425618009",
@@ -182,61 +164,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4425618009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4425618009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "4430812009",
-      "title": "Senior Software Engineer | Kimchi (API Platform Team)",
-      "company": "Cast AI",
-      "location": "Bulgaria; Croatia; Cyprus; Estonia; Finland; Greece; Hungary; Ireland; Latvia; Lithuania; Malta; Moldova; Montenegro; North Macedonia; Poland; Romania; Slovakia; Slovenia; Sweden; Ukraine",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-02",
-      "updated": "2026-11-26",
-      "deadline": "",
-      "source_url": "https://cast.ai/careers/apply/?gh_jid=4430812009",
-      "apply_url": "https://cast.ai/careers/apply/?gh_jid=4430812009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "4430819009",
-      "title": "Senior Software Engineer | Kimchi (Harness Team)",
-      "company": "Cast AI",
-      "location": "Bulgaria; Croatia; Cyprus; Estonia; Finland; Greece; Hungary; Ireland; Latvia; Lithuania; Malta; Moldova; Montenegro; North Macedonia; Poland; Romania; Slovakia; Slovenia; Sweden; Ukraine",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-02",
-      "updated": "2026-11-26",
-      "deadline": "",
-      "source_url": "https://cast.ai/careers/apply/?gh_jid=4430819009",
-      "apply_url": "https://cast.ai/careers/apply/?gh_jid=4430819009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "4430825009",
-      "title": "Senior Software Engineer | Kimchi (Agent Platform Team)",
-      "company": "Cast AI",
-      "location": "Bulgaria; Croatia; Cyprus; Estonia; Finland; Greece; Hungary; Ireland; Latvia; Lithuania; Malta; Moldova; Montenegro; North Macedonia; Poland; Romania; Slovakia; Slovenia; Sweden; Ukraine",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-02",
-      "updated": "2026-11-26",
-      "deadline": "",
-      "source_url": "https://cast.ai/careers/apply/?gh_jid=4430825009",
-      "apply_url": "https://cast.ai/careers/apply/?gh_jid=4430825009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4451243009",
@@ -254,7 +182,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4451243009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4451243009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4451280009",
@@ -272,7 +200,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4451280009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4451280009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4453576009",
@@ -290,25 +218,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4453576009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4453576009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "4455375009",
-      "title": "Global Accounts Client Partner | US",
-      "company": "Cast AI",
-      "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Charlotte, North Carolina, United States; New York, New York, United States; Raleigh, North Carolina, United States; Seattle, Washington, United States",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-19",
-      "updated": "2026-11-13",
-      "deadline": "",
-      "source_url": "https://cast.ai/careers/apply/?gh_jid=4455375009",
-      "apply_url": "https://cast.ai/careers/apply/?gh_jid=4455375009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4466998009",
@@ -326,7 +236,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4466998009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4466998009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4467002009",
@@ -344,7 +254,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4467002009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4467002009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4467003009",
@@ -362,7 +272,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4467003009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4467003009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4467006009",
@@ -380,7 +290,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4467006009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4467006009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4467010009",
@@ -398,7 +308,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4467010009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4467010009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4467013009",
@@ -416,7 +326,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4467013009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4467013009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4483424009",
@@ -434,7 +344,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4483424009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4483424009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4503148009",
@@ -452,7 +362,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4503148009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4503148009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4504639009",
@@ -470,7 +380,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4504639009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4504639009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4504642009",
@@ -488,7 +398,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4504642009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4504642009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4504643009",
@@ -506,7 +416,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4504643009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4504643009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4525064009",
@@ -524,7 +434,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4525064009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4525064009",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "4525148009",
@@ -542,7 +452,7 @@
       "source_url": "https://cast.ai/careers/apply/?gh_jid=4525148009",
       "apply_url": "https://cast.ai/careers/apply/?gh_jid=4525148009",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     }
   ],
   "ats": "greenhouse",

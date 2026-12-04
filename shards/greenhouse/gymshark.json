@@ -1,27 +1,9 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-03T07:08:55Z",
+  "checked_at": "2026-12-04T14:45:47Z",
   "failed_at": null,
-  "etag": "W/\"6a29d4b0e3ab5567c7eb889652283b27\"",
+  "etag": "W/\"a2c599b85f1bfbe4487d32a080c7d573\"",
   "jobs": [
-    {
-      "id": "4960305101",
-      "title": "Supply Planning Coordinator (12 Month FTC)",
-      "company": "Gymshark",
-      "location": "Solihull, England, United Kingdom",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-25",
-      "updated": "2026-11-30",
-      "deadline": "",
-      "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4960305101",
-      "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4960305101",
-      "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
     {
       "id": "4978978101",
       "title": "Senior Creator Marketing Executive",
@@ -38,61 +20,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4978978101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4978978101",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "4981295101",
-      "title": "Department Manager",
-      "company": "Gymshark",
-      "location": "New York, New York, United States",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-21",
-      "updated": "2026-11-19",
-      "deadline": "",
-      "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4981295101",
-      "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4981295101",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "5042226101",
-      "title": "Floor Lead - Retail Operations",
-      "company": "Gymshark",
-      "location": "New York, New York, United States",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-19",
-      "updated": "2026-11-19",
-      "deadline": "",
-      "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5042226101",
-      "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5042226101",
-      "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "5043211101",
-      "title": "Creator Marketing Executive (12-month FTC)",
-      "company": "Gymshark",
-      "location": "Solihull, England, United Kingdom",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-20",
-      "updated": "2026-11-30",
-      "deadline": "",
-      "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5043211101",
-      "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5043211101",
-      "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "5044086101",
@@ -110,7 +38,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     }
   ],
   "ats": "greenhouse",

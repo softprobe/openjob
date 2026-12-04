@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-03T07:08:55Z",
+  "checked_at": "2026-12-04T14:45:47Z",
   "failed_at": null,
-  "etag": "W/\"25eaebd6c835f6c8ab8d8203bf827660\"",
+  "etag": "W/\"80d03a1b2fa5c5bd1ffe8a4689e7a586\"",
   "jobs": [
     {
       "id": "5691478",
@@ -20,7 +20,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=5691478",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=5691478",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "5740948",
@@ -38,7 +38,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=5740948",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=5740948",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "6087213",
@@ -56,7 +56,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6087213",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6087213",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "6121450",
@@ -74,7 +74,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121450",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121450",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "6121464",
@@ -92,7 +92,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121464",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121464",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "6121543",
@@ -110,7 +110,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121543",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121543",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "6121551",
@@ -128,7 +128,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121551",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121551",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "6510646",
@@ -146,7 +146,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6510646",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6510646",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "6659114",
@@ -164,25 +164,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6659114",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6659114",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "6894747",
-      "title": "Sr. Machine Learning Engineer, Applied Science",
-      "company": "Pinterest",
-      "location": "San Francisco, CA, US; Remote, US",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2025-05-19",
-      "updated": "2026-11-06",
-      "deadline": "",
-      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6894747",
-      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6894747",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "6922682",
@@ -200,7 +182,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6922682",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=6922682",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7437356",
@@ -218,7 +200,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7437356",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7437356",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7473497",
@@ -236,7 +218,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7473497",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7473497",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7494650",
@@ -254,7 +236,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7494650",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7494650",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7494668",
@@ -272,7 +254,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7494668",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7494668",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7507652",
@@ -290,7 +272,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7507652",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7507652",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7577227",
@@ -308,7 +290,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7577227",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7577227",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7656243",
@@ -326,7 +308,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7656243",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7656243",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7678354",
@@ -344,7 +326,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7678354",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7678354",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7683734",
@@ -362,7 +344,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7683734",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7683734",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7683977",
@@ -380,7 +362,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7683977",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7683977",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7683981",
@@ -398,7 +380,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7683981",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7683981",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7685466",
@@ -416,7 +398,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7685466",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7685466",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7697137",
@@ -434,7 +416,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7697137",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7697137",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7718015",
@@ -452,7 +434,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7718015",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7718015",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7746946",
@@ -470,7 +452,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7746946",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7746946",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7770946",
@@ -488,7 +470,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7770946",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7770946",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7770970",
@@ -506,7 +488,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7770970",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7770970",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7832348",
@@ -524,25 +506,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7832348",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7832348",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "7838577",
-      "title": "Software Engineer Intern 2027 (USA)",
-      "company": "Pinterest",
-      "location": "San Francisco, CA, US; Remote, US",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "INTERN",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-01",
-      "updated": "2026-11-06",
-      "deadline": "",
-      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838577",
-      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838577",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7940537",
@@ -555,30 +519,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-11",
-      "updated": "2026-11-25",
+      "updated": "2026-12-03",
       "deadline": "",
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7940537",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7940537",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "7957635",
-      "title": "Manager II, Engineering, Serving Infrastructure",
-      "company": "Pinterest",
-      "location": "Palo Alto, CA, US; San Francisco, CA, US",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-05",
-      "updated": "2026-11-06",
-      "deadline": "",
-      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7957635",
-      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7957635",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7959458",
@@ -596,7 +542,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7959458",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7959458",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7985302",
@@ -614,7 +560,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7985302",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7985302",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7986197",
@@ -632,7 +578,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7986197",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7986197",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7987854",
@@ -650,7 +596,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7987854",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7987854",
       "first_seen": "2026-11-17T15:56:57Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7987856",
@@ -668,7 +614,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7987856",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7987856",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "7990090",
@@ -686,25 +632,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7990090",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7990090",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8001932",
-      "title": "Staff Data Scientist, Forecasting",
-      "company": "Pinterest",
-      "location": "San Francisco, CA, US; Remote, US",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-06-23",
-      "updated": "2026-11-06",
-      "deadline": "",
-      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8001932",
-      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8001932",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8011547",
@@ -722,7 +650,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8011547",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8011547",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8015346",
@@ -740,7 +668,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015346",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015346",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8015360",
@@ -758,7 +686,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015360",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015360",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8015362",
@@ -776,7 +704,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015362",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015362",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8015504",
@@ -794,7 +722,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015504",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015504",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8015543",
@@ -812,7 +740,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015543",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8015543",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8016626",
@@ -830,25 +758,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8016626",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8016626",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8016642",
-      "title": "Client Account Manager II",
-      "company": "Pinterest",
-      "location": "Singapore, SG",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-22",
-      "updated": "2026-11-10",
-      "deadline": "",
-      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8016642",
-      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8016642",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8016646",
@@ -866,7 +776,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8016646",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8016646",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8027430",
@@ -884,7 +794,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8027430",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8027430",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8046838",
@@ -902,7 +812,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8046838",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8046838",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8049465",
@@ -920,7 +830,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8049465",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8049465",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8055266",
@@ -938,25 +848,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8055266",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8055266",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8075888",
-      "title": "Staff Software Engineer, Web Product Enablement",
-      "company": "Pinterest",
-      "location": "San Francisco, CA, US; Remote, CA, US",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-10",
-      "updated": "2026-11-06",
-      "deadline": "",
-      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8075888",
-      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8075888",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8081002",
@@ -974,7 +866,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8081002",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8081002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8115849",
@@ -992,7 +884,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8115849",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8115849",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8129654",
@@ -1010,7 +902,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8129654",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8129654",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8131793",
@@ -1028,7 +920,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8131793",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8131793",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8138034",
@@ -1046,7 +938,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138034",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138034",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8138039",
@@ -1064,7 +956,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8138080",
@@ -1082,7 +974,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8138090",
@@ -1100,7 +992,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8138097",
@@ -1118,7 +1010,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138097",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138097",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8139439",
@@ -1136,7 +1028,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8139439",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8139439",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8140140",
@@ -1154,7 +1046,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140140",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8140169",
@@ -1172,7 +1064,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140169",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8140217",
@@ -1190,7 +1082,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8162539",
@@ -1208,7 +1100,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8162539",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8162539",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8201668",
@@ -1226,7 +1118,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8201668",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8201668",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8208419",
@@ -1244,7 +1136,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8208419",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8208419",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8209014",
@@ -1262,7 +1154,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8209014",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8209014",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8209050",
@@ -1280,7 +1172,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8209050",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8209050",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8209814",
@@ -1298,7 +1190,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8209814",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8209814",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8213988",
@@ -1316,7 +1208,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8213988",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8214745",
@@ -1334,7 +1226,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214745",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214745",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8214757",
@@ -1352,7 +1244,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214757",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214757",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8214783",
@@ -1370,7 +1262,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214783",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214783",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8214788",
@@ -1388,7 +1280,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8219728",
@@ -1406,7 +1298,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8219728",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8219728",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8226882",
@@ -1424,7 +1316,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8226882",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8226882",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8227344",
@@ -1442,7 +1334,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8227344",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8227344",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8230775",
@@ -1460,25 +1352,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8230775",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8230775",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8230778",
-      "title": "Sr. Security Software Engineer, Security Operations",
-      "company": "Pinterest",
-      "location": "San Francisco, CA, US; Remote, US",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-01",
-      "updated": "2026-11-17",
-      "deadline": "",
-      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8230778",
-      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8230778",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8231071",
@@ -1496,7 +1370,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8231071",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8231071",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8233213",
@@ -1514,7 +1388,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8233213",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8233213",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8234110",
@@ -1532,7 +1406,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234110",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234110",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8234538",
@@ -1550,7 +1424,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234538",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234538",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8234540",
@@ -1568,7 +1442,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234540",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234540",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8234555",
@@ -1581,12 +1455,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-30",
-      "updated": "2026-11-25",
+      "updated": "2026-12-03",
       "deadline": "",
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234555",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8234555",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8238389",
@@ -1604,7 +1478,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8238389",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8238389",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8238679",
@@ -1622,7 +1496,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8238679",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8238679",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8238682",
@@ -1640,7 +1514,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8238682",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8238682",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8239002",
@@ -1658,7 +1532,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8239002",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8239002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8239425",
@@ -1676,7 +1550,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8239425",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8239425",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8239954",
@@ -1694,7 +1568,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8239954",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8239954",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8240355",
@@ -1712,7 +1586,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8240355",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8240355",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8244282",
@@ -1730,7 +1604,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244282",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244282",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8244922",
@@ -1748,7 +1622,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244922",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244922",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8247246",
@@ -1766,11 +1640,11 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8247246",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8247246",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8247248",
-      "title": "Integrated Marketing Manager",
+      "title": "Senior Manager, Integrated Marketing Manager",
       "company": "Pinterest",
       "location": "Singapore, SG",
       "remote": "unspecified",
@@ -1779,12 +1653,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-08",
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "deadline": "",
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8247248",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8247248",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8247874",
@@ -1802,7 +1676,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8247874",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8247874",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8248057",
@@ -1820,7 +1694,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8248057",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8248057",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8249279",
@@ -1838,7 +1712,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8249279",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8249279",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8258175",
@@ -1856,7 +1730,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8258175",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8258175",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8260075",
@@ -1874,7 +1748,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8260075",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8260075",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8262940",
@@ -1892,7 +1766,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8262940",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8262940",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8263122",
@@ -1910,7 +1784,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8263122",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8263122",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8267725",
@@ -1928,7 +1802,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8267725",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8267725",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8268336",
@@ -1946,7 +1820,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268336",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268336",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8268340",
@@ -1964,7 +1838,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268340",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268340",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8268344",
@@ -1982,7 +1856,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268344",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268344",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8269069",
@@ -2000,7 +1874,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8269069",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8269069",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8274384",
@@ -2018,7 +1892,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8274384",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8274384",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8274387",
@@ -2036,7 +1910,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8274387",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8274387",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8279563",
@@ -2054,7 +1928,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8279563",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8279563",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8280111",
@@ -2072,7 +1946,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8280111",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8280111",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8280215",
@@ -2090,7 +1964,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8280215",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8280215",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8282903",
@@ -2108,7 +1982,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8282903",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8282903",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8302281",
@@ -2126,7 +2000,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8302281",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8302281",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8304896",
@@ -2144,7 +2018,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8304896",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8304896",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8312674",
@@ -2162,7 +2036,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8312674",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8312674",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8319154",
@@ -2180,7 +2054,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8319154",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8319154",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8324804",
@@ -2198,7 +2072,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8324804",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8324804",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8325601",
@@ -2216,7 +2090,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8325601",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8325601",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8328631",
@@ -2234,7 +2108,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8328631",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8328631",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8328868",
@@ -2252,7 +2126,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8328868",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8328868",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8331360",
@@ -2270,7 +2144,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8331360",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8331360",
       "first_seen": "2026-11-17T15:56:57Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8331469",
@@ -2283,12 +2157,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-09",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "deadline": "",
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8331469",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8331469",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8334144",
@@ -2306,7 +2180,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334144",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334144",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8334878",
@@ -2324,7 +2198,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334878",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334878",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8334884",
@@ -2342,7 +2216,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334884",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334884",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8336035",
@@ -2360,7 +2234,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336035",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336035",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8336037",
@@ -2378,7 +2252,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336037",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336037",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8336944",
@@ -2396,7 +2270,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336944",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8336944",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8346516",
@@ -2414,7 +2288,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8346516",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8346516",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8347744",
@@ -2432,7 +2306,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8347744",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8347744",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8349975",
@@ -2450,7 +2324,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8349975",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8349975",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8350814",
@@ -2468,7 +2342,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8350814",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8350814",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8351619",
@@ -2486,7 +2360,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8351619",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8351619",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8354411",
@@ -2504,7 +2378,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8354411",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8354411",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8357828",
@@ -2522,7 +2396,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8357828",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8357828",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8368950",
@@ -2540,7 +2414,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8368950",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8368950",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8369211",
@@ -2558,7 +2432,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8369211",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8369211",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8376163",
@@ -2576,7 +2450,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8376163",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8376163",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8381752",
@@ -2594,7 +2468,25 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8381752",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8381752",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "8384746",
+      "title": "Data Science Manager II, Search Quality & Intelligence",
+      "company": "Pinterest",
+      "location": "San Francisco, CA, US; Remote, US",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384746",
+      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384746",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8384879",
@@ -2612,7 +2504,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384879",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384879",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8384909",
@@ -2630,7 +2522,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384909",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384909",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8386360",
@@ -2648,7 +2540,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8386360",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8386360",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8395884",
@@ -2666,7 +2558,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8395884",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8395884",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8399210",
@@ -2684,25 +2576,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399210",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399210",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-03T07:08:55Z"
-    },
-    {
-      "id": "8401528",
-      "title": "Global Privacy Operations Manager",
-      "company": "Pinterest",
-      "location": "Dublin, IE",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-24",
-      "updated": "2026-11-25",
-      "deadline": "",
-      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8401528",
-      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8401528",
-      "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8402791",
@@ -2720,7 +2594,7 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402791",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402791",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
     },
     {
       "id": "8410813",
@@ -2738,7 +2612,61 @@
       "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8410813",
       "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8410813",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-03T07:08:55Z"
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "8414600",
+      "title": "Data Science Manager II, Content",
+      "company": "Pinterest",
+      "location": "San Francisco, CA, US; Remote, US",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414600",
+      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414600",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "8430190",
+      "title": "Payroll Analyst II, Americas",
+      "company": "Pinterest",
+      "location": "Chicago, IL, US; Remote, US",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430190",
+      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430190",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
+    },
+    {
+      "id": "8442775",
+      "title": "Sr. Industry Manager, Food",
+      "company": "Pinterest",
+      "location": "New York, NY, US",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-03",
+      "deadline": "",
+      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8442775",
+      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8442775",
+      "first_seen": "2026-12-04T14:45:47Z",
+      "last_checked": "2026-12-04T14:45:47Z"
     }
   ],
   "ats": "greenhouse",
