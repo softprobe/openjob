@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-04T14:45:47Z",
+  "checked_at": "2026-12-05T15:33:19Z",
   "failed_at": null,
-  "etag": "W/\"22c58d1c1032b0b892590c3d5b57729f\"",
+  "etag": "W/\"01d467c78d95dc889320cbbcfa408707\"",
   "jobs": [
     {
       "id": "4053828006",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/propublica/jobs/4053828006",
       "apply_url": "https://job-boards.greenhouse.io/propublica/jobs/4053828006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4085663006",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2023-04-07",
-      "updated": "2026-11-13",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/propublica/jobs/4085663006",
       "apply_url": "https://job-boards.greenhouse.io/propublica/jobs/4085663006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4617572006",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/propublica/jobs/4617572006",
       "apply_url": "https://job-boards.greenhouse.io/propublica/jobs/4617572006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4732092006",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/propublica/jobs/4732092006",
       "apply_url": "https://job-boards.greenhouse.io/propublica/jobs/4732092006",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     }
   ],
   "ats": "greenhouse",

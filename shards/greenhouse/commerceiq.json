@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-04T14:45:47Z",
+  "checked_at": "2026-12-05T15:33:19Z",
   "failed_at": null,
-  "etag": "W/\"11cd305822e7bf5d76b6b6ef5694d609\"",
+  "etag": "W/\"13ba9a830b8060be9f1a6755d55614bd\"",
   "jobs": [
     {
       "id": "6657889003",
@@ -15,12 +15,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2025-07-22",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/6657889003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/6657889003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "6657902003",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2025-07-22",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/6657902003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/6657902003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "6657907003",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2025-07-22",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/6657907003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/6657907003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "7782529003",
@@ -69,12 +69,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-24",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/7782529003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/7782529003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "7801532003",
@@ -87,12 +87,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-09",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/7801532003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/7801532003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "7868669003",
@@ -105,12 +105,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-14",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/7868669003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/7868669003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "7983633003",
@@ -123,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-14",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/7983633003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/7983633003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "8028343003",
@@ -141,12 +141,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-14",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8028343003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8028343003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "8041108003",
@@ -159,12 +159,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8041108003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8041108003",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "8041156003",
@@ -177,12 +177,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8041156003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8041156003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "8045817003",
@@ -195,12 +195,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045817003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045817003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "8045822003",
@@ -213,12 +213,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045822003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045822003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "8045855003",
@@ -231,12 +231,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-02",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045855003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045855003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "8045882003",
@@ -249,12 +249,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-02",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045882003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045882003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "8203574003",
@@ -267,12 +267,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-02",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8203574003",
       "apply_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8203574003",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     }
   ],
   "ats": "greenhouse",

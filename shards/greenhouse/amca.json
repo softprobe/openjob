@@ -1,45 +1,9 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-04T14:45:47Z",
+  "checked_at": "2026-12-05T15:33:19Z",
   "failed_at": null,
-  "etag": "W/\"faadb27974b76c035e634306b8a1654d\"",
+  "etag": "W/\"6ef82759cdd453ce2c6b2f71b99d3c18\"",
   "jobs": [
-    {
-      "id": "4226937009",
-      "title": "Technical Recruiter",
-      "company": "Amca",
-      "location": "El Segundo, CA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-04-20",
-      "updated": "2026-11-12",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/amca/jobs/4226937009",
-      "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4226937009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
-    },
-    {
-      "id": "4239625009",
-      "title": "Product Manager",
-      "company": "Amca",
-      "location": "El Segundo, CA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-05-04",
-      "updated": "2026-08-12",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/amca/jobs/4239625009",
-      "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4239625009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
-    },
     {
       "id": "4253309009",
       "title": "Open Application, Business Operations",
@@ -56,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/amca/jobs/4253309009",
       "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4253309009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4253383009",
@@ -74,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/amca/jobs/4253383009",
       "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4253383009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4253387009",
@@ -92,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/amca/jobs/4253387009",
       "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4253387009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4253389009",
@@ -110,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/amca/jobs/4253389009",
       "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4253389009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4253390009",
@@ -128,25 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/amca/jobs/4253390009",
       "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4253390009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
-    },
-    {
-      "id": "4304409009",
-      "title": "Senior/Principal Design Reliability Engineer",
-      "company": "Amca",
-      "location": "El Segundo, CA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-01",
-      "updated": "2026-07-27",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/amca/jobs/4304409009",
-      "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4304409009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4396629009",
@@ -164,43 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/amca/jobs/4396629009",
       "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4396629009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
-    },
-    {
-      "id": "4487618009",
-      "title": "Senior Analyst, Strategy & Finance",
-      "company": "Amca",
-      "location": "Washington, D.C.",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-13",
-      "updated": "2026-11-13",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/amca/jobs/4487618009",
-      "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4487618009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
-    },
-    {
-      "id": "4522706009",
-      "title": "AP Manager",
-      "company": "Amca",
-      "location": "El Segundo, CA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-24",
-      "updated": "2026-11-25",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/amca/jobs/4522706009",
-      "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4522706009",
-      "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     }
   ],
   "ats": "greenhouse",

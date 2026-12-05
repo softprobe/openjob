@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-04T14:45:47Z",
+  "checked_at": "2026-12-05T15:33:19Z",
   "failed_at": null,
-  "etag": "W/\"956ab453400aba1087b45f7b3f9dfcca\"",
+  "etag": "W/\"5d6803699ad4cc72be16803260c44117\"",
   "jobs": [
     {
       "id": "4891670004",
@@ -15,12 +15,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2023-05-31",
-      "updated": "2026-08-25",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/neuehealth/jobs/4891670004",
       "apply_url": "https://job-boards.greenhouse.io/neuehealth/jobs/4891670004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "6174269004",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-24",
-      "updated": "2026-11-11",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6174269004",
       "apply_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6174269004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "6174271004",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-24",
-      "updated": "2026-11-11",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6174271004",
       "apply_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6174271004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "6242544004",
@@ -69,12 +69,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-23",
-      "updated": "2026-11-23",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6242544004",
       "apply_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6242544004",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "6270579004",
@@ -87,12 +87,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6270579004",
       "apply_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6270579004",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     }
   ],
   "ats": "greenhouse",

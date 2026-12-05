@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-04T14:45:47Z",
+  "checked_at": "2026-12-05T15:33:19Z",
   "failed_at": null,
-  "etag": "W/\"748ef41c2aae4ccee4be5a2f352698af\"",
+  "etag": "W/\"5c6ff7893c67cd8ab9792fd2be1c4f67\"",
   "jobs": [
     {
       "id": "4449231006",
@@ -15,30 +15,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2025-02-25",
-      "updated": "2026-09-24",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4449231006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4449231006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
-    },
-    {
-      "id": "4589551006",
-      "title": "Lead Community Health Worker",
-      "company": "Akido",
-      "location": "Los Angeles",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2025-08-03",
-      "updated": "2026-11-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4589551006",
-      "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4589551006",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4613625006",
@@ -56,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4613625006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4613625006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4615991006",
@@ -74,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4615991006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4615991006",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4615994006",
@@ -92,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4615994006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4615994006",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4646552006",
@@ -110,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4646552006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4646552006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4650872006",
@@ -128,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4650872006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4650872006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4700647006",
@@ -141,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-29",
-      "updated": "2026-10-28",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4700647006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4700647006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4710623006",
@@ -159,12 +141,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-16",
-      "updated": "2026-09-24",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4710623006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4710623006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4710630006",
@@ -177,12 +159,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-16",
-      "updated": "2026-09-24",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4710630006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4710630006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4710635006",
@@ -200,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4710635006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4710635006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4710642006",
@@ -213,12 +195,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-16",
-      "updated": "2026-09-24",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4710642006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4710642006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4713939006",
@@ -236,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4713939006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4713939006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4713970006",
@@ -254,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4713970006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4713970006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4714809006",
@@ -272,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4714809006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4714809006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4717304006",
@@ -290,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4717304006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4717304006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4719904006",
@@ -308,7 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4719904006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4719904006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4723392006",
@@ -326,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4723392006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4723392006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4724177006",
@@ -344,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4724177006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4724177006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4724400006",
@@ -362,7 +344,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4724400006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4724400006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4725091006",
@@ -380,7 +362,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4725091006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4725091006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4725498006",
@@ -398,7 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4725498006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4725498006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4726911006",
@@ -416,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4726911006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4726911006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4728975006",
@@ -434,7 +416,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4728975006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4728975006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4729061006",
@@ -452,7 +434,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4729061006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4729061006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4729324006",
@@ -470,7 +452,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4729324006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4729324006",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4730917006",
@@ -488,7 +470,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4730917006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4730917006",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4731340006",
@@ -506,7 +488,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4731340006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4731340006",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4731413006",
@@ -524,7 +506,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4731413006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4731413006",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4731900006",
@@ -542,7 +524,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4731900006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4731900006",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4731987006",
@@ -560,7 +542,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4731987006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4731987006",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4733228006",
@@ -578,7 +560,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733228006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733228006",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4733230006",
@@ -596,7 +578,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733230006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733230006",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4733793006",
@@ -614,43 +596,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733793006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733793006",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-04T14:45:47Z"
-    },
-    {
-      "id": "4733930006",
-      "title": "Physician Associate (Physician Assistant) | Kern Street Medicine",
-      "company": "Akido",
-      "location": "Bakersfield, CA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-03",
-      "updated": "2026-12-03",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733930006",
-      "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733930006",
-      "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-04T14:45:47Z"
-    },
-    {
-      "id": "4733939006",
-      "title": "Nurse Practitioner | Kern Street Medicine",
-      "company": "Akido",
-      "location": "Bakersfield, CA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-03",
-      "updated": "2026-12-03",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733939006",
-      "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733939006",
-      "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "4733941006",
@@ -668,7 +614,7 @@
       "source_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733941006",
       "apply_url": "https://job-boards.greenhouse.io/akidolabs/jobs/4733941006",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     }
   ],
   "ats": "greenhouse",

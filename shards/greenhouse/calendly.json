@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-04T14:45:47Z",
+  "checked_at": "2026-12-05T15:33:19Z",
   "failed_at": null,
-  "etag": "W/\"fda1dfdd01caa2c9ce7190e23b75da92\"",
+  "etag": "W/\"758d4277f9ac50af91e70d9ada3b6086\"",
   "jobs": [
     {
       "id": "8646568002",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/calendly/jobs/8646568002",
       "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8646568002",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "8728555002",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/calendly/jobs/8728555002",
       "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8728555002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "8790919002",
@@ -56,25 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/calendly/jobs/8790919002",
       "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8790919002",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-04T14:45:47Z"
-    },
-    {
-      "id": "8846049002",
-      "title": "Senior Full Stack Engineer, Website Development",
-      "company": "Calendly",
-      "location": "Remote - US",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-28",
-      "updated": "2026-09-28",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/calendly/jobs/8846049002",
-      "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8846049002",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "8860525002",
@@ -92,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/calendly/jobs/8860525002",
       "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8860525002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     }
   ],
   "ats": "greenhouse",

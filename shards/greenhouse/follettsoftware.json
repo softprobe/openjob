@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-04T14:45:47Z",
+  "checked_at": "2026-12-05T15:33:19Z",
   "failed_at": null,
-  "etag": "W/\"ccf9ca9e2557bb69ffd8db2267f202e9\"",
+  "etag": "W/\"08e720b4afc5a88d26031ea7cf994853\"",
   "jobs": [
     {
       "id": "5209314008",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5209314008",
       "apply_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5209314008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "5257514008",
@@ -38,11 +38,11 @@
       "source_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5257514008",
       "apply_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5257514008",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "5448216008",
-      "title": "Revenue Accounting Manager (Individual Contributor)",
+      "title": "Revenue Accounting Manager",
       "company": "Follett Software, LLC",
       "location": "Remote - USA",
       "remote": "remote",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-09",
-      "updated": "2026-10-29",
+      "updated": "2026-12-04",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5448216008",
       "apply_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5448216008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "5479730008",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5479730008",
       "apply_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5479730008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "5492281008",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5492281008",
       "apply_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5492281008",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
     },
     {
       "id": "5492351008",
@@ -110,7 +110,25 @@
       "source_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5492351008",
       "apply_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5492351008",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-04T14:45:47Z"
+      "last_checked": "2026-12-05T15:33:19Z"
+    },
+    {
+      "id": "5492961008",
+      "title": "Manager, Solutions Consulting",
+      "company": "Follett Software, LLC",
+      "location": "USA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-03",
+      "updated": "2026-12-04",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5492961008",
+      "apply_url": "https://job-boards.greenhouse.io/follettsoftware/jobs/5492961008",
+      "first_seen": "2026-12-05T15:33:19Z",
+      "last_checked": "2026-12-05T15:33:19Z"
     }
   ],
   "ats": "greenhouse",
