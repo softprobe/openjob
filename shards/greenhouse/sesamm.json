@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-05T15:33:19Z",
+  "checked_at": "2026-12-06T15:36:55Z",
   "failed_at": null,
   "etag": "W/\"849a1614e2bdaf448e80a3de9872af2d\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/sesamm/jobs/4078077004",
       "apply_url": "https://job-boards.greenhouse.io/sesamm/jobs/4078077004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "6269967004",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/sesamm/jobs/6269967004",
       "apply_url": "https://job-boards.greenhouse.io/sesamm/jobs/6269967004",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "6269992004",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/sesamm/jobs/6269992004",
       "apply_url": "https://job-boards.greenhouse.io/sesamm/jobs/6269992004",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "6269993004",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/sesamm/jobs/6269993004",
       "apply_url": "https://job-boards.greenhouse.io/sesamm/jobs/6269993004",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "6269995004",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/sesamm/jobs/6269995004",
       "apply_url": "https://job-boards.greenhouse.io/sesamm/jobs/6269995004",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     }
   ],
   "ats": "greenhouse",

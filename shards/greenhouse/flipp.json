@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-05T15:33:19Z",
+  "checked_at": "2026-12-06T15:36:55Z",
   "failed_at": null,
   "etag": "W/\"4b7aac88db91455f5fc277c9a20764b5\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/flipp/jobs/8142672",
       "apply_url": "https://job-boards.greenhouse.io/flipp/jobs/8142672",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "8162784",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/flipp/jobs/8162784",
       "apply_url": "https://job-boards.greenhouse.io/flipp/jobs/8162784",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "8231497",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/flipp/jobs/8231497",
       "apply_url": "https://job-boards.greenhouse.io/flipp/jobs/8231497",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "8242148",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/flipp/jobs/8242148",
       "apply_url": "https://job-boards.greenhouse.io/flipp/jobs/8242148",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "8247226",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/flipp/jobs/8247226",
       "apply_url": "https://job-boards.greenhouse.io/flipp/jobs/8247226",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "8328301",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/flipp/jobs/8328301",
       "apply_url": "https://job-boards.greenhouse.io/flipp/jobs/8328301",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "8348711",
@@ -128,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/flipp/jobs/8348711",
       "apply_url": "https://job-boards.greenhouse.io/flipp/jobs/8348711",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "8353440",
@@ -146,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/flipp/jobs/8353440",
       "apply_url": "https://job-boards.greenhouse.io/flipp/jobs/8353440",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "8353451",
@@ -164,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/flipp/jobs/8353451",
       "apply_url": "https://job-boards.greenhouse.io/flipp/jobs/8353451",
       "first_seen": "2026-11-17T15:56:57Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "8415087",
@@ -182,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/flipp/jobs/8415087",
       "apply_url": "https://job-boards.greenhouse.io/flipp/jobs/8415087",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     }
   ],
   "ats": "greenhouse",

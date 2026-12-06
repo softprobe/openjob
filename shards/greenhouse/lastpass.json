@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-05T15:33:19Z",
+  "checked_at": "2026-12-06T15:36:55Z",
   "failed_at": null,
   "etag": "W/\"a612a6e9512fe8465ea104311e77515f\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/lastpass/jobs/4465515005",
       "apply_url": "https://job-boards.greenhouse.io/lastpass/jobs/4465515005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4692038005",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/lastpass/jobs/4692038005",
       "apply_url": "https://job-boards.greenhouse.io/lastpass/jobs/4692038005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4731058005",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/lastpass/jobs/4731058005",
       "apply_url": "https://job-boards.greenhouse.io/lastpass/jobs/4731058005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4742379005",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/lastpass/jobs/4742379005",
       "apply_url": "https://job-boards.greenhouse.io/lastpass/jobs/4742379005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4744514005",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/lastpass/jobs/4744514005",
       "apply_url": "https://job-boards.greenhouse.io/lastpass/jobs/4744514005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4747968005",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/lastpass/jobs/4747968005",
       "apply_url": "https://job-boards.greenhouse.io/lastpass/jobs/4747968005",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4748418005",
@@ -128,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/lastpass/jobs/4748418005",
       "apply_url": "https://job-boards.greenhouse.io/lastpass/jobs/4748418005",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4753357005",
@@ -146,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/lastpass/jobs/4753357005",
       "apply_url": "https://job-boards.greenhouse.io/lastpass/jobs/4753357005",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4754977005",
@@ -164,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/lastpass/jobs/4754977005",
       "apply_url": "https://job-boards.greenhouse.io/lastpass/jobs/4754977005",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4757174005",
@@ -182,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/lastpass/jobs/4757174005",
       "apply_url": "https://job-boards.greenhouse.io/lastpass/jobs/4757174005",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     }
   ],
   "ats": "greenhouse",

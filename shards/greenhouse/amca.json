@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-05T15:33:19Z",
+  "checked_at": "2026-12-06T15:36:55Z",
   "failed_at": null,
   "etag": "W/\"6ef82759cdd453ce2c6b2f71b99d3c18\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/amca/jobs/4253309009",
       "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4253309009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4253383009",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/amca/jobs/4253383009",
       "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4253383009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4253387009",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/amca/jobs/4253387009",
       "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4253387009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4253389009",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/amca/jobs/4253389009",
       "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4253389009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4253390009",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/amca/jobs/4253390009",
       "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4253390009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     },
     {
       "id": "4396629009",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/amca/jobs/4396629009",
       "apply_url": "https://job-boards.greenhouse.io/amca/jobs/4396629009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-05T15:33:19Z"
+      "last_checked": "2026-12-06T15:36:55Z"
     }
   ],
   "ats": "greenhouse",
