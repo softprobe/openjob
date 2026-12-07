@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-06T15:36:55Z",
+  "checked_at": "2026-12-07T19:10:12Z",
   "failed_at": null,
-  "etag": "W/\"a2c599b85f1bfbe4487d32a080c7d573\"",
+  "etag": "W/\"d6c14e7d735a24d5009a4046ccd452ed\"",
   "jobs": [
     {
       "id": "4978978101",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4978978101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4978978101",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "5044086101",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-22",
-      "updated": "2026-11-22",
-      "deadline": "2026-12-06",
+      "updated": "2026-12-06",
+      "deadline": "2026-12-11",
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     }
   ],
   "ats": "greenhouse",

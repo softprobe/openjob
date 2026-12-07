@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-06T15:36:55Z",
+  "checked_at": "2026-12-07T19:10:12Z",
   "failed_at": null,
-  "etag": "W/\"804d5a2c0b0fdb093793a46aa664736e\"",
+  "etag": "W/\"35aa5a29db64c2a64c20b0531859f947\"",
   "jobs": [
     {
       "id": "4485442009",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4485442009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4485442009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4505978009",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4505978009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4505978009",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4506157009",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4506157009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4506157009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4506160009",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4506160009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4506160009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4508669009",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4508669009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4508669009",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4523918009",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4523918009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4523918009",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4523928009",
@@ -128,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4523928009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4523928009",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4523936009",
@@ -146,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4523936009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4523936009",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4523975009",
@@ -164,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4523975009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4523975009",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4524011009",
@@ -182,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4524011009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4524011009",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4524014009",
@@ -200,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4524014009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4524014009",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4524015009",
@@ -218,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4524015009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4524015009",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4524054009",
@@ -236,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4524054009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4524054009",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4525954009",
@@ -254,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4525954009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4525954009",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4525961009",
@@ -272,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4525961009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4525961009",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4525963009",
@@ -290,7 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4525963009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4525963009",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4534328009",
@@ -308,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534328009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534328009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4534346009",
@@ -326,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534346009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534346009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4534381009",
@@ -344,7 +344,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534381009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534381009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4534386009",
@@ -362,7 +362,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534386009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534386009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4534387009",
@@ -380,7 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534387009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534387009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4534429009",
@@ -398,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534429009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534429009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4534441009",
@@ -416,7 +416,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534441009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534441009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4534443009",
@@ -434,7 +434,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534443009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534443009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4534444009",
@@ -452,7 +452,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534444009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534444009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4534451009",
@@ -470,7 +470,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534451009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534451009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4534456009",
@@ -488,7 +488,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534456009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534456009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4534457009",
@@ -506,7 +506,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534457009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534457009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4534655009",
@@ -524,7 +524,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534655009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4534655009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4535007009",
@@ -542,7 +542,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535007009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535007009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4535027009",
@@ -560,7 +560,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535027009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535027009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4535753009",
@@ -578,7 +578,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535753009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535753009",
       "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4535754009",
@@ -596,7 +596,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535754009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535754009",
       "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4535755009",
@@ -614,7 +614,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535755009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535755009",
       "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4535756009",
@@ -632,7 +632,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535756009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535756009",
       "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4535757009",
@@ -650,7 +650,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535757009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535757009",
       "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4535760009",
@@ -668,7 +668,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535760009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535760009",
       "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4535761009",
@@ -686,7 +686,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535761009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535761009",
       "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "4535762009",
@@ -704,7 +704,133 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535762009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535762009",
       "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
+    },
+    {
+      "id": "4536735009",
+      "title": "Junk Removal and Sales Training",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Prairieville, LA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-06",
+      "updated": "2026-12-06",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536735009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536735009",
+      "first_seen": "2026-12-07T19:10:12Z",
+      "last_checked": "2026-12-07T19:10:12Z"
+    },
+    {
+      "id": "4536736009",
+      "title": "Operations Manager In-Training",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Prairieville, Louisiana",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-06",
+      "updated": "2026-12-06",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536736009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536736009",
+      "first_seen": "2026-12-07T19:10:12Z",
+      "last_checked": "2026-12-07T19:10:12Z"
+    },
+    {
+      "id": "4536737009",
+      "title": "Junk Removal and Customer Service",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Minneapolis, MN",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-06",
+      "updated": "2026-12-06",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536737009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536737009",
+      "first_seen": "2026-12-07T19:10:12Z",
+      "last_checked": "2026-12-07T19:10:12Z"
+    },
+    {
+      "id": "4536738009",
+      "title": "Junk Removal and Customer Service",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Boise, ID",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-06",
+      "updated": "2026-12-06",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536738009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536738009",
+      "first_seen": "2026-12-07T19:10:12Z",
+      "last_checked": "2026-12-07T19:10:12Z"
+    },
+    {
+      "id": "4536739009",
+      "title": "Junk Removal and Sales Training",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Burbank, CA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-06",
+      "updated": "2026-12-06",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536739009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536739009",
+      "first_seen": "2026-12-07T19:10:12Z",
+      "last_checked": "2026-12-07T19:10:12Z"
+    },
+    {
+      "id": "4537505009",
+      "title": "Junk Removal & On-Site Sales",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Pensacola, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-07",
+      "updated": "2026-12-07",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4537505009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4537505009",
+      "first_seen": "2026-12-07T19:10:12Z",
+      "last_checked": "2026-12-07T19:10:12Z"
+    },
+    {
+      "id": "4537516009",
+      "title": "General Manager",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Vancouver Island",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-07",
+      "updated": "2026-12-07",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4537516009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4537516009",
+      "first_seen": "2026-12-07T19:10:12Z",
+      "last_checked": "2026-12-07T19:10:12Z"
     }
   ],
   "ats": "greenhouse",

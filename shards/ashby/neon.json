@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-06T15:36:55Z",
+  "checked_at": "2026-12-07T19:10:12Z",
   "failed_at": null,
   "etag": "W/\"job-board:e9aa26eb2629f4ef5f0d01dfbf86810eecc268ddbc2161eae8f035ae865897eb\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://jobs.ashbyhq.com/Neon/244b2337-7b43-4be7-9ef1-f7659ba7b0af",
       "apply_url": "https://jobs.ashbyhq.com/Neon/244b2337-7b43-4be7-9ef1-f7659ba7b0af/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     }
   ],
   "ats": "ashby",

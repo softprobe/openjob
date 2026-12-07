@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-06T15:36:55Z",
+  "checked_at": "2026-12-07T19:10:12Z",
   "failed_at": null,
-  "etag": "W/\"44bfb9f16fa3616b3f00df782865597a\"",
+  "etag": "W/\"d7a17284c83f4a2f099e926f4829cd8c\"",
   "jobs": [
     {
       "id": "7255621",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/7255621",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/7255621",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "7476853",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/7476853",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/7476853",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "7702258",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/7702258",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/7702258",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "7732090",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/7732090",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/7732090",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8007794",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8007794",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8007794",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8013225",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8013225",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8013225",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8013661",
@@ -128,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8013661",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8013661",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8052429",
@@ -146,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8052429",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8052429",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8145044",
@@ -164,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8145044",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8145044",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8205771",
@@ -182,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8205771",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8205771",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8238469",
@@ -200,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8238469",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8238469",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8247871",
@@ -218,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8247871",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8247871",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8265869",
@@ -236,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8265869",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8265869",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8332678",
@@ -254,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8332678",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8332678",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8356047",
@@ -272,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8356047",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8356047",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8359968",
@@ -285,12 +285,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-06",
-      "updated": "2026-11-06",
+      "updated": "2026-12-07",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8359968",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8359968",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8386097",
@@ -308,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8386097",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8386097",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8431886",
@@ -326,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8431886",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8431886",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     },
     {
       "id": "8444183",
@@ -339,12 +339,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-07",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/tubitv/jobs/8444183",
       "apply_url": "https://job-boards.greenhouse.io/tubitv/jobs/8444183",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-06T15:36:55Z"
+      "last_checked": "2026-12-07T19:10:12Z"
     }
   ],
   "ats": "greenhouse",
