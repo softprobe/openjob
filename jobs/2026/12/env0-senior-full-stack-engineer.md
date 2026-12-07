@@ -21,8 +21,6 @@ tags: ["infrastructure-as-code", "typescript", "react", "go"]
 
 apply: https://www.envzero.com/careers/senior-full-stack-engineer
 
-apply_email: mailto:jobs@env0.com
-
 posted: 2026-12-07
 
 posted_by: zwobill
