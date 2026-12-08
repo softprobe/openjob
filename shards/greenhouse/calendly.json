@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-07T19:10:12Z",
+  "checked_at": "2026-12-08T18:16:14Z",
   "failed_at": null,
-  "etag": "W/\"fb146a3481b9586930ea717b9b6725a9\"",
+  "etag": "W/\"fd48f242cce5b269f31d95b3611ccd3e\"",
   "jobs": [
     {
       "id": "8728555002",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/calendly/jobs/8728555002",
       "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8728555002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "8790919002",
@@ -38,25 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/calendly/jobs/8790919002",
       "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8790919002",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-07T19:10:12Z"
-    },
-    {
-      "id": "8860525002",
-      "title": "Staff Product Manager, Meetings",
-      "company": "Calendly",
-      "location": "San Francisco (Hybrid)",
-      "remote": "hybrid",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-05",
-      "updated": "2026-11-03",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/calendly/jobs/8860525002",
-      "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8860525002",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     }
   ],
   "ats": "greenhouse",

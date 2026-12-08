@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-07T19:10:12Z",
+  "checked_at": "2026-12-08T18:16:14Z",
   "failed_at": null,
-  "etag": "W/\"178765f60e75da97a07981f9423cbaae\"",
+  "etag": "W/\"542d7ae7257befe86c9fd3fbdba06708\"",
   "jobs": [
     {
       "id": "4375648009",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4375648009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4375648009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4377879009",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4377879009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4377879009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4380769009",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4380769009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4380769009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4398129009",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4398129009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4398129009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4411464009",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4411464009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4411464009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4457514009",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4457514009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4457514009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4457694009",
@@ -128,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4457694009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4457694009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4462579009",
@@ -146,25 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4462579009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4462579009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
-    },
-    {
-      "id": "4470719009",
-      "title": "Enrollment Clinician",
-      "company": "Adams Clinical",
-      "location": "Philadelphia, PA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-02",
-      "updated": "2026-11-10",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4470719009",
-      "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4470719009",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4473186009",
@@ -182,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4473186009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4473186009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4473205009",
@@ -200,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4473205009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4473205009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4475923009",
@@ -218,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4475923009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4475923009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4486535009",
@@ -236,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4486535009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4486535009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4486557009",
@@ -254,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4486557009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4486557009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4509187009",
@@ -272,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4509187009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4509187009",
       "first_seen": "2026-11-17T15:56:57Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4509588009",
@@ -290,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4509588009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4509588009",
       "first_seen": "2026-11-17T15:56:57Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4509674009",
@@ -303,12 +285,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-11-20",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4509674009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4509674009",
       "first_seen": "2026-11-17T15:56:57Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4509687009",
@@ -326,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4509687009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4509687009",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4509688009",
@@ -344,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4509688009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4509688009",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4510273009",
@@ -362,7 +344,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4510273009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4510273009",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4512184009",
@@ -380,7 +362,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4512184009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4512184009",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4519902009",
@@ -398,25 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4519902009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4519902009",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-07T19:10:12Z"
-    },
-    {
-      "id": "4519920009",
-      "title": "Clinical Research Coordinator",
-      "company": "Adams Clinical",
-      "location": "Bronx, NY",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-23",
-      "updated": "2026-11-23",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4519920009",
-      "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4519920009",
-      "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4519930009",
@@ -434,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4519930009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4519930009",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4519933009",
@@ -452,7 +416,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4519933009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4519933009",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4519936009",
@@ -470,7 +434,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4519936009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4519936009",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4525222009",
@@ -488,7 +452,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4525222009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4525222009",
       "first_seen": "2026-11-28T15:27:45Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4525230009",
@@ -506,7 +470,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4525230009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4525230009",
       "first_seen": "2026-11-28T15:27:45Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4525264009",
@@ -524,7 +488,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4525264009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4525264009",
       "first_seen": "2026-11-28T15:27:45Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4525346009",
@@ -542,7 +506,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4525346009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4525346009",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4526149009",
@@ -560,7 +524,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4526149009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4526149009",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4526410009",
@@ -578,7 +542,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4526410009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4526410009",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4526901009",
@@ -596,7 +560,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4526901009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4526901009",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4530602009",
@@ -614,7 +578,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4530602009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4530602009",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4533099009",
@@ -632,7 +596,7 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4533099009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4533099009",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4533204009",
@@ -650,7 +614,25 @@
       "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4533204009",
       "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4533204009",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
+    },
+    {
+      "id": "4540673009",
+      "title": "Clinical Research Coordinator",
+      "company": "Adams Clinical",
+      "location": "Bronx, NY",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4540673009",
+      "apply_url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4540673009",
+      "first_seen": "2026-12-08T18:16:14Z",
+      "last_checked": "2026-12-08T18:16:14Z"
     }
   ],
   "ats": "greenhouse",

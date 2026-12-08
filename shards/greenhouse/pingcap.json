@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-07T19:10:12Z",
+  "checked_at": "2026-12-08T18:16:14Z",
   "failed_at": null,
-  "etag": "W/\"ae8e8733fa7e442e8f7e344c34a70bf3\"",
+  "etag": "W/\"d030c6c325916234e57306be7636dd32\"",
   "jobs": [
     {
       "id": "4006525009",
@@ -15,12 +15,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2025-06-27",
-      "updated": "2026-07-17",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4006525009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4006525009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4006526009",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2025-06-27",
-      "updated": "2026-07-17",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4006526009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4006526009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4087978009",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-01-04",
-      "updated": "2026-07-17",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4087978009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4087978009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4322459009",
@@ -69,12 +69,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-17",
-      "updated": "2026-07-17",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4322459009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4322459009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4404752009",
@@ -87,12 +87,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-06",
-      "updated": "2026-12-06",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4404752009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4404752009",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4417468009",
@@ -105,12 +105,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4417468009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4417468009",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4510117009",
@@ -123,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4510117009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4510117009",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4523963009",
@@ -141,12 +141,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-01",
-      "updated": "2026-12-04",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4523963009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4523963009",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "4527796009",
@@ -159,12 +159,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4527796009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4527796009",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
+    },
+    {
+      "id": "4540151009",
+      "title": "Technical Support Engineer",
+      "company": "TiDB",
+      "location": "Remote - Hong Kong",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4540151009",
+      "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4540151009",
+      "first_seen": "2026-12-08T18:16:14Z",
+      "last_checked": "2026-12-08T18:16:14Z"
     }
   ],
   "ats": "greenhouse",

@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-07T19:10:12Z",
+  "checked_at": "2026-12-08T18:16:14Z",
   "failed_at": null,
   "etag": "W/\"38aeaf00cb92a3991519b8ffaaad1439\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6192076004",
       "apply_url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6192076004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6211382004",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6211382004",
       "apply_url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6211382004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6221265004",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6221265004",
       "apply_url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6221265004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6251551004",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6251551004",
       "apply_url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6251551004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6268603004",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6268603004",
       "apply_url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6268603004",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6278464004",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6278464004",
       "apply_url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6278464004",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     }
   ],
   "ats": "greenhouse",

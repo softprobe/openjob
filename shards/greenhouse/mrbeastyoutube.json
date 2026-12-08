@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-07T19:10:12Z",
+  "checked_at": "2026-12-08T18:16:14Z",
   "failed_at": null,
-  "etag": "W/\"ee7566dba339f4b1779abe5147bc7d5c\"",
+  "etag": "W/\"17a87327bcbb0551d0e0012df2a4e225\"",
   "jobs": [
     {
       "id": "5624882004",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5624882004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5624882004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5678517004",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5678517004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5678517004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5695188004",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5695188004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5695188004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5697754004",
@@ -69,12 +69,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2025-11-04",
-      "updated": "2026-11-24",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5697754004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5697754004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5741488004",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5741488004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5741488004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5741560004",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5741560004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5741560004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5824729004",
@@ -123,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-11",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5824729004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5824729004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5831578004",
@@ -141,12 +141,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-18",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5831578004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5831578004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5832264004",
@@ -164,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5832264004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5832264004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5832265004",
@@ -182,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5832265004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5832265004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5832616004",
@@ -195,12 +195,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-19",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5832616004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5832616004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5841373004",
@@ -213,12 +213,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-04-07",
-      "updated": "2026-11-23",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5841373004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5841373004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5981798004",
@@ -231,12 +231,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-04-24",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5981798004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5981798004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5981819004",
@@ -249,12 +249,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-04-24",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5981819004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5981819004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5983915004",
@@ -267,12 +267,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-04-28",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5983915004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5983915004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5987933004",
@@ -290,7 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5987933004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5987933004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5988707004",
@@ -303,12 +303,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-05-05",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5988707004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5988707004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5989996004",
@@ -321,12 +321,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-05-06",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5989996004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5989996004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5990040004",
@@ -339,12 +339,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-05-06",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5990040004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5990040004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5991930004",
@@ -357,12 +357,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-05-08",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5991930004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5991930004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "5994539004",
@@ -375,12 +375,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-05-12",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5994539004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/5994539004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6004305004",
@@ -393,12 +393,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-05-28",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6004305004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6004305004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6006092004",
@@ -411,12 +411,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-05-26",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6006092004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6006092004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6014020004",
@@ -434,7 +434,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6014020004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6014020004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6093126004",
@@ -447,12 +447,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-17",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6093126004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6093126004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6093127004",
@@ -465,12 +465,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-17",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6093127004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6093127004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6093141004",
@@ -483,12 +483,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-17",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6093141004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6093141004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6093673004",
@@ -506,7 +506,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6093673004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6093673004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6098242004",
@@ -519,12 +519,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-19",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6098242004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6098242004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6103695004",
@@ -537,12 +537,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-29",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6103695004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6103695004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6103699004",
@@ -560,7 +560,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6103699004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6103699004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6109526004",
@@ -573,12 +573,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-14",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6109526004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6109526004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6119092004",
@@ -591,12 +591,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-17",
-      "updated": "2026-11-19",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6119092004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6119092004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6119136004",
@@ -609,12 +609,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-17",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6119136004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6119136004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6119484004",
@@ -627,12 +627,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-20",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6119484004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6119484004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6122662004",
@@ -650,7 +650,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6122662004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6122662004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6123291004",
@@ -663,12 +663,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-24",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6123291004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6123291004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6134605004",
@@ -681,12 +681,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-04",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6134605004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6134605004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6136185004",
@@ -699,12 +699,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-06",
-      "updated": "2026-12-04",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6136185004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6136185004",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6144345004",
@@ -717,12 +717,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-20",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144345004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144345004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6144423004",
@@ -735,12 +735,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-20",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144423004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144423004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6144425004",
@@ -753,12 +753,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-21",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144425004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144425004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6144435004",
@@ -776,7 +776,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144435004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144435004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6144457004",
@@ -789,12 +789,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-21",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144457004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6144457004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6145185004",
@@ -807,12 +807,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-17",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6145185004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6145185004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6145197004",
@@ -825,12 +825,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-17",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6145197004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6145197004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6145207004",
@@ -843,12 +843,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-17",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6145207004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6145207004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6147390004",
@@ -861,12 +861,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-19",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6147390004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6147390004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6149669004",
@@ -879,12 +879,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-21",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6149669004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6149669004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6149670004",
@@ -897,12 +897,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-21",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6149670004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6149670004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6149671004",
@@ -915,30 +915,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-21",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6149671004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6149671004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
-      "id": "6177601004",
-      "title": "Sr. Data Scientist",
+      "id": "6181944004",
+      "title": "Senior Anti-Cheat Security Engineer",
       "company": "MrBeast",
-      "location": "San Mateo, CA",
-      "remote": "unspecified",
+      "location": "Remote",
+      "remote": "remote",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-09-01",
-      "updated": "2026-11-30",
+      "posted": "2026-09-03",
+      "updated": "2026-12-08",
       "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6177601004",
-      "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6177601004",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6181944004",
+      "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6181944004",
+      "first_seen": "2026-12-08T18:16:14Z",
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6183982004",
@@ -956,7 +956,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6183982004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6183982004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6184907004",
@@ -969,12 +969,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-08",
-      "updated": "2026-11-24",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6184907004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6184907004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6184925004",
@@ -992,7 +992,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6184925004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6184925004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6190645004",
@@ -1010,7 +1010,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6190645004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6190645004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6191860004",
@@ -1028,7 +1028,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6191860004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6191860004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6194737004",
@@ -1041,12 +1041,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-16",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6194737004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6194737004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6196323004",
@@ -1064,7 +1064,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6196323004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6196323004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6196728004",
@@ -1077,12 +1077,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-16",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6196728004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6196728004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6199593004",
@@ -1100,7 +1100,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6199593004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6199593004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6208980004",
@@ -1113,12 +1113,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-11-30",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6208980004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6208980004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6219934004",
@@ -1131,12 +1131,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-07",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6219934004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6219934004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6224136004",
@@ -1149,12 +1149,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-14",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6224136004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6224136004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6236470004",
@@ -1172,7 +1172,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6236470004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6236470004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6236621004",
@@ -1190,7 +1190,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6236621004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6236621004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6236725004",
@@ -1208,7 +1208,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6236725004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6236725004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6236738004",
@@ -1226,7 +1226,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6236738004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6236738004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6237618004",
@@ -1239,12 +1239,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-13",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6237618004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6237618004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6241924004",
@@ -1262,7 +1262,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241924004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241924004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6241930004",
@@ -1275,12 +1275,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241930004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241930004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6241935004",
@@ -1293,12 +1293,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241935004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241935004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6241936004",
@@ -1311,12 +1311,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241936004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241936004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6241937004",
@@ -1329,12 +1329,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241937004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241937004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6241938004",
@@ -1347,12 +1347,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-12-03",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241938004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241938004",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6241944004",
@@ -1365,12 +1365,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241944004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241944004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6241951004",
@@ -1383,12 +1383,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-11-13",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241951004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6241951004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6261277004",
@@ -1401,12 +1401,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-13",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6261277004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6261277004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6267693004",
@@ -1419,12 +1419,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6267693004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6267693004",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     },
     {
       "id": "6270521004",
@@ -1442,7 +1442,7 @@
       "source_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6270521004",
       "apply_url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6270521004",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-07T19:10:12Z"
+      "last_checked": "2026-12-08T18:16:14Z"
     }
   ],
   "ats": "greenhouse",
