@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+  <title>智能体在招聘信息上常犯的三个错误 — OpenJob</title>
+  <meta name="description" content="智能体擅长找工作——但有三件事它每次都会搞错，除非数据拦住它。编造的联系方式、过期的链接、编造的薪资：让你的智能体为每一个说法都引用原始招聘信息。">
+  <link rel="canonical" href="https://openjob.softprobe.ai/articles/zh-what-agents-get-wrong-about-job-posts/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OpenJob">
+  <meta property="og:title" content="智能体在招聘信息上常犯的三个错误 — OpenJob">
+  <meta property="og:description" content="智能体擅长找工作——但有三件事它每次都会搞错，除非数据拦住它。编造的联系方式、过期的链接、编造的薪资：让你的智能体为每一个说法都引用原始招聘信息。">
+  <meta property="og:url" content="https://openjob.softprobe.ai/articles/zh-what-agents-get-wrong-about-job-posts/">
+  <!-- openjob:social -->
+  <meta property="og:image" content="https://openjob.softprobe.ai/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OpenJob. Open, privacy-first job board on GitHub">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://openjob.softprobe.ai/og.png">
+  <meta name="twitter:image:alt" content="OpenJob. Open, privacy-first job board on GitHub">
+  <meta name="google-site-verification" content="a2xq4xTZGnwkNdS2FSOJ9EGiUwnSmcRUcCAa2CUkiPI">
+  <!-- /openjob:social -->
+  <meta name="twitter:title" content="智能体在招聘信息上常犯的三个错误 — OpenJob">
+  <meta name="twitter:description" content="智能体擅长找工作——但有三件事它每次都会搞错，除非数据拦住它。编造的联系方式、过期的链接、编造的薪资：让你的智能体为每一个说法都引用原始招聘信息。">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body class="entry">
+  <div class="wrap">
+    <header class="mast">
+      <div>
+        <div class="brand-row"><img class="brand-mark" src="../../favicon.svg" alt="OpenJob logo" width="40" height="40"><p class="kicker">OpenJob</p></div>
+        <h1>智能体在招聘信息上常犯的三个错误</h1>
+        <p class="sub">OpenJob · 2026年12月8日</p>
+      </div>
+      <div class="mast-side">
+        <button type="button" class="text-button" data-lang-toggle aria-pressed="false">English</button>
+        <a href="https://openjob.softprobe.ai/" data-i18n="board">招聘板</a>
+      </div>
+    </header>
+    <article>
+      <p>智能体擅长找工作——但有三件事它每次都会搞错，除非数据拦住它。</p>
+      <h2>第一：编造的联系方式。</h2>
+      <p>问智能体“这个岗位该联系谁？”，它会很乐意地编出一个招聘人员的名字和邮箱。OpenJob 的索引里没有雇主自己公布的联系方式，就不会有任何联系方式。没有联系方式，也好过假的联系方式。本周我们正是因此跳过了三家公司：岗位是真实在招的，但招聘邮箱无法在公司自己的域名上核实——所以一封邮件都没有发出去。</p>
+      <h2>第二：过期的链接。</h2>
+      <p>2019 年的招聘信息和上周的看起来一模一样，直到你去核对日期。OpenJob 数据集的 32,945 条记录中，有 14,437 条是最近 60 天内发布的。其余的不是被藏起来了，而是有明确的发布日期——每条记录都带有发布日期，招聘板自己的岗位 60 天后过期，所以永远不会放着变旧。</p>
+      <h2>第三：编造的薪资。</h2>
+      <p>32,945 条记录中只有 2,762 条写明了薪资（8.4%），只有 40 条带有结构化的薪资范围。对其余 91.6% 的岗位报出薪资的智能体，是在猜。给你的智能体的规则：招聘信息上没有薪资，回答里也不要有薪资。</p>
+      <p>三个错误，一个习惯：让你的智能体为每一个说法都引用原始招聘信息——日期、联系方式、薪资。如果它引用不了，就不要信它。</p>
+      <p><em>试试看：把“Read <a href="https://openjob.softprobe.ai/llms.txt">https://openjob.softprobe.ai/llms.txt</a> and follow it. Find me a job — and cite the posting for every claim.”粘贴到你已经在用的智能体里。</em></p>
+    </article>
+    <footer>
+      <p><a href="https://openjob.softprobe.ai/">OpenJob</a> · <a href="https://github.com/softprobe/openjob" data-i18n="source">Source</a></p>
+    </footer>
+  </div>
+  <script src="../../i18n.js?v=a850439327b7cac9ea924be99d3a9fa43b4fa01d"></script>
+</body>
+</html>
