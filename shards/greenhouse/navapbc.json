@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-08T18:16:14Z",
+  "checked_at": "2026-12-09T20:50:07Z",
   "failed_at": null,
-  "etag": "W/\"7de989111e85fce0d2f1aacb22eb2c50\"",
+  "etag": "W/\"1eb228f3886acc4e451bb16d530e14a4\"",
   "jobs": [
     {
       "id": "4136487009",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4136487009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4136487009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4140569009",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140569009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140569009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4140877009",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140877009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140877009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4140893009",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140893009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140893009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4140898009",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140898009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140898009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4140911009",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140911009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140911009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4206090009",
@@ -128,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4206090009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4206090009",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4293670009",
@@ -146,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4293670009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4293670009",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4317251009",
@@ -164,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4317251009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4317251009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4318337009",
@@ -182,25 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4318337009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4318337009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "4377031009",
-      "title": "1099 Workday Administrator | Integrations, Studio & Projects",
-      "company": "Nava PBC",
-      "location": "Remote",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-20",
-      "updated": "2026-10-13",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4377031009",
-      "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4377031009",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4395330009",
@@ -218,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4395330009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4395330009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4443978009",
@@ -236,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4443978009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4443978009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4450583009",
@@ -254,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4450583009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4450583009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4474885009",
@@ -272,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4474885009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4474885009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4477567009",
@@ -290,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4477567009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4477567009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4483077009",
@@ -308,29 +290,29 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4483077009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4483077009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
-      "id": "4518626009",
-      "title": "Growth Operations Specialist",
+      "id": "4486069009",
+      "title": "IT Support Associate",
       "company": "Nava PBC",
-      "location": "remote",
+      "location": "Remote",
       "remote": "remote",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-11-23",
-      "updated": "2026-11-30",
+      "posted": "2026-11-18",
+      "updated": "2026-12-09",
       "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4518626009",
-      "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4518626009",
-      "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4486069009",
+      "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4486069009",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4537535009",
-      "title": "Senior Software Dynamics (Dynamics) - Scrum Team Lead",
+      "title": "Senior Software Engineer (Dynamics) - Scrum Team Lead",
       "company": "Nava PBC",
       "location": "Remote",
       "remote": "remote",
@@ -344,7 +326,79 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4537535009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4537535009",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "4540525009",
+      "title": "Workday Administrator | Integrations, Studio & Projects",
+      "company": "Nava PBC",
+      "location": "Remote",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540525009",
+      "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540525009",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "4540611009",
+      "title": "Workday Administrator | Payroll, Benefits & Talent",
+      "company": "Nava PBC",
+      "location": "Remote",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540611009",
+      "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540611009",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "4540947009",
+      "title": "Senior Software & Security Engineer - Scrum Team Lead",
+      "company": "Nava PBC",
+      "location": "Remote",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540947009",
+      "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540947009",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "4541057009",
+      "title": "Senior Software Engineer (AWS) - Scrum Team Lead, Amazon Connect",
+      "company": "Nava PBC",
+      "location": "Remote",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4541057009",
+      "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4541057009",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     }
   ],
   "ats": "greenhouse",

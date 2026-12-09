@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-08T18:16:14Z",
+  "checked_at": "2026-12-09T20:50:07Z",
   "failed_at": null,
-  "etag": "W/\"9d0f0eb7b14650eff797dd01a3a29d73\"",
+  "etag": "W/\"1c4ebcfcb8501de8e75aaa744492cf0e\"",
   "jobs": [
     {
       "id": "5150699008",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5150699008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5150699008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5150702008",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5150702008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5150702008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5150720008",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5150720008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5150720008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5150946008",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5150946008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5150946008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5150958008",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5150958008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5150958008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5150984008",
@@ -110,25 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5150984008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5150984008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "5153793008",
-      "title": "Intelligence Operations Integrator- Andromeda - Wiesbaden, Germany",
-      "company": "Barbaricum",
-      "location": "Wiesbaden, Hesse, Germany",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-03-24",
-      "updated": "2026-11-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5153793008",
-      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5153793008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5282699008",
@@ -146,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5282699008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5282699008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5287089008",
@@ -164,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287089008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287089008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5287098008",
@@ -182,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287098008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287098008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5287110008",
@@ -200,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287110008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287110008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5287612008",
@@ -218,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287612008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287612008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5287658008",
@@ -236,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287658008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287658008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5287678008",
@@ -254,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287678008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287678008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5287689008",
@@ -272,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287689008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287689008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5287708008",
@@ -290,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287708008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5287708008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5341739008",
@@ -308,7 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5341739008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5341739008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5349656008",
@@ -326,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5349656008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5349656008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5349983008",
@@ -344,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5349983008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5349983008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5349997008",
@@ -362,7 +344,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5349997008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5349997008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5350064008",
@@ -380,7 +362,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5350064008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5350064008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5372500008",
@@ -398,7 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5372500008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5372500008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5381724008",
@@ -416,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5381724008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5381724008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5385628008",
@@ -434,7 +416,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5385628008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5385628008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5396484008",
@@ -452,7 +434,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5396484008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5396484008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5399519008",
@@ -470,7 +452,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5399519008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5399519008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5404632008",
@@ -488,7 +470,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5404632008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5404632008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5404634008",
@@ -506,7 +488,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5404634008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5404634008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5404636008",
@@ -524,7 +506,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5404636008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5404636008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5404639008",
@@ -542,7 +524,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5404639008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5404639008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5404643008",
@@ -560,7 +542,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5404643008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5404643008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5404645008",
@@ -578,7 +560,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5404645008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5404645008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5412488008",
@@ -596,7 +578,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412488008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412488008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5412504008",
@@ -614,7 +596,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412504008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412504008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5412509008",
@@ -632,7 +614,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412509008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412509008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5412514008",
@@ -650,7 +632,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412514008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412514008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5412516008",
@@ -668,7 +650,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412516008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412516008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5412528008",
@@ -686,7 +668,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412528008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412528008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5412541008",
@@ -704,7 +686,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412541008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412541008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5412545008",
@@ -722,7 +704,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412545008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5412545008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5414764008",
@@ -740,7 +722,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5414764008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5414764008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5417132008",
@@ -758,7 +740,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5417132008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5417132008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5417157008",
@@ -776,7 +758,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5417157008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5417157008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5417768008",
@@ -794,7 +776,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5417768008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5417768008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5434242008",
@@ -812,7 +794,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5434242008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5434242008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5434875008",
@@ -830,7 +812,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5434875008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5434875008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5434890008",
@@ -848,11 +830,11 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5434890008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5434890008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5445218008",
-      "title": "Intelligence Operations Integrator- Saturn - Doral, FL",
+      "title": "Intelligence Operations Integrator- Saturn II- Doral, FL",
       "company": "Barbaricum",
       "location": "Doral, Florida, United States",
       "remote": "unspecified",
@@ -861,12 +843,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-06",
-      "updated": "2026-11-09",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5445218008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5445218008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5445225008",
@@ -884,7 +866,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5445225008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5445225008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5445228008",
@@ -902,7 +884,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5445228008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5445228008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5447147008",
@@ -920,7 +902,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5447147008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5447147008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5451335008",
@@ -938,7 +920,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5451335008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5451335008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5456014008",
@@ -956,7 +938,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5456014008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5456014008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5466565008",
@@ -974,25 +956,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466565008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466565008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "5466639008",
-      "title": "Intelligence Operations Integrator- Saturn - Alaska",
-      "company": "Barbaricum",
-      "location": "Anchorage, AK",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-28",
-      "updated": "2026-11-13",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466639008",
-      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466639008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5466642008",
@@ -1010,7 +974,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466642008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466642008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5466646008",
@@ -1028,7 +992,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466646008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466646008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5466647008",
@@ -1046,7 +1010,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466647008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466647008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5466649008",
@@ -1064,7 +1028,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466649008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466649008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5466650008",
@@ -1082,7 +1046,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466650008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466650008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5466904008",
@@ -1100,7 +1064,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466904008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5466904008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5467468008",
@@ -1118,7 +1082,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5467468008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5467468008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5467478008",
@@ -1136,43 +1100,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5467478008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5467478008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "5467486008",
-      "title": "Intelligence Operations Integrator- Capricornus- Colorado Springs, CO",
-      "company": "Barbaricum",
-      "location": "Colorado Springs, CO",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-29",
-      "updated": "2026-11-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5467486008",
-      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5467486008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "5467491008",
-      "title": "Intelligence Operations Integrator- Sculptor - KSA | Jordan",
-      "company": "Barbaricum",
-      "location": "Jordan, Jordan",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-29",
-      "updated": "2026-11-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5467491008",
-      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5467491008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5469947008",
@@ -1190,7 +1118,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5469947008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5469947008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5469953008",
@@ -1208,43 +1136,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5469953008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5469953008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "5471131008",
-      "title": "Intelligence Operations Integrator- Corona Borealis- Washington, DC",
-      "company": "Barbaricum",
-      "location": "Washington, DC",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-03",
-      "updated": "2026-11-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5471131008",
-      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5471131008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "5473611008",
-      "title": "Intelligence Operations Integrator- Capricornus- Colorado Spring CO",
-      "company": "Barbaricum",
-      "location": "Colorado Springs, CO",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-04",
-      "updated": "2026-11-20",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5473611008",
-      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5473611008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5474420008",
@@ -1257,12 +1149,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-06",
-      "updated": "2026-11-09",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5474420008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5474420008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5481643008",
@@ -1275,30 +1167,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-13",
-      "updated": "2026-11-13",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5481643008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5481643008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "5481675008",
-      "title": "Pre-Award: CCPA- Senior Strategy Plans Exercises and Policy Planners – USCENTCOM Public Affairs Support",
-      "company": "Barbaricum",
-      "location": "Tampa, FL",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-13",
-      "updated": "2026-11-13",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5481675008",
-      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5481675008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5481695008",
@@ -1311,16 +1185,16 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-13",
-      "updated": "2026-11-13",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5481695008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5481695008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5481717008",
-      "title": "Pre-Award: CCPA-Master Strategy Plans Exercises and Policy Planner– USCENTCOM Public Affairs Support",
+      "title": "Pre-Award: CCPA-Master Strategy, Plans, Exercises, and Policy Planner– USCENTCOM Public Affairs Support",
       "company": "Barbaricum",
       "location": "Tampa, FL",
       "remote": "unspecified",
@@ -1329,12 +1203,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-13",
-      "updated": "2026-11-13",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5481717008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5481717008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5486594008",
@@ -1352,7 +1226,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5486594008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5486594008",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5486630008",
@@ -1370,7 +1244,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5486630008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5486630008",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5499146008",
@@ -1388,7 +1262,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5499146008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5499146008",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5500821008",
@@ -1406,7 +1280,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5500821008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5500821008",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5500852008",
@@ -1424,7 +1298,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5500852008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5500852008",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5503104008",
@@ -1442,7 +1316,7 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5503104008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5503104008",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5503550008",
@@ -1460,7 +1334,367 @@
       "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5503550008",
       "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5503550008",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5505420008",
+      "title": "Intelligence Operations Integrator- Corona Borealis- Washington DC",
+      "company": "Barbaricum",
+      "location": "Washington, DC",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505420008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505420008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5505707008",
+      "title": "Intelligence Operations Integrator- Saturn II- Tucson, AZ",
+      "company": "Barbaricum",
+      "location": "Tucson, Arizona, United States",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505707008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505707008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5505721008",
+      "title": "Intelligence Operations Integrator- Crater- Vandenberg, CA",
+      "company": "Barbaricum",
+      "location": "Vandenberg, CA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505721008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505721008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5505735008",
+      "title": "Intelligence Operations Integrator- Auriga- Tacoma, WA",
+      "company": "Barbaricum",
+      "location": "Tacoma, Washington, United States",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505735008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505735008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5505742008",
+      "title": "Intelligence Operations Integrator- Auriga- Fort Stewart, GA",
+      "company": "Barbaricum",
+      "location": "Fort Stewart, Georgia, United States",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505742008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505742008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5505745008",
+      "title": "Intelligence Operations Integrator-Auriga- Fort Carson, CO",
+      "company": "Barbaricum",
+      "location": "Fort Carson, Colorado, United States",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505745008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505745008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5505762008",
+      "title": "Intelligence Operations Integrator-Sculptor- Saudi Arabia and Jordan rotations",
+      "company": "Barbaricum",
+      "location": "Jordan, Jordan",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505762008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5505762008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5506303008",
+      "title": "Pre-Award: CCPA-Senior Strategy, Plans, Exercises, and Policy Planner– USCENTCOM Public Affairs Support",
+      "company": "Barbaricum",
+      "location": "Tampa, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506303008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506303008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5506305008",
+      "title": "Pre-Award: CCPA- Assessment Analyst – USCENTCOM Public Affairs Support",
+      "company": "Barbaricum",
+      "location": "Tampa, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506305008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506305008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5506307008",
+      "title": "Pre-Award: CCPA- Regional Media Analysts – Arabic - USCENTCOM Public Affairs Support",
+      "company": "Barbaricum",
+      "location": "Tampa, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506307008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506307008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5506313008",
+      "title": "Pre-Award: CCPA- Social Media Manager – USCENTCOM Public Affairs Support",
+      "company": "Barbaricum",
+      "location": "Tampa, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506313008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506313008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5506321008",
+      "title": "Pre-Award: CCPA- Multimedia Content Creators – USCENTCOM Public Affairs Support",
+      "company": "Barbaricum",
+      "location": "Tampa, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506321008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506321008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5506351008",
+      "title": "Pre-Award: CCPA- Administration Assistants – USCENTCOM Public Affairs Support",
+      "company": "Barbaricum",
+      "location": "Tampa, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506351008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506351008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5506358008",
+      "title": "Pre-Award: CCPA- Graphics Designer – USCENTCOM Public Affairs Support",
+      "company": "Barbaricum",
+      "location": "Tampa, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506358008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506358008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5506401008",
+      "title": "Pre-Award: CCPA- Website Designer – USCENTCOM Public Affairs Support",
+      "company": "Barbaricum",
+      "location": "Tampa, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506401008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506401008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5506498008",
+      "title": "Pre-Award: CCPA- Regional Media Analysts- Farsi – USCENTCOM Public Affairs Support",
+      "company": "Barbaricum",
+      "location": "Tampa, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506498008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506498008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5506523008",
+      "title": "Pre-Award: CCPA- Regional Media Analysts – Turkish - USCENTCOM Public Affairs Support",
+      "company": "Barbaricum",
+      "location": "Tampa, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506523008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506523008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5506527008",
+      "title": "Pre-Award: CCPA- Regional Media Analysts – Russian - USCENTCOM Public Affairs Support",
+      "company": "Barbaricum",
+      "location": "Tampa, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506527008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506527008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5506534008",
+      "title": "Pre-Award: CCPA- Regional Media Analysts – Hebrew - USCENTCOM Public Affairs Support",
+      "company": "Barbaricum",
+      "location": "Tampa, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506534008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506534008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5506541008",
+      "title": "Pre-Award: CCPA- Regional Media Analysts – Urdu - USCENTCOM Public Affairs Support",
+      "company": "Barbaricum",
+      "location": "Tampa, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506541008",
+      "apply_url": "https://job-boards.greenhouse.io/barbaricum/jobs/5506541008",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     }
   ],
   "ats": "greenhouse",

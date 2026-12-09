@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-08T18:16:14Z",
+  "checked_at": "2026-12-09T20:50:07Z",
   "failed_at": null,
-  "etag": "W/\"job-board:cf394d5b0e65896c1cf98a56cbec4421c2a617449cf379c046fb0ed290c0b9e5\"",
+  "etag": "W/\"job-board:7812d99cd3c2ffc10eab7f3ae322fee274a25a633e2d5f4872a4427ca523ea04\"",
   "jobs": [
     {
       "id": "0e132350-6df1-4502-a26e-6c2243bbe295",
@@ -20,7 +20,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/0e132350-6df1-4502-a26e-6c2243bbe295",
       "apply_url": "https://jobs.ashbyhq.com/Away/0e132350-6df1-4502-a26e-6c2243bbe295/application",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "1cff8cf3-395d-420f-b818-8c783eea3981",
@@ -38,25 +38,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/1cff8cf3-395d-420f-b818-8c783eea3981",
       "apply_url": "https://jobs.ashbyhq.com/Away/1cff8cf3-395d-420f-b818-8c783eea3981/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "1e21af8d-f92a-4c01-9608-25473be55af6",
-      "title": "Keyholder, Domain Northside",
-      "company": "Away",
-      "location": "Austin: Domain Northside",
-      "remote": "onsite",
-      "department": "Retail Operations",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-23",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/Away/1e21af8d-f92a-4c01-9608-25473be55af6",
-      "apply_url": "https://jobs.ashbyhq.com/Away/1e21af8d-f92a-4c01-9608-25473be55af6/application",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "35e66b86-a446-4f9b-bb6d-a6477603c1f5",
@@ -74,7 +56,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/35e66b86-a446-4f9b-bb6d-a6477603c1f5",
       "apply_url": "https://jobs.ashbyhq.com/Away/35e66b86-a446-4f9b-bb6d-a6477603c1f5/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "587fce6e-2136-4ce4-99bf-441d612a1046",
@@ -92,7 +74,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/587fce6e-2136-4ce4-99bf-441d612a1046",
       "apply_url": "https://jobs.ashbyhq.com/Away/587fce6e-2136-4ce4-99bf-441d612a1046/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "592e6ca0-c98a-4a54-b128-bbcb028ca7b7",
@@ -110,7 +92,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/592e6ca0-c98a-4a54-b128-bbcb028ca7b7",
       "apply_url": "https://jobs.ashbyhq.com/Away/592e6ca0-c98a-4a54-b128-bbcb028ca7b7/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5a7960f7-b39f-44e7-a818-3553bbb4d978",
@@ -128,7 +110,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/5a7960f7-b39f-44e7-a818-3553bbb4d978",
       "apply_url": "https://jobs.ashbyhq.com/Away/5a7960f7-b39f-44e7-a818-3553bbb4d978/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "789b8fd5-2bf1-47f7-a63e-c8fecea0afcb",
@@ -146,7 +128,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/789b8fd5-2bf1-47f7-a63e-c8fecea0afcb",
       "apply_url": "https://jobs.ashbyhq.com/Away/789b8fd5-2bf1-47f7-a63e-c8fecea0afcb/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "85e7d742-8639-4c97-8375-3895490b1ad3",
@@ -164,7 +146,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/85e7d742-8639-4c97-8375-3895490b1ad3",
       "apply_url": "https://jobs.ashbyhq.com/Away/85e7d742-8639-4c97-8375-3895490b1ad3/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8da70ae5-3715-4967-9402-2504cd5647f3",
@@ -182,7 +164,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/8da70ae5-3715-4967-9402-2504cd5647f3",
       "apply_url": "https://jobs.ashbyhq.com/Away/8da70ae5-3715-4967-9402-2504cd5647f3/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "a61477cc-2c01-414a-922f-03dadd316677",
@@ -200,7 +182,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/a61477cc-2c01-414a-922f-03dadd316677",
       "apply_url": "https://jobs.ashbyhq.com/Away/a61477cc-2c01-414a-922f-03dadd316677/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "ddb04a1e-d943-4cd9-a673-43a1af024883",
@@ -218,7 +200,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/ddb04a1e-d943-4cd9-a673-43a1af024883",
       "apply_url": "https://jobs.ashbyhq.com/Away/ddb04a1e-d943-4cd9-a673-43a1af024883/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "dfb9292b-2c69-4609-a57d-4fb417e53fc1",
@@ -236,7 +218,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/dfb9292b-2c69-4609-a57d-4fb417e53fc1",
       "apply_url": "https://jobs.ashbyhq.com/Away/dfb9292b-2c69-4609-a57d-4fb417e53fc1/application",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "e1c844df-4c20-444c-8a96-ac55fa8906d7",
@@ -254,7 +236,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/e1c844df-4c20-444c-8a96-ac55fa8906d7",
       "apply_url": "https://jobs.ashbyhq.com/Away/e1c844df-4c20-444c-8a96-ac55fa8906d7/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "f133e853-b434-40d2-9eb4-e63f974d9225",
@@ -272,7 +254,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/f133e853-b434-40d2-9eb4-e63f974d9225",
       "apply_url": "https://jobs.ashbyhq.com/Away/f133e853-b434-40d2-9eb4-e63f974d9225/application",
       "first_seen": "2026-11-22T14:31:17Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "f6656815-f67a-4b89-a18a-3ab695bb0de5",
@@ -290,7 +272,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/f6656815-f67a-4b89-a18a-3ab695bb0de5",
       "apply_url": "https://jobs.ashbyhq.com/Away/f6656815-f67a-4b89-a18a-3ab695bb0de5/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "ffa073f8-b784-42ab-af00-b2a9c02c2cc4",
@@ -308,7 +290,7 @@
       "source_url": "https://jobs.ashbyhq.com/Away/ffa073f8-b784-42ab-af00-b2a9c02c2cc4",
       "apply_url": "https://jobs.ashbyhq.com/Away/ffa073f8-b784-42ab-af00-b2a9c02c2cc4/application",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     }
   ],
   "ats": "ashby",

@@ -1,9 +1,27 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-08T18:16:14Z",
+  "checked_at": "2026-12-09T20:50:07Z",
   "failed_at": null,
-  "etag": "W/\"4c81fd9582143a63ac793aede9bdf999\"",
+  "etag": "W/\"4aefb5d6423dd350346005dbe2545fc0\"",
   "jobs": [
+    {
+      "id": "6096185003",
+      "title": "Production/Process Engineering Intern",
+      "company": "Braskem",
+      "location": "Seadrift, TX",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2024-08-21",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/braskem/jobs/6096185003",
+      "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/6096185003",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
     {
       "id": "6100538003",
       "title": "Process Operator",
@@ -20,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/6100538003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/6100538003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7777942003",
@@ -38,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/7777942003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/7777942003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7985382003",
@@ -56,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/7985382003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/7985382003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7998617003",
@@ -74,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/7998617003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/7998617003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8015702003",
@@ -92,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8015702003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8015702003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8038026003",
@@ -110,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8038026003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8038026003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8044416003",
@@ -128,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8044416003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8044416003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8044460003",
@@ -146,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8044460003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8044460003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8044736003",
@@ -164,7 +182,25 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8044736003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8044736003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8177874003",
+      "title": "Mechanical Engineer Intern",
+      "company": "Braskem",
+      "location": "Marcus Hook, PA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-11-03",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8177874003",
+      "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8177874003",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8197541003",
@@ -182,25 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8197541003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8197541003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "8207890003",
-      "title": "Data Entry Admin - Learning & Development",
-      "company": "Braskem",
-      "location": "La Porte, TX; Pasadena, TX",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-17",
-      "updated": "2026-11-17",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8207890003",
-      "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8207890003",
-      "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8207891003",
@@ -218,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8207891003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8207891003",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8219909003",
@@ -236,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8219909003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8219909003",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8221743003",
@@ -254,7 +272,25 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8221743003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8221743003",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8229651003",
+      "title": "Process Engineer",
+      "company": "Braskem",
+      "location": "La Porte, TX",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8229651003",
+      "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8229651003",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     }
   ],
   "ats": "greenhouse",

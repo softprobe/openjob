@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-08T18:16:14Z",
+  "checked_at": "2026-12-09T20:50:07Z",
   "failed_at": null,
-  "etag": "W/\"0a289af6dcc227c05cd98a74f27ae204\"",
+  "etag": "W/\"731f62b5f2e274ccf517c84ccd2bd8f7\"",
   "jobs": [
     {
       "id": "5228488007",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5228488007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5228488007",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5271721007",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5271721007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5271721007",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5272343007",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5272343007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5272343007",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5273998007",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5273998007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5273998007",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5277547007",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5277547007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5277547007",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5283254007",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5283254007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5283254007",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5284970007",
@@ -128,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5284970007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5284970007",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5285219007",
@@ -146,25 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5285219007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5285219007",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "5285289007",
-      "title": "Fulfillment Supervisor",
-      "company": "Strive Pharmacy",
-      "location": "Fenton, MO",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-04",
-      "updated": "2026-11-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5285289007",
-      "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5285289007",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5287911007",
@@ -182,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5287911007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5287911007",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5290212007",
@@ -200,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5290212007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5290212007",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5298490007",
@@ -218,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5298490007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5298490007",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5298502007",
@@ -236,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5298502007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5298502007",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5302523007",
@@ -254,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5302523007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5302523007",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5302629007",
@@ -272,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5302629007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5302629007",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5302688007",
@@ -290,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5302688007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5302688007",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5306953007",
@@ -308,7 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5306953007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5306953007",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5307052007",
@@ -326,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5307052007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5307052007",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5307451007",
@@ -344,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5307451007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5307451007",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5309658007",
@@ -362,25 +344,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5309658007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5309658007",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "5312085007",
-      "title": "Quality Assurance Technician (Weekend, Day)",
-      "company": "Strive Pharmacy",
-      "location": "Gilbert, AZ",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-30",
-      "updated": "2026-11-30",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5312085007",
-      "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5312085007",
-      "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5313582007",
@@ -398,7 +362,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5313582007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5313582007",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5313751007",
@@ -416,7 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5313751007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5313751007",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5313759007",
@@ -434,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5313759007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5313759007",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5314923007",
@@ -452,7 +416,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5314923007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5314923007",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5316276007",
@@ -470,7 +434,25 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5316276007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5316276007",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5316287007",
+      "title": "Data Analyst II",
+      "company": "Strive Pharmacy",
+      "location": "Remote",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5316287007",
+      "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5316287007",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "5317273007",
@@ -488,7 +470,7 @@
       "source_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5317273007",
       "apply_url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5317273007",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     }
   ],
   "ats": "greenhouse",

@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-08T18:16:14Z",
+  "checked_at": "2026-12-09T20:50:07Z",
   "failed_at": null,
-  "etag": "W/\"af0ab-Z4EFtJQPfvo7TrWkXOJDO2qX/TQ\"",
+  "etag": "W/\"ab3cb-JG/htyjRV7iGE7V84JxdJYeuEXA\"",
   "jobs": [
     {
       "id": "0506ae75-69a6-47ea-b452-3bf3a1ff623f",
@@ -20,7 +20,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/0506ae75-69a6-47ea-b452-3bf3a1ff623f",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/0506ae75-69a6-47ea-b452-3bf3a1ff623f/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "08806955-665e-4979-96ff-063c6785e785",
@@ -38,7 +38,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/08806955-665e-4979-96ff-063c6785e785",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/08806955-665e-4979-96ff-063c6785e785/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "17a834af-1f16-43ad-bc42-5585f621ad9f",
@@ -56,7 +56,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/17a834af-1f16-43ad-bc42-5585f621ad9f",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/17a834af-1f16-43ad-bc42-5585f621ad9f/apply",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "18dfed8e-8812-442c-a86c-da2650d386dc",
@@ -74,7 +74,25 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/18dfed8e-8812-442c-a86c-da2650d386dc",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/18dfed8e-8812-442c-a86c-da2650d386dc/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "1a30cbcf-8e81-44db-a01a-5702fb260c29",
+      "title": "Barista - 판교 Pangyo (25h)",
+      "company": "Blue Bottle Coffee",
+      "location": "Korea",
+      "remote": "onsite",
+      "department": "South Korea",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2024-03-07",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.lever.co/bluebottlecoffee/1a30cbcf-8e81-44db-a01a-5702fb260c29",
+      "apply_url": "https://jobs.lever.co/bluebottlecoffee/1a30cbcf-8e81-44db-a01a-5702fb260c29/apply",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "1aa5ad1f-a77a-42fa-aa0d-15ea92d64933",
@@ -92,7 +110,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/1aa5ad1f-a77a-42fa-aa0d-15ea92d64933",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/1aa5ad1f-a77a-42fa-aa0d-15ea92d64933/apply",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "1d9a5ea7-66bd-44c0-b402-9b90f650b655",
@@ -110,7 +128,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/1d9a5ea7-66bd-44c0-b402-9b90f650b655",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/1d9a5ea7-66bd-44c0-b402-9b90f650b655/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "24ad172f-28e8-43ab-9ba6-4ed8f4f82acc",
@@ -128,7 +146,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/24ad172f-28e8-43ab-9ba6-4ed8f4f82acc",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/24ad172f-28e8-43ab-9ba6-4ed8f4f82acc/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "26f2d89b-2ae0-43d9-a776-9b6f769cf51a",
@@ -146,7 +164,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/26f2d89b-2ae0-43d9-a776-9b6f769cf51a",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/26f2d89b-2ae0-43d9-a776-9b6f769cf51a/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "282df89e-5f6f-4d01-ba53-76bf0bf0e9b0",
@@ -164,7 +182,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/282df89e-5f6f-4d01-ba53-76bf0bf0e9b0",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/282df89e-5f6f-4d01-ba53-76bf0bf0e9b0/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "2a99c4bf-15cb-4bba-84ac-f5ec5d5aea8c",
@@ -182,7 +200,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/2a99c4bf-15cb-4bba-84ac-f5ec5d5aea8c",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/2a99c4bf-15cb-4bba-84ac-f5ec5d5aea8c/apply",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "2ecb98e0-6dab-4291-9acb-c1a663c4bbb1",
@@ -200,7 +218,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/2ecb98e0-6dab-4291-9acb-c1a663c4bbb1",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/2ecb98e0-6dab-4291-9acb-c1a663c4bbb1/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "339a14a9-ac33-4443-93c9-d06c225ef523",
@@ -218,7 +236,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/339a14a9-ac33-4443-93c9-d06c225ef523",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/339a14a9-ac33-4443-93c9-d06c225ef523/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "45b7db14-647a-472f-8486-696f0287586a",
@@ -236,7 +254,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/45b7db14-647a-472f-8486-696f0287586a",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/45b7db14-647a-472f-8486-696f0287586a/apply",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "48d0de3e-bc7d-46c0-8e6e-313cf2c43512",
@@ -254,7 +272,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/48d0de3e-bc7d-46c0-8e6e-313cf2c43512",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/48d0de3e-bc7d-46c0-8e6e-313cf2c43512/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "48f3adef-56bf-441c-abc7-73ea3f40070d",
@@ -272,7 +290,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/48f3adef-56bf-441c-abc7-73ea3f40070d",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/48f3adef-56bf-441c-abc7-73ea3f40070d/apply",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "49c6def1-4da3-4dce-a3bd-0d6697f07fc9",
@@ -290,7 +308,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/49c6def1-4da3-4dce-a3bd-0d6697f07fc9",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/49c6def1-4da3-4dce-a3bd-0d6697f07fc9/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "4c62ea5a-670d-4132-b826-cce5fc2aa828",
@@ -308,7 +326,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/4c62ea5a-670d-4132-b826-cce5fc2aa828",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/4c62ea5a-670d-4132-b826-cce5fc2aa828/apply",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "56903a93-5d0b-4173-b03c-72213da127be",
@@ -326,7 +344,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/56903a93-5d0b-4173-b03c-72213da127be",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/56903a93-5d0b-4173-b03c-72213da127be/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "625250f2-d1e1-4490-a863-6365bafdec5f",
@@ -344,7 +362,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/625250f2-d1e1-4490-a863-6365bafdec5f",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/625250f2-d1e1-4490-a863-6365bafdec5f/apply",
       "first_seen": "2026-11-17T15:56:57Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "69238028-cbde-406c-8438-a089a4084fe4",
@@ -362,7 +380,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/69238028-cbde-406c-8438-a089a4084fe4",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/69238028-cbde-406c-8438-a089a4084fe4/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "69ab43a7-a90d-4be8-8cf6-735b7f1fe599",
@@ -380,7 +398,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/69ab43a7-a90d-4be8-8cf6-735b7f1fe599",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/69ab43a7-a90d-4be8-8cf6-735b7f1fe599/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "6b576494-e1fe-4689-918f-64cfe1f177d9",
@@ -398,7 +416,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/6b576494-e1fe-4689-918f-64cfe1f177d9",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/6b576494-e1fe-4689-918f-64cfe1f177d9/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "732db970-a98b-48d7-9528-4a185c8f203a",
@@ -416,7 +434,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/732db970-a98b-48d7-9528-4a185c8f203a",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/732db970-a98b-48d7-9528-4a185c8f203a/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7902b75c-01c7-4ea2-a126-1660d7a3a5ef",
@@ -434,7 +452,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/7902b75c-01c7-4ea2-a126-1660d7a3a5ef",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/7902b75c-01c7-4ea2-a126-1660d7a3a5ef/apply",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "79f836bd-8835-4266-ade7-647228e61321",
@@ -452,7 +470,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/79f836bd-8835-4266-ade7-647228e61321",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/79f836bd-8835-4266-ade7-647228e61321/apply",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7da926d6-a0cd-400f-96de-bbc31fe9e6fb",
@@ -470,7 +488,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/7da926d6-a0cd-400f-96de-bbc31fe9e6fb",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/7da926d6-a0cd-400f-96de-bbc31fe9e6fb/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "84b183bd-65f2-4f56-87be-f066f134b569",
@@ -488,7 +506,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/84b183bd-65f2-4f56-87be-f066f134b569",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/84b183bd-65f2-4f56-87be-f066f134b569/apply",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "87e68ba7-bbd3-4785-b85e-06692c080b1e",
@@ -506,7 +524,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/87e68ba7-bbd3-4785-b85e-06692c080b1e",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/87e68ba7-bbd3-4785-b85e-06692c080b1e/apply",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8a386346-7da9-4172-b1d6-aa9e6bd3cbd5",
@@ -524,7 +542,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/8a386346-7da9-4172-b1d6-aa9e6bd3cbd5",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/8a386346-7da9-4172-b1d6-aa9e6bd3cbd5/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8d6a7a6c-69c2-4975-9dc3-ef478d2b1e4a",
@@ -542,7 +560,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/8d6a7a6c-69c2-4975-9dc3-ef478d2b1e4a",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/8d6a7a6c-69c2-4975-9dc3-ef478d2b1e4a/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8f6cb7c7-c32c-4900-978a-0026c66472aa",
@@ -560,7 +578,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/8f6cb7c7-c32c-4900-978a-0026c66472aa",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/8f6cb7c7-c32c-4900-978a-0026c66472aa/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "9c397d82-1326-4a96-8333-520cac0dfa6c",
@@ -578,7 +596,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/9c397d82-1326-4a96-8333-520cac0dfa6c",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/9c397d82-1326-4a96-8333-520cac0dfa6c/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "9f11c066-69c5-4455-b49e-86887f398777",
@@ -596,7 +614,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/9f11c066-69c5-4455-b49e-86887f398777",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/9f11c066-69c5-4455-b49e-86887f398777/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "a0277e14-73f9-413d-8076-5d8fe060140e",
@@ -614,7 +632,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/a0277e14-73f9-413d-8076-5d8fe060140e",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/a0277e14-73f9-413d-8076-5d8fe060140e/apply",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "a093ee9d-8f2c-4985-9ae5-72f95c84e102",
@@ -632,7 +650,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/a093ee9d-8f2c-4985-9ae5-72f95c84e102",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/a093ee9d-8f2c-4985-9ae5-72f95c84e102/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "a0b5b65a-765d-4eca-b8f9-824c1884a8e6",
@@ -650,7 +668,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/a0b5b65a-765d-4eca-b8f9-824c1884a8e6",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/a0b5b65a-765d-4eca-b8f9-824c1884a8e6/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "a6bcc5e7-eaa7-422a-94e6-766e383a0d07",
@@ -668,7 +686,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/a6bcc5e7-eaa7-422a-94e6-766e383a0d07",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/a6bcc5e7-eaa7-422a-94e6-766e383a0d07/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "b1d1f431-bb85-45ed-9118-886cf2a51963",
@@ -686,7 +704,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/b1d1f431-bb85-45ed-9118-886cf2a51963",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/b1d1f431-bb85-45ed-9118-886cf2a51963/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "b22f02b6-c458-487c-b4b1-d7b4d2b39c93",
@@ -704,7 +722,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/b22f02b6-c458-487c-b4b1-d7b4d2b39c93",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/b22f02b6-c458-487c-b4b1-d7b4d2b39c93/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "b4882c06-d718-438f-8398-0b53a619d8b8",
@@ -722,7 +740,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/b4882c06-d718-438f-8398-0b53a619d8b8",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/b4882c06-d718-438f-8398-0b53a619d8b8/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "b9c1bc9f-4c6d-4df1-a4ba-e3d1a3769ff9",
@@ -740,7 +758,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/b9c1bc9f-4c6d-4df1-a4ba-e3d1a3769ff9",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/b9c1bc9f-4c6d-4df1-a4ba-e3d1a3769ff9/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "bd80c8d2-9859-413c-ba64-ed8857b5da56",
@@ -758,7 +776,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/bd80c8d2-9859-413c-ba64-ed8857b5da56",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/bd80c8d2-9859-413c-ba64-ed8857b5da56/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "c0012526-9926-4055-a361-7d04623ef89e",
@@ -776,7 +794,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/c0012526-9926-4055-a361-7d04623ef89e",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/c0012526-9926-4055-a361-7d04623ef89e/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "c1a57a94-1289-4dab-a59f-08ed1e76c3d8",
@@ -794,7 +812,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/c1a57a94-1289-4dab-a59f-08ed1e76c3d8",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/c1a57a94-1289-4dab-a59f-08ed1e76c3d8/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "c466542f-77d3-4ae2-a2e8-67cef969edaa",
@@ -812,7 +830,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/c466542f-77d3-4ae2-a2e8-67cef969edaa",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/c466542f-77d3-4ae2-a2e8-67cef969edaa/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "c5a5e6a4-d290-4b68-8ab4-294307477929",
@@ -830,25 +848,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/c5a5e6a4-d290-4b68-8ab4-294307477929",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/c5a5e6a4-d290-4b68-8ab4-294307477929/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "ca24fa23-841e-449b-bf68-26846ab62fdc",
-      "title": "Cafe Leader - Old Orchard Center",
-      "company": "Blue Bottle Coffee",
-      "location": "Skokie, IL",
-      "remote": "onsite",
-      "department": "Cafe Leader",
-      "employment_type": "FULL_TIME",
-      "salary_text": "65595-75595 USD / per-year-salary",
-      "salary_source": "lever",
-      "posted": "2026-11-12",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.lever.co/bluebottlecoffee/ca24fa23-841e-449b-bf68-26846ab62fdc",
-      "apply_url": "https://jobs.lever.co/bluebottlecoffee/ca24fa23-841e-449b-bf68-26846ab62fdc/apply",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "cb9c0497-3b9b-4eb3-bc61-ab22aa3d9be0",
@@ -866,7 +866,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/cb9c0497-3b9b-4eb3-bc61-ab22aa3d9be0",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/cb9c0497-3b9b-4eb3-bc61-ab22aa3d9be0/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "ce098638-774f-4af3-89ff-3ec8492db039",
@@ -884,7 +884,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/ce098638-774f-4af3-89ff-3ec8492db039",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/ce098638-774f-4af3-89ff-3ec8492db039/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "d6aa0965-c940-4fad-942a-776d2efe124b",
@@ -902,7 +902,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/d6aa0965-c940-4fad-942a-776d2efe124b",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/d6aa0965-c940-4fad-942a-776d2efe124b/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "df5e48bb-f5b0-4472-8f3d-fdca45b5fcf5",
@@ -920,7 +920,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/df5e48bb-f5b0-4472-8f3d-fdca45b5fcf5",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/df5e48bb-f5b0-4472-8f3d-fdca45b5fcf5/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "e38ecb80-b481-4d7c-ade2-9a7f13ab5c8f",
@@ -938,7 +938,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/e38ecb80-b481-4d7c-ade2-9a7f13ab5c8f",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/e38ecb80-b481-4d7c-ade2-9a7f13ab5c8f/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "e5993139-9235-49d1-973f-90644a860885",
@@ -956,7 +956,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/e5993139-9235-49d1-973f-90644a860885",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/e5993139-9235-49d1-973f-90644a860885/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "ea2d5a26-61d4-4233-ba8b-4dd67a9bc28f",
@@ -974,7 +974,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/ea2d5a26-61d4-4233-ba8b-4dd67a9bc28f",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/ea2d5a26-61d4-4233-ba8b-4dd67a9bc28f/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "ec37b73d-2937-4469-9477-161967d04380",
@@ -992,7 +992,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/ec37b73d-2937-4469-9477-161967d04380",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/ec37b73d-2937-4469-9477-161967d04380/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "eed477a9-3583-48cb-845a-00620ec4cdfd",
@@ -1010,7 +1010,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/eed477a9-3583-48cb-845a-00620ec4cdfd",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/eed477a9-3583-48cb-845a-00620ec4cdfd/apply",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "f6f13911-c651-498c-85ee-b7a0a06da670",
@@ -1028,7 +1028,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/f6f13911-c651-498c-85ee-b7a0a06da670",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/f6f13911-c651-498c-85ee-b7a0a06da670/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "fc48db99-495a-4356-844d-eb32697eac72",
@@ -1046,25 +1046,7 @@
       "source_url": "https://jobs.lever.co/bluebottlecoffee/fc48db99-495a-4356-844d-eb32697eac72",
       "apply_url": "https://jobs.lever.co/bluebottlecoffee/fc48db99-495a-4356-844d-eb32697eac72/apply",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "fe64d552-8943-4a5f-950c-174cccb82f46",
-      "title": "Leader in Training - San Diego",
-      "company": "Blue Bottle Coffee",
-      "location": "San Diego, CA",
-      "remote": "onsite",
-      "department": "Leader in Training",
-      "employment_type": "FULL_TIME",
-      "salary_text": "23-23 USD / per-hour-wage",
-      "salary_source": "lever",
-      "posted": "2026-06-04",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.lever.co/bluebottlecoffee/fe64d552-8943-4a5f-950c-174cccb82f46",
-      "apply_url": "https://jobs.lever.co/bluebottlecoffee/fe64d552-8943-4a5f-950c-174cccb82f46/apply",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     }
   ],
   "ats": "lever",

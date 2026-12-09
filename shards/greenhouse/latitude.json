@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-08T18:16:14Z",
+  "checked_at": "2026-12-09T20:50:07Z",
   "failed_at": null,
-  "etag": "W/\"32b56cc215b414e1af343208f6c8462e\"",
+  "etag": "W/\"1e461991fc648e5e2536cffbfd3e73dc\"",
   "jobs": [
     {
       "id": "7375459",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/7375459",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/7375459",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7947434",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/7947434",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/7947434",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7972952",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/7972952",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/7972952",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8114552",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8114552",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8114552",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8239957",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8239957",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8239957",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8261184",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8261184",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8261184",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8275025",
@@ -128,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8275025",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8275025",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8334621",
@@ -146,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8334621",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8334621",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8347686",
@@ -164,25 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8347686",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8347686",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "8355532",
-      "title": "Real Estate & Workplace Services Coordinator I (Contract)",
-      "company": "Latitude AI",
-      "location": "Greenville, SC",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-05",
-      "updated": "2026-11-23",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8355532",
-      "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8355532",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8355812",
@@ -200,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8355812",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8355812",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8393140",
@@ -218,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8393140",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8393140",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8395533",
@@ -236,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8395533",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8395533",
       "first_seen": "2026-11-17T15:56:57Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8399123",
@@ -254,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8399123",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8399123",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8403102",
@@ -272,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8403102",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8403102",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8403134",
@@ -290,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8403134",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8403134",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8438323",
@@ -308,7 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8438323",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8438323",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8439533",
@@ -326,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8439533",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8439533",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8442891",
@@ -344,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8442891",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8442891",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8447098",
@@ -362,7 +344,25 @@
       "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8447098",
       "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8447098",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8469063",
+      "title": "Real Estate & Workplace Services Coordinator I (Contract)",
+      "company": "Latitude AI",
+      "location": "Greenville, SC",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/latitude/jobs/8469063",
+      "apply_url": "https://job-boards.greenhouse.io/latitude/jobs/8469063",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     }
   ],
   "ats": "greenhouse",

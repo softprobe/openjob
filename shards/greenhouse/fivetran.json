@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-08T18:16:14Z",
+  "checked_at": "2026-12-09T20:50:07Z",
   "failed_at": null,
-  "etag": "W/\"266cbab20886b67d0536ce85fbd57980\"",
+  "etag": "W/\"98380b49a38c8c4e521e06b17fb98cc6\"",
   "jobs": [
     {
       "id": "4289730003",
@@ -20,7 +20,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=4289730003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=4289730003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7494261003",
@@ -38,7 +38,25 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7494261003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7494261003",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "7503045003",
+      "title": "Strategic Account Manager (Austin)",
+      "company": "Fivetran",
+      "location": "USA - Austin (dbt)",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2025-11-24",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://www.fivetran.com/careers/job?gh_jid=7503045003",
+      "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7503045003",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7559181003",
@@ -56,7 +74,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7559181003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7559181003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7651403003",
@@ -74,7 +92,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7651403003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7651403003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7656004003",
@@ -92,7 +110,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7656004003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7656004003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7723267003",
@@ -110,7 +128,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7723267003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7723267003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7735295003",
@@ -128,7 +146,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7735295003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7735295003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7742243003",
@@ -146,7 +164,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7742243003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7742243003",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7771684003",
@@ -164,7 +182,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7771684003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7771684003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7772283003",
@@ -182,7 +200,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7772283003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7772283003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7778979003",
@@ -200,7 +218,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7778979003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7778979003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7780075003",
@@ -218,7 +236,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7780075003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7780075003",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7786318003",
@@ -236,7 +254,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7786318003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7786318003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7787913003",
@@ -254,7 +272,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7787913003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7790852003",
@@ -272,7 +290,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7790852003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7790852003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7790909003",
@@ -285,12 +303,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-01",
-      "updated": "2026-11-19",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7790909003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7790909003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7792160003",
@@ -308,7 +326,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7792160003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7792160003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7796439003",
@@ -326,7 +344,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7796439003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7796439003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7796447003",
@@ -344,7 +362,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7796447003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7796447003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7796453003",
@@ -362,7 +380,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7796453003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7796453003",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7796528003",
@@ -380,7 +398,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7796528003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7796528003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7798223003",
@@ -398,7 +416,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7798223003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7798223003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7798462003",
@@ -416,7 +434,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7798462003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7798462003",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7805078003",
@@ -434,7 +452,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7805078003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7805078003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7808191003",
@@ -452,7 +470,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7808191003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7808191003",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7812269003",
@@ -470,7 +488,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7812269003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7812269003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818210003",
@@ -488,7 +506,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818210003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818210003",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818226003",
@@ -506,7 +524,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818226003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818226003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818250003",
@@ -524,7 +542,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818250003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818250003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818252003",
@@ -542,7 +560,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818252003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818252003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818286003",
@@ -560,7 +578,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818286003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818286003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818294003",
@@ -578,7 +596,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818294003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818294003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818306003",
@@ -596,7 +614,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818306003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818306003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818314003",
@@ -614,7 +632,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818314003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818314003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818324003",
@@ -632,7 +650,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818324003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818324003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818344003",
@@ -650,7 +668,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818344003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818344003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818352003",
@@ -668,7 +686,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818352003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818352003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818366003",
@@ -686,7 +704,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818366003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818366003",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818374003",
@@ -704,7 +722,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818374003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818374003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818376003",
@@ -722,7 +740,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818376003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818376003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818380003",
@@ -740,25 +758,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818380003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818380003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "7818382003",
-      "title": "Sales Director",
-      "company": "Fivetran",
-      "location": "Remote, Japan, APAC",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-07",
-      "updated": "2026-12-01",
-      "deadline": "",
-      "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818382003",
-      "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818382003",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818394003",
@@ -776,7 +776,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818394003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818394003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7818401003",
@@ -794,7 +794,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7818401003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818401003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7822456003",
@@ -812,7 +812,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7822456003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7822456003",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7865559003",
@@ -830,7 +830,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7865559003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7865559003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7865591003",
@@ -848,7 +848,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7865591003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7865591003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7868591003",
@@ -866,7 +866,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7868591003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7868591003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7894333003",
@@ -879,12 +879,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-18",
-      "updated": "2026-11-19",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7894333003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7894333003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7894337003",
@@ -897,12 +897,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-18",
-      "updated": "2026-11-19",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7894337003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7894337003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7894342003",
@@ -915,12 +915,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-18",
-      "updated": "2026-11-19",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7894342003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7894342003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7894565003",
@@ -938,7 +938,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7894565003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7894565003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7980977003",
@@ -956,25 +956,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7980977003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7980977003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "7981431003",
-      "title": "Business Development Representative (Sydney)",
-      "company": "Fivetran",
-      "location": "Sydney, New South Wales, Australia, APAC",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-31",
-      "updated": "2026-11-19",
-      "deadline": "",
-      "source_url": "https://www.fivetran.com/careers/job?gh_jid=7981431003",
-      "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7981431003",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7981621003",
@@ -992,7 +974,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7981621003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7981621003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7990752003",
@@ -1010,7 +992,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7990752003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7990752003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7991106003",
@@ -1028,7 +1010,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7991106003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7991106003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7994703003",
@@ -1046,7 +1028,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7994703003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7994703003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7998054003",
@@ -1064,7 +1046,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7998054003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7998054003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7998877003",
@@ -1082,7 +1064,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7998877003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7998877003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7999076003",
@@ -1100,7 +1082,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=7999076003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7999076003",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8003720003",
@@ -1118,7 +1100,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8003720003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8003720003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8003725003",
@@ -1136,7 +1118,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8003725003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8003725003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8004964003",
@@ -1154,7 +1136,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8004964003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8004964003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8007245003",
@@ -1167,12 +1149,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-29",
-      "updated": "2026-11-20",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8007245003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8007245003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8007249003",
@@ -1190,7 +1172,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8007249003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8007249003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8008070003",
@@ -1208,7 +1190,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8008070003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8008070003",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8010276003",
@@ -1226,7 +1208,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8010276003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8010276003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8012137003",
@@ -1244,7 +1226,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8012137003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8012137003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8013525003",
@@ -1262,7 +1244,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8013525003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8013525003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8013527003",
@@ -1280,7 +1262,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8013527003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8013527003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8017186003",
@@ -1298,7 +1280,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8017186003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8017186003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8017412003",
@@ -1316,7 +1298,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8017412003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8017412003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8017414003",
@@ -1334,7 +1316,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8017414003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8017414003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8026985003",
@@ -1352,7 +1334,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8026985003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8026985003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8034209003",
@@ -1370,7 +1352,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8034209003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8034209003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8034211003",
@@ -1383,12 +1365,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-06",
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8034211003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8034211003",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8034213003",
@@ -1406,7 +1388,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8034213003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8034213003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8034257003",
@@ -1424,25 +1406,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8034257003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8034257003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "8034540003",
-      "title": "Sales Director",
-      "company": "Fivetran",
-      "location": "Remote, Germany, EMEA",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-27",
-      "updated": "2026-11-19",
-      "deadline": "",
-      "source_url": "https://www.fivetran.com/careers/job?gh_jid=8034540003",
-      "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8034540003",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8036626003",
@@ -1460,7 +1424,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8036626003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8036626003",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8037292003",
@@ -1478,7 +1442,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8037292003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8037292003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8039971003",
@@ -1496,7 +1460,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8039971003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8039971003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8040028003",
@@ -1514,7 +1478,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8040028003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8040028003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8040639003",
@@ -1532,7 +1496,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8040639003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8040639003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8041168003",
@@ -1550,7 +1514,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8041168003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8041168003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8042288003",
@@ -1568,7 +1532,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8042288003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8042288003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8042380003",
@@ -1586,7 +1550,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8042380003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8042380003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8044038003",
@@ -1604,7 +1568,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8044038003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8044038003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8045175003",
@@ -1622,7 +1586,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8045175003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8045175003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8046052003",
@@ -1640,7 +1604,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8046052003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8046052003",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8046982003",
@@ -1658,7 +1622,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8046982003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8046982003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8047327003",
@@ -1676,7 +1640,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8047327003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8047327003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8047340003",
@@ -1694,7 +1658,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8047340003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8047340003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8048527003",
@@ -1712,7 +1676,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8048527003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8048527003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8048807003",
@@ -1730,7 +1694,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8048807003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8048807003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8075733003",
@@ -1743,30 +1707,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-03",
-      "updated": "2026-11-25",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8075733003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8075733003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "8075743003",
-      "title": "Director, SOX Compliance & Internal Controls",
-      "company": "Fivetran",
-      "location": "Oakland, California, United States, AMER",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-04",
-      "updated": "2026-11-19",
-      "deadline": "",
-      "source_url": "https://www.fivetran.com/careers/job?gh_jid=8075743003",
-      "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8075743003",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8075761003",
@@ -1784,7 +1730,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8075761003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8075761003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8075800003",
@@ -1802,7 +1748,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8075800003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8075800003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8105142003",
@@ -1820,7 +1766,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8105142003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8105142003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8159614003",
@@ -1838,7 +1784,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8159614003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8159614003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8159618003",
@@ -1856,7 +1802,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8159618003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8159618003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8167896003",
@@ -1869,12 +1815,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-03",
-      "updated": "2026-11-25",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8167896003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8167896003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8176924003",
@@ -1892,7 +1838,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8176924003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8176924003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8179022003",
@@ -1910,7 +1856,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8179022003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8179022003",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8195548003",
@@ -1928,7 +1874,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8195548003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8195548003",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8196173003",
@@ -1946,7 +1892,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8196173003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8196173003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8196267003",
@@ -1964,7 +1910,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8196267003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8196267003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8196773003",
@@ -1982,7 +1928,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8196773003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8196773003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8197314003",
@@ -2000,7 +1946,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8197314003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8197314003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8197319003",
@@ -2018,7 +1964,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8197319003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8197319003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8197321003",
@@ -2036,25 +1982,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8197321003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8197321003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "8198219003",
-      "title": "Sales Compensation Manager Systems and Analytics",
-      "company": "Fivetran",
-      "location": "USA - New York",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-06",
-      "updated": "2026-11-23",
-      "deadline": "",
-      "source_url": "https://www.fivetran.com/careers/job?gh_jid=8198219003",
-      "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8198219003",
-      "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8198242003",
@@ -2072,7 +2000,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8198242003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8198242003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8198244003",
@@ -2090,7 +2018,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8198244003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8198244003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8198951003",
@@ -2108,7 +2036,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8198951003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8198951003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8198955003",
@@ -2126,7 +2054,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8198955003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8198955003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8198979003",
@@ -2144,7 +2072,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8198979003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8198979003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8198982003",
@@ -2162,7 +2090,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8198982003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8198982003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8200340003",
@@ -2175,12 +2103,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-11-20",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8200340003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8200340003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8200480003",
@@ -2198,7 +2126,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8200480003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8200480003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8200812003",
@@ -2211,12 +2139,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8200812003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8200812003",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8201086003",
@@ -2234,7 +2162,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8201086003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8201086003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8201478003",
@@ -2252,7 +2180,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8201478003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8201478003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8201842003",
@@ -2270,7 +2198,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8201842003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8201842003",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8202018003",
@@ -2288,7 +2216,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8202018003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8202018003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8202553003",
@@ -2306,7 +2234,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8202553003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8202553003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8202850003",
@@ -2324,7 +2252,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8202850003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8202850003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8202852003",
@@ -2342,7 +2270,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8202852003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8202852003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8202963003",
@@ -2360,7 +2288,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8202963003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8202963003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8203072003",
@@ -2378,7 +2306,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8203072003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8203072003",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8204083003",
@@ -2396,7 +2324,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8204083003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8204083003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8204090003",
@@ -2414,11 +2342,11 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8204090003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8204090003",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8204103003",
-      "title": "Staff Web Designer",
+      "title": "Staff Web Designer ( Hybrid)",
       "company": "Fivetran",
       "location": "Oakland, California, United States, AMER",
       "remote": "unspecified",
@@ -2427,12 +2355,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8204103003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8204103003",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8206214003",
@@ -2450,11 +2378,11 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8206214003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8206214003",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8207370003",
-      "title": "Staff Web Designer",
+      "title": "Staff Web Designer (Hybrid)",
       "company": "Fivetran",
       "location": "Denver, Colorado, United States, AMER",
       "remote": "unspecified",
@@ -2463,12 +2391,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-11-23",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8207370003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8207370003",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8207539003",
@@ -2486,7 +2414,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8207539003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8207539003",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8207717003",
@@ -2504,7 +2432,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8207717003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8207717003",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8207807003",
@@ -2522,7 +2450,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8207807003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8207807003",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8208621003",
@@ -2540,7 +2468,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8208621003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8208621003",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8208626003",
@@ -2558,7 +2486,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8208626003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8208626003",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8208628003",
@@ -2576,7 +2504,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8208628003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8208628003",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8208924003",
@@ -2594,7 +2522,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8208924003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8208924003",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8209309003",
@@ -2612,7 +2540,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8209309003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8209309003",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8209310003",
@@ -2630,7 +2558,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8209310003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8209310003",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8209739003",
@@ -2643,34 +2571,16 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-12-04",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8209739003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8209739003",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "8209821003",
-      "title": "Director, Enterprise Sales Field Operations, Americas",
-      "company": "Fivetran",
-      "location": "Remote, California, United States, AMER",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-24",
-      "updated": "2026-12-07",
-      "deadline": "",
-      "source_url": "https://www.fivetran.com/careers/job?gh_jid=8209821003",
-      "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8209821003",
-      "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8210558003",
-      "title": "Staff Web Designer",
+      "title": "Staff Web Designer (Hybrid)",
       "company": "Fivetran",
       "location": "USA - Austin (dbt)",
       "remote": "unspecified",
@@ -2679,16 +2589,16 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-12-03",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8210558003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8210558003",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8210560003",
-      "title": "Staff Web Designer",
+      "title": "Staff Web Designer (Hybrid)",
       "company": "Fivetran",
       "location": "USA - New York (dbt)",
       "remote": "unspecified",
@@ -2697,16 +2607,16 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8210560003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8210560003",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8210562003",
-      "title": "Staff Web Designer",
+      "title": "Staff Web Designer (Hybrid)",
       "company": "Fivetran",
       "location": "USA - Philadelphia (dbt)",
       "remote": "unspecified",
@@ -2715,12 +2625,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8210562003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8210562003",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8210997003",
@@ -2738,7 +2648,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8210997003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8210997003",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8211024003",
@@ -2756,7 +2666,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8211024003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8211024003",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8211025003",
@@ -2774,7 +2684,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8211025003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8211025003",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8211530003",
@@ -2792,7 +2702,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8211530003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8211530003",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8213939003",
@@ -2810,7 +2720,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8213939003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8213939003",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8213989003",
@@ -2828,7 +2738,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8213989003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8213989003",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8213990003",
@@ -2846,7 +2756,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8213990003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8213990003",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8214113003",
@@ -2864,7 +2774,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8214113003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8214113003",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8214589003",
@@ -2882,7 +2792,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8214589003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8214589003",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8214600003",
@@ -2900,7 +2810,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8214600003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8214600003",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8214601003",
@@ -2918,7 +2828,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8214601003",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8214660003",
@@ -2936,7 +2846,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8214660003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8214660003",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8215115003",
@@ -2954,7 +2864,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8215115003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8215115003",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8215261003",
@@ -2972,7 +2882,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8215261003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8215261003",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8215262003",
@@ -2990,7 +2900,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8215262003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8215262003",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8215273003",
@@ -3008,7 +2918,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8215273003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8215273003",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8215275003",
@@ -3026,7 +2936,43 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8215275003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8215275003",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8215280003",
+      "title": "Strategic Account Manager (Denver)",
+      "company": "Fivetran",
+      "location": "Denver, Colorado, United States, AMER",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://www.fivetran.com/careers/job?gh_jid=8215280003",
+      "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8215280003",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8215286003",
+      "title": "Strategic Account Manager (Oakland)",
+      "company": "Fivetran",
+      "location": "Oakland, California, United States",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://www.fivetran.com/careers/job?gh_jid=8215286003",
+      "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8215286003",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8216842003",
@@ -3044,7 +2990,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8216842003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8216842003",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8217411003",
@@ -3062,11 +3008,11 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8217411003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8217411003",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8219819003",
-      "title": "Senior Web Growth & Analytics Manager",
+      "title": "Senior Web Growth & Analytics Manager (Hrbrid)",
       "company": "Fivetran",
       "location": "Oakland, California, United States, AMER",
       "remote": "unspecified",
@@ -3075,12 +3021,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8219819003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8219819003",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8220869003",
@@ -3093,12 +3039,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-01",
-      "updated": "2026-12-03",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8220869003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8220869003",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8221931003",
@@ -3116,7 +3062,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8221931003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8221931003",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8222366003",
@@ -3134,11 +3080,11 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8222366003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8222366003",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8222882003",
-      "title": "Senior Web Growth & Analytics Manager",
+      "title": "Senior Web Growth & Analytics Manager (Hrbrid)",
       "company": "Fivetran",
       "location": "Denver, Colorado, United States, AMER",
       "remote": "unspecified",
@@ -3147,12 +3093,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8222882003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8222882003",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8223652003",
@@ -3170,7 +3116,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8223652003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8223652003",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8223655003",
@@ -3188,7 +3134,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8223655003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8223655003",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8223667003",
@@ -3206,7 +3152,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8223667003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8223667003",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8224089003",
@@ -3224,7 +3170,7 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8224089003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8224089003",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8225825003",
@@ -3242,7 +3188,43 @@
       "source_url": "https://www.fivetran.com/careers/job?gh_jid=8225825003",
       "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8225825003",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8228431003",
+      "title": "Business Development Rep, Commercial",
+      "company": "Fivetran",
+      "location": "Sydney, New South Wales, Australia, APAC",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://www.fivetran.com/careers/job?gh_jid=8228431003",
+      "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8228431003",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8228837003",
+      "title": "Sales Development Representative, Spanish Speaker",
+      "company": "Fivetran",
+      "location": "IRL - Dublin (dbt)",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://www.fivetran.com/careers/job?gh_jid=8228837003",
+      "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8228837003",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     }
   ],
   "ats": "greenhouse",

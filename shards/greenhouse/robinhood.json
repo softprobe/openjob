@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-08T18:16:14Z",
+  "checked_at": "2026-12-09T20:50:07Z",
   "failed_at": null,
-  "etag": "W/\"cc143d5153239ee3d1192b7eca182b7d\"",
+  "etag": "W/\"b094ddc3a6970c895b4dc9b42985f7f0\"",
   "jobs": [
     {
       "id": "5616144",
@@ -20,7 +20,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/5616144?t=gh_src=&gh_jid=5616144",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/5616144?t=gh_src=&gh_jid=5616144",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "6494244",
@@ -38,7 +38,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/6494244?t=gh_src=&gh_jid=6494244",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/6494244?t=gh_src=&gh_jid=6494244",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "6669758",
@@ -56,7 +56,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/6669758?t=gh_src=&gh_jid=6669758",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/6669758?t=gh_src=&gh_jid=6669758",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "6674980",
@@ -74,7 +74,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/6674980?t=gh_src=&gh_jid=6674980",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/6674980?t=gh_src=&gh_jid=6674980",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7263592",
@@ -92,7 +92,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7263592?t=gh_src=&gh_jid=7263592",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7263592?t=gh_src=&gh_jid=7263592",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7264931",
@@ -110,7 +110,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7264931?t=gh_src=&gh_jid=7264931",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7264931?t=gh_src=&gh_jid=7264931",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7350823",
@@ -128,7 +128,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7350823?t=gh_src=&gh_jid=7350823",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7350823?t=gh_src=&gh_jid=7350823",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7460167",
@@ -146,7 +146,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7460167?t=gh_src=&gh_jid=7460167",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7460167?t=gh_src=&gh_jid=7460167",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7489950",
@@ -164,7 +164,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7489950?t=gh_src=&gh_jid=7489950",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7489950?t=gh_src=&gh_jid=7489950",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7489952",
@@ -182,7 +182,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7489952?t=gh_src=&gh_jid=7489952",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7489952?t=gh_src=&gh_jid=7489952",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7580272",
@@ -200,7 +200,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7580272?t=gh_src=&gh_jid=7580272",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7580272?t=gh_src=&gh_jid=7580272",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7729014",
@@ -218,7 +218,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7729014?t=gh_src=&gh_jid=7729014",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7729014?t=gh_src=&gh_jid=7729014",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7729019",
@@ -236,7 +236,25 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7729019?t=gh_src=&gh_jid=7729019",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7729019?t=gh_src=&gh_jid=7729019",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "7776330",
+      "title": "Android Engineer",
+      "company": "Robinhood",
+      "location": "Menlo Park, CA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-04-02",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/7776330?t=gh_src=&gh_jid=7776330",
+      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7776330?t=gh_src=&gh_jid=7776330",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7794027",
@@ -254,7 +272,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7794027?t=gh_src=&gh_jid=7794027",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7794027?t=gh_src=&gh_jid=7794027",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7804648",
@@ -272,7 +290,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7804648?t=gh_src=&gh_jid=7804648",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7804648?t=gh_src=&gh_jid=7804648",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7958748",
@@ -290,7 +308,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7958748?t=gh_src=&gh_jid=7958748",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7958748?t=gh_src=&gh_jid=7958748",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7958750",
@@ -308,7 +326,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7958750?t=gh_src=&gh_jid=7958750",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7958750?t=gh_src=&gh_jid=7958750",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7979657",
@@ -326,7 +344,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7979657?t=gh_src=&gh_jid=7979657",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7979657?t=gh_src=&gh_jid=7979657",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7982640",
@@ -344,7 +362,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7982640?t=gh_src=&gh_jid=7982640",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7982640?t=gh_src=&gh_jid=7982640",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7982916",
@@ -362,7 +380,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7982916?t=gh_src=&gh_jid=7982916",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7982916?t=gh_src=&gh_jid=7982916",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7997218",
@@ -380,7 +398,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7997218?t=gh_src=&gh_jid=7997218",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7997218?t=gh_src=&gh_jid=7997218",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "7997547",
@@ -398,7 +416,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/7997547?t=gh_src=&gh_jid=7997547",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/7997547?t=gh_src=&gh_jid=7997547",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8008723",
@@ -416,7 +434,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8008723?t=gh_src=&gh_jid=8008723",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8008723?t=gh_src=&gh_jid=8008723",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8011599",
@@ -434,7 +452,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8011599?t=gh_src=&gh_jid=8011599",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8011599?t=gh_src=&gh_jid=8011599",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8036506",
@@ -452,7 +470,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8036506?t=gh_src=&gh_jid=8036506",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8036506?t=gh_src=&gh_jid=8036506",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8044746",
@@ -470,7 +488,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8044746?t=gh_src=&gh_jid=8044746",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8044746?t=gh_src=&gh_jid=8044746",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8049885",
@@ -488,7 +506,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8049885?t=gh_src=&gh_jid=8049885",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8049885?t=gh_src=&gh_jid=8049885",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8051290",
@@ -506,7 +524,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8051290?t=gh_src=&gh_jid=8051290",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8051290?t=gh_src=&gh_jid=8051290",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8060585",
@@ -524,7 +542,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8060585?t=gh_src=&gh_jid=8060585",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8060585?t=gh_src=&gh_jid=8060585",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8070690",
@@ -542,7 +560,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8070690?t=gh_src=&gh_jid=8070690",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8070690?t=gh_src=&gh_jid=8070690",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8072766",
@@ -560,7 +578,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8072766?t=gh_src=&gh_jid=8072766",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8072766?t=gh_src=&gh_jid=8072766",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8074884",
@@ -578,7 +596,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8074884?t=gh_src=&gh_jid=8074884",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8074884?t=gh_src=&gh_jid=8074884",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8080377",
@@ -596,7 +614,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8080377?t=gh_src=&gh_jid=8080377",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8080377?t=gh_src=&gh_jid=8080377",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8080893",
@@ -614,7 +632,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8080893?t=gh_src=&gh_jid=8080893",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8080893?t=gh_src=&gh_jid=8080893",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8082718",
@@ -632,7 +650,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8082718?t=gh_src=&gh_jid=8082718",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8082718?t=gh_src=&gh_jid=8082718",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8093267",
@@ -650,7 +668,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8093267?t=gh_src=&gh_jid=8093267",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8093267?t=gh_src=&gh_jid=8093267",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8100160",
@@ -668,7 +686,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8100160?t=gh_src=&gh_jid=8100160",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8100160?t=gh_src=&gh_jid=8100160",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8105960",
@@ -686,7 +704,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8105960?t=gh_src=&gh_jid=8105960",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8105960?t=gh_src=&gh_jid=8105960",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8107212",
@@ -704,7 +722,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8107212?t=gh_src=&gh_jid=8107212",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8107212?t=gh_src=&gh_jid=8107212",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8114730",
@@ -722,7 +740,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8114730?t=gh_src=&gh_jid=8114730",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8114730?t=gh_src=&gh_jid=8114730",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8159896",
@@ -735,12 +753,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-05",
-      "updated": "2026-11-12",
-      "deadline": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "2027-02-12",
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8159896?t=gh_src=&gh_jid=8159896",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8159896?t=gh_src=&gh_jid=8159896",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8160668",
@@ -758,7 +776,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8160668?t=gh_src=&gh_jid=8160668",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8160668?t=gh_src=&gh_jid=8160668",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8162450",
@@ -776,7 +794,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8162450?t=gh_src=&gh_jid=8162450",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8162450?t=gh_src=&gh_jid=8162450",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8164884",
@@ -794,7 +812,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8164884?t=gh_src=&gh_jid=8164884",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8164884?t=gh_src=&gh_jid=8164884",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8167546",
@@ -812,7 +830,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8167546?t=gh_src=&gh_jid=8167546",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8167546?t=gh_src=&gh_jid=8167546",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8177444",
@@ -830,7 +848,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8177444?t=gh_src=&gh_jid=8177444",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8177444?t=gh_src=&gh_jid=8177444",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8179979",
@@ -848,7 +866,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8179979?t=gh_src=&gh_jid=8179979",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8179979?t=gh_src=&gh_jid=8179979",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8180757",
@@ -866,7 +884,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8180757?t=gh_src=&gh_jid=8180757",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8180757?t=gh_src=&gh_jid=8180757",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8186166",
@@ -884,7 +902,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8186166?t=gh_src=&gh_jid=8186166",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8186166?t=gh_src=&gh_jid=8186166",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8189867",
@@ -902,7 +920,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8189867?t=gh_src=&gh_jid=8189867",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8189867?t=gh_src=&gh_jid=8189867",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8189869",
@@ -920,7 +938,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8189869?t=gh_src=&gh_jid=8189869",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8189869?t=gh_src=&gh_jid=8189869",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8189874",
@@ -938,7 +956,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8189874?t=gh_src=&gh_jid=8189874",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8189874?t=gh_src=&gh_jid=8189874",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8197614",
@@ -956,7 +974,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8198187",
@@ -974,7 +992,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8202183",
@@ -992,7 +1010,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8202183?t=gh_src=&gh_jid=8202183",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8202183?t=gh_src=&gh_jid=8202183",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8202858",
@@ -1010,7 +1028,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8202858?t=gh_src=&gh_jid=8202858",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8202858?t=gh_src=&gh_jid=8202858",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8202863",
@@ -1028,7 +1046,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8202863?t=gh_src=&gh_jid=8202863",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8202863?t=gh_src=&gh_jid=8202863",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8202874",
@@ -1046,7 +1064,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8202874?t=gh_src=&gh_jid=8202874",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8202874?t=gh_src=&gh_jid=8202874",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8204521",
@@ -1064,7 +1082,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8204521?t=gh_src=&gh_jid=8204521",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8204521?t=gh_src=&gh_jid=8204521",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8205579",
@@ -1082,7 +1100,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8205579?t=gh_src=&gh_jid=8205579",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8205579?t=gh_src=&gh_jid=8205579",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8207701",
@@ -1100,7 +1118,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8207701?t=gh_src=&gh_jid=8207701",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8207701?t=gh_src=&gh_jid=8207701",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8209838",
@@ -1118,7 +1136,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8209838?t=gh_src=&gh_jid=8209838",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8209838?t=gh_src=&gh_jid=8209838",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8211219",
@@ -1136,7 +1154,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8211219?t=gh_src=&gh_jid=8211219",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8211219?t=gh_src=&gh_jid=8211219",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8211366",
@@ -1154,7 +1172,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8211366?t=gh_src=&gh_jid=8211366",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8211366?t=gh_src=&gh_jid=8211366",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8214383",
@@ -1172,7 +1190,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8214383?t=gh_src=&gh_jid=8214383",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8214383?t=gh_src=&gh_jid=8214383",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8224751",
@@ -1190,7 +1208,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8224751?t=gh_src=&gh_jid=8224751",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8224751?t=gh_src=&gh_jid=8224751",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8224764",
@@ -1208,7 +1226,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8224764?t=gh_src=&gh_jid=8224764",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8224764?t=gh_src=&gh_jid=8224764",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8224805",
@@ -1226,7 +1244,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8224805?t=gh_src=&gh_jid=8224805",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8224805?t=gh_src=&gh_jid=8224805",
       "first_seen": "2026-11-28T15:27:45Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8224813",
@@ -1244,7 +1262,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8224813?t=gh_src=&gh_jid=8224813",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8224813?t=gh_src=&gh_jid=8224813",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8226689",
@@ -1262,7 +1280,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8226689?t=gh_src=&gh_jid=8226689",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8226689?t=gh_src=&gh_jid=8226689",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8232331",
@@ -1275,12 +1293,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-03",
-      "updated": "2026-12-04",
+      "updated": "2026-12-08",
       "deadline": "2027-02-06",
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8232331?t=gh_src=&gh_jid=8232331",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8232331?t=gh_src=&gh_jid=8232331",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8232853",
@@ -1293,12 +1311,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-29",
-      "updated": "2026-12-03",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8232853?t=gh_src=&gh_jid=8232853",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8232853?t=gh_src=&gh_jid=8232853",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8238565",
@@ -1316,7 +1334,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8238565?t=gh_src=&gh_jid=8238565",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8238565?t=gh_src=&gh_jid=8238565",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8241579",
@@ -1334,7 +1352,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8241579?t=gh_src=&gh_jid=8241579",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8241579?t=gh_src=&gh_jid=8241579",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8244209",
@@ -1352,7 +1370,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8244209?t=gh_src=&gh_jid=8244209",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8244209?t=gh_src=&gh_jid=8244209",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8247333",
@@ -1370,7 +1388,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8247333?t=gh_src=&gh_jid=8247333",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8247333?t=gh_src=&gh_jid=8247333",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8248320",
@@ -1388,7 +1406,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8248320?t=gh_src=&gh_jid=8248320",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8248320?t=gh_src=&gh_jid=8248320",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8250286",
@@ -1406,7 +1424,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8250286?t=gh_src=&gh_jid=8250286",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8250286?t=gh_src=&gh_jid=8250286",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8255840",
@@ -1424,7 +1442,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8255840?t=gh_src=&gh_jid=8255840",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8255840?t=gh_src=&gh_jid=8255840",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8255842",
@@ -1442,7 +1460,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8255842?t=gh_src=&gh_jid=8255842",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8255842?t=gh_src=&gh_jid=8255842",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8257636",
@@ -1460,7 +1478,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8257636?t=gh_src=&gh_jid=8257636",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8257636?t=gh_src=&gh_jid=8257636",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8257655",
@@ -1478,7 +1496,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8257655?t=gh_src=&gh_jid=8257655",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8257655?t=gh_src=&gh_jid=8257655",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8258305",
@@ -1496,7 +1514,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8258305?t=gh_src=&gh_jid=8258305",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8258305?t=gh_src=&gh_jid=8258305",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8258307",
@@ -1514,7 +1532,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8258307?t=gh_src=&gh_jid=8258307",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8258307?t=gh_src=&gh_jid=8258307",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8259642",
@@ -1532,7 +1550,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8259642?t=gh_src=&gh_jid=8259642",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8259642?t=gh_src=&gh_jid=8259642",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8259652",
@@ -1550,7 +1568,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8259652?t=gh_src=&gh_jid=8259652",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8259652?t=gh_src=&gh_jid=8259652",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8262947",
@@ -1568,11 +1586,11 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8262947?t=gh_src=&gh_jid=8262947",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8262947?t=gh_src=&gh_jid=8262947",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8265130",
-      "title": "Principal Creative Director",
+      "title": "Principal Creative Director, Design Systems",
       "company": "Robinhood",
       "location": "Menlo Park, CA; New York, NY",
       "remote": "unspecified",
@@ -1581,12 +1599,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-11-23",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8265130?t=gh_src=&gh_jid=8265130",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8265130?t=gh_src=&gh_jid=8265130",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8265728",
@@ -1604,7 +1622,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8265728?t=gh_src=&gh_jid=8265728",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8265728?t=gh_src=&gh_jid=8265728",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8265786",
@@ -1622,7 +1640,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8265786?t=gh_src=&gh_jid=8265786",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8265786?t=gh_src=&gh_jid=8265786",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8266107",
@@ -1640,7 +1658,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8266107?t=gh_src=&gh_jid=8266107",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8266107?t=gh_src=&gh_jid=8266107",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8278312",
@@ -1658,7 +1676,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8278312?t=gh_src=&gh_jid=8278312",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8278312?t=gh_src=&gh_jid=8278312",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8289388",
@@ -1676,7 +1694,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8289388?t=gh_src=&gh_jid=8289388",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8289388?t=gh_src=&gh_jid=8289388",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8302244",
@@ -1694,7 +1712,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8302244?t=gh_src=&gh_jid=8302244",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8302244?t=gh_src=&gh_jid=8302244",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8303985",
@@ -1712,7 +1730,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8303985?t=gh_src=&gh_jid=8303985",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8303985?t=gh_src=&gh_jid=8303985",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8310197",
@@ -1730,7 +1748,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8310197?t=gh_src=&gh_jid=8310197",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8310197?t=gh_src=&gh_jid=8310197",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8313806",
@@ -1748,7 +1766,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8313806?t=gh_src=&gh_jid=8313806",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8313806?t=gh_src=&gh_jid=8313806",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8318663",
@@ -1766,7 +1784,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8318663?t=gh_src=&gh_jid=8318663",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8318663?t=gh_src=&gh_jid=8318663",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8319701",
@@ -1784,7 +1802,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8319701?t=gh_src=&gh_jid=8319701",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8319701?t=gh_src=&gh_jid=8319701",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8324648",
@@ -1802,7 +1820,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8324648?t=gh_src=&gh_jid=8324648",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8324648?t=gh_src=&gh_jid=8324648",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8327450",
@@ -1820,7 +1838,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8327450?t=gh_src=&gh_jid=8327450",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8327450?t=gh_src=&gh_jid=8327450",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8329091",
@@ -1838,7 +1856,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8329280",
@@ -1856,7 +1874,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8329280?t=gh_src=&gh_jid=8329280",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8329280?t=gh_src=&gh_jid=8329280",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8329677",
@@ -1874,7 +1892,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8329677?t=gh_src=&gh_jid=8329677",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8329677?t=gh_src=&gh_jid=8329677",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8331310",
@@ -1892,7 +1910,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8331310?t=gh_src=&gh_jid=8331310",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8331310?t=gh_src=&gh_jid=8331310",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8331424",
@@ -1910,7 +1928,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8331424?t=gh_src=&gh_jid=8331424",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8331424?t=gh_src=&gh_jid=8331424",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8331571",
@@ -1928,7 +1946,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8331571?t=gh_src=&gh_jid=8331571",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8331571?t=gh_src=&gh_jid=8331571",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8332458",
@@ -1946,7 +1964,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8332458?t=gh_src=&gh_jid=8332458",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8332458?t=gh_src=&gh_jid=8332458",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8333757",
@@ -1964,7 +1982,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8333757?t=gh_src=&gh_jid=8333757",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8333757?t=gh_src=&gh_jid=8333757",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8334344",
@@ -1982,7 +2000,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8334344?t=gh_src=&gh_jid=8334344",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8334344?t=gh_src=&gh_jid=8334344",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8334663",
@@ -2000,7 +2018,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8334663?t=gh_src=&gh_jid=8334663",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8334663?t=gh_src=&gh_jid=8334663",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8335168",
@@ -2018,7 +2036,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8335168?t=gh_src=&gh_jid=8335168",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8335168?t=gh_src=&gh_jid=8335168",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8346036",
@@ -2036,7 +2054,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8346036?t=gh_src=&gh_jid=8346036",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8346036?t=gh_src=&gh_jid=8346036",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8346570",
@@ -2054,7 +2072,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8346570?t=gh_src=&gh_jid=8346570",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8346570?t=gh_src=&gh_jid=8346570",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8346575",
@@ -2072,7 +2090,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8346575?t=gh_src=&gh_jid=8346575",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8346575?t=gh_src=&gh_jid=8346575",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8346658",
@@ -2090,7 +2108,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8346658?t=gh_src=&gh_jid=8346658",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8346658?t=gh_src=&gh_jid=8346658",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8348035",
@@ -2108,7 +2126,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8348035?t=gh_src=&gh_jid=8348035",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8348035?t=gh_src=&gh_jid=8348035",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8348038",
@@ -2126,7 +2144,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8348038?t=gh_src=&gh_jid=8348038",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8348038?t=gh_src=&gh_jid=8348038",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8350199",
@@ -2144,7 +2162,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8350199?t=gh_src=&gh_jid=8350199",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8350199?t=gh_src=&gh_jid=8350199",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8350712",
@@ -2162,7 +2180,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8350712?t=gh_src=&gh_jid=8350712",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8350712?t=gh_src=&gh_jid=8350712",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8354333",
@@ -2180,7 +2198,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8354333?t=gh_src=&gh_jid=8354333",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8354333?t=gh_src=&gh_jid=8354333",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8355577",
@@ -2198,7 +2216,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8355584",
@@ -2216,7 +2234,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8355584?t=gh_src=&gh_jid=8355584",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8355584?t=gh_src=&gh_jid=8355584",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8355591",
@@ -2229,12 +2247,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-24",
-      "updated": "2026-11-25",
+      "updated": "2026-12-08",
       "deadline": "",
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8355591?t=gh_src=&gh_jid=8355591",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8355591?t=gh_src=&gh_jid=8355591",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8356065",
@@ -2252,7 +2270,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8356065?t=gh_src=&gh_jid=8356065",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8356065?t=gh_src=&gh_jid=8356065",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8356383",
@@ -2270,7 +2288,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8356383?t=gh_src=&gh_jid=8356383",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8356383?t=gh_src=&gh_jid=8356383",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8356970",
@@ -2288,7 +2306,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8356970?t=gh_src=&gh_jid=8356970",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8356970?t=gh_src=&gh_jid=8356970",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8357023",
@@ -2306,7 +2324,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8357023?t=gh_src=&gh_jid=8357023",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8357023?t=gh_src=&gh_jid=8357023",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8357464",
@@ -2324,7 +2342,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8357602",
@@ -2342,7 +2360,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8357602?t=gh_src=&gh_jid=8357602",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8357602?t=gh_src=&gh_jid=8357602",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8359804",
@@ -2360,43 +2378,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8359804?t=gh_src=&gh_jid=8359804",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8359804?t=gh_src=&gh_jid=8359804",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "8368338",
-      "title": "Senior Technical Recruiter, Data",
-      "company": "Robinhood",
-      "location": "Menlo Park, CA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-10",
-      "updated": "2026-12-02",
-      "deadline": "",
-      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8368338?t=gh_src=&gh_jid=8368338",
-      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8368338?t=gh_src=&gh_jid=8368338",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
-    },
-    {
-      "id": "8368340",
-      "title": "Senior Technical Recruiter, Data",
-      "company": "Robinhood",
-      "location": "Toronto, Canada",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-10",
-      "updated": "2026-12-02",
-      "deadline": "",
-      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8368340?t=gh_src=&gh_jid=8368340",
-      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8368340?t=gh_src=&gh_jid=8368340",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8374447",
@@ -2414,7 +2396,25 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8374447?t=gh_src=&gh_jid=8374447",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8374447?t=gh_src=&gh_jid=8374447",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8374634",
+      "title": "Customer Experience Manager, Brokerage Services",
+      "company": "Robinhood",
+      "location": "Denver, CO",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "2027-02-12",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8374634?t=gh_src=&gh_jid=8374634",
+      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8374634?t=gh_src=&gh_jid=8374634",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8375545",
@@ -2432,7 +2432,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8375545?t=gh_src=&gh_jid=8375545",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8375545?t=gh_src=&gh_jid=8375545",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8379150",
@@ -2450,7 +2450,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8379150?t=gh_src=&gh_jid=8379150",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8379150?t=gh_src=&gh_jid=8379150",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8379461",
@@ -2468,7 +2468,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8379461?t=gh_src=&gh_jid=8379461",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8379461?t=gh_src=&gh_jid=8379461",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8379685",
@@ -2486,7 +2486,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8379685?t=gh_src=&gh_jid=8379685",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8379685?t=gh_src=&gh_jid=8379685",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8381244",
@@ -2504,7 +2504,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8381244?t=gh_src=&gh_jid=8381244",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8381244?t=gh_src=&gh_jid=8381244",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8383140",
@@ -2522,7 +2522,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8383140?t=gh_src=&gh_jid=8383140",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8383140?t=gh_src=&gh_jid=8383140",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8383312",
@@ -2540,7 +2540,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8383411",
@@ -2558,7 +2558,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8384079",
@@ -2576,7 +2576,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8384079?t=gh_src=&gh_jid=8384079",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8384079?t=gh_src=&gh_jid=8384079",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8384669",
@@ -2594,7 +2594,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8384669?t=gh_src=&gh_jid=8384669",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8384669?t=gh_src=&gh_jid=8384669",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8385931",
@@ -2612,7 +2612,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8394397",
@@ -2630,7 +2630,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8394397?t=gh_src=&gh_jid=8394397",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8394397?t=gh_src=&gh_jid=8394397",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8399778",
@@ -2648,7 +2648,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8399778?t=gh_src=&gh_jid=8399778",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8399778?t=gh_src=&gh_jid=8399778",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8400286",
@@ -2666,7 +2666,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8400286?t=gh_src=&gh_jid=8400286",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8400286?t=gh_src=&gh_jid=8400286",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8402660",
@@ -2684,7 +2684,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8402660?t=gh_src=&gh_jid=8402660",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8402660?t=gh_src=&gh_jid=8402660",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8402673",
@@ -2702,7 +2702,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8402673?t=gh_src=&gh_jid=8402673",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8402673?t=gh_src=&gh_jid=8402673",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8404475",
@@ -2720,25 +2720,25 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8404475?t=gh_src=&gh_jid=8404475",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8404475?t=gh_src=&gh_jid=8404475",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8404511",
       "title": "Finance & Strategy Senior Manager",
       "company": "Robinhood",
-      "location": "Menlo Park, CA",
+      "location": "Chicago, IL; Menlo Park, CA; New York, NY",
       "remote": "unspecified",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-24",
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8404511?t=gh_src=&gh_jid=8404511",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8404511?t=gh_src=&gh_jid=8404511",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8406591",
@@ -2756,7 +2756,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8406591?t=gh_src=&gh_jid=8406591",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8406591?t=gh_src=&gh_jid=8406591",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8406644",
@@ -2774,7 +2774,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8411973",
@@ -2792,7 +2792,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8411973?t=gh_src=&gh_jid=8411973",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8411973?t=gh_src=&gh_jid=8411973",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8412429",
@@ -2810,7 +2810,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8412547",
@@ -2828,7 +2828,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8412800",
@@ -2846,7 +2846,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8412800?t=gh_src=&gh_jid=8412800",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8412800?t=gh_src=&gh_jid=8412800",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8415762",
@@ -2864,7 +2864,25 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8415814",
+      "title": "Customer Experience Lead, Resolution Desk",
+      "company": "Robinhood",
+      "location": "Denver, CO; Westlake, TX",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "2027-02-11",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8415814?t=gh_src=&gh_jid=8415814",
+      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8415814?t=gh_src=&gh_jid=8415814",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8415840",
@@ -2882,7 +2900,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8417407",
@@ -2900,7 +2918,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8417735",
@@ -2918,7 +2936,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8417792",
@@ -2936,7 +2954,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8417835",
@@ -2954,7 +2972,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8417892",
@@ -2972,7 +2990,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8421058",
@@ -2990,7 +3008,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8421830",
@@ -3008,7 +3026,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8421861",
@@ -3026,7 +3044,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8421891",
@@ -3044,7 +3062,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8422091",
@@ -3062,7 +3080,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8430220",
@@ -3080,7 +3098,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8430292",
@@ -3098,7 +3116,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8435003",
@@ -3116,7 +3134,25 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8435003?t=gh_src=&gh_jid=8435003",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8435003?t=gh_src=&gh_jid=8435003",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8435401",
+      "title": "Regulatory Management Senior Specialist",
+      "company": "Robinhood",
+      "location": "New York, NY",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8435401?t=gh_src=&gh_jid=8435401",
+      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8435401?t=gh_src=&gh_jid=8435401",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8435532",
@@ -3134,7 +3170,61 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8435532?t=gh_src=&gh_jid=8435532",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8435532?t=gh_src=&gh_jid=8435532",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8436046",
+      "title": "Customer Experience Manager, Brokerage Services",
+      "company": "Robinhood",
+      "location": "Westlake, TX",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8436046?t=gh_src=&gh_jid=8436046",
+      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8436046?t=gh_src=&gh_jid=8436046",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8438502",
+      "title": "Senior Full Stack Engineer, Credit Cards",
+      "company": "Robinhood",
+      "location": "Menlo Park, CA; New York, NY",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8438502?t=gh_src=&gh_jid=8438502",
+      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8438502?t=gh_src=&gh_jid=8438502",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8447266",
+      "title": "Chief Compliance Officer, RH Lithuania",
+      "company": "Robinhood",
+      "location": "Vilnius, Lithuania",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-04",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8447266?t=gh_src=&gh_jid=8447266",
+      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8447266?t=gh_src=&gh_jid=8447266",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8447883",
@@ -3152,7 +3242,7 @@
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8447883?t=gh_src=&gh_jid=8447883",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8447883?t=gh_src=&gh_jid=8447883",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
     },
     {
       "id": "8457531",
@@ -3165,12 +3255,84 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://boards.greenhouse.io/robinhood/jobs/8457531?t=gh_src=&gh_jid=8457531",
       "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8457531?t=gh_src=&gh_jid=8457531",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8458185",
+      "title": "Software Engineer, AI Security",
+      "company": "Robinhood",
+      "location": "Bellevue, WA; Menlo Park, CA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185",
+      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8458185?t=gh_src=&gh_jid=8458185",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8458813",
+      "title": "Network Engineer",
+      "company": "Robinhood",
+      "location": "Menlo Park, CA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8458813?t=gh_src=&gh_jid=8458813",
+      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8458813?t=gh_src=&gh_jid=8458813",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8463606",
+      "title": "Senior SAP (FPSL) Engineer",
+      "company": "Robinhood",
+      "location": "Luxembourg, Luxembourg (Bitstamp)",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8463606?t=gh_src=&gh_jid=8463606",
+      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8463606?t=gh_src=&gh_jid=8463606",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "8464138",
+      "title": "Senior Performance Marketing Manager, Paid Social",
+      "company": "Robinhood",
+      "location": "Menlo Park, CA; New York, NY",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-08",
+      "deadline": "",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8464138?t=gh_src=&gh_jid=8464138",
+      "apply_url": "https://boards.greenhouse.io/robinhood/jobs/8464138?t=gh_src=&gh_jid=8464138",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     }
   ],
   "ats": "greenhouse",

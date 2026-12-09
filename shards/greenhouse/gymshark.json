@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-08T18:16:14Z",
+  "checked_at": "2026-12-09T20:50:07Z",
   "failed_at": null,
-  "etag": "W/\"01f60ea6951209d81ea88595a5ef6403\"",
+  "etag": "W/\"400e4a579b1f6431956249c267d84257\"",
   "jobs": [
     {
       "id": "5044086101",
@@ -20,7 +20,25 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-08T18:16:14Z"
+      "last_checked": "2026-12-09T20:50:07Z"
+    },
+    {
+      "id": "5072855101",
+      "title": "Retail Department Manager",
+      "company": "Gymshark",
+      "location": "London, England, United Kingdom",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5072855101",
+      "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5072855101",
+      "first_seen": "2026-12-09T20:50:07Z",
+      "last_checked": "2026-12-09T20:50:07Z"
     }
   ],
   "ats": "greenhouse",
