@@ -7,7 +7,7 @@ name: Rafay
 
 website: https://rafay.co
 
-careers: https://rafay.co/careers
+careers: https://rafay.co/company/careers
 
 location: "Sunnyvale, CA, US"
 
