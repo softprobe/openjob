@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "stale",
   "checked_at": "2026-12-09T20:50:07Z",
-  "failed_at": null,
+  "failed_at": "2026-12-10T22:33:54Z",
   "etag": "W/\"09aefc0c2d96e9c065aab057f04eaa35\"",
   "jobs": [],
   "ats": "greenhouse",

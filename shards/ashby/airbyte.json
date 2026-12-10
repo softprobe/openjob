@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-09T20:50:07Z",
+  "checked_at": "2026-12-10T22:33:54Z",
   "failed_at": null,
-  "etag": "W/\"job-board:460baa73475a0a1909c10c1afb69329fb6b55345bed31e1b334a7d1b594877fd\"",
+  "etag": "W/\"job-board:490bc5fbf16da01956269e598cca74d341aa6480051d72b7a5d718e6251b1267\"",
   "jobs": [
     {
       "id": "00feb9ca-de23-4654-b230-29b96027647a",
@@ -20,25 +20,7 @@
       "source_url": "https://jobs.ashbyhq.com/airbyte/00feb9ca-de23-4654-b230-29b96027647a",
       "apply_url": "https://jobs.ashbyhq.com/airbyte/00feb9ca-de23-4654-b230-29b96027647a/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
-    },
-    {
-      "id": "0fc50764-b7a2-45ab-84a2-80898531f810",
-      "title": "Field Marketing Coordinator",
-      "company": "Airbyte",
-      "location": "San Francisco",
-      "remote": "onsite",
-      "department": "Marketing",
-      "employment_type": "FULL_TIME",
-      "salary_text": "$100K - $120K",
-      "salary_source": "ashby",
-      "posted": "2026-12-09",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/airbyte/0fc50764-b7a2-45ab-84a2-80898531f810",
-      "apply_url": "https://jobs.ashbyhq.com/airbyte/0fc50764-b7a2-45ab-84a2-80898531f810/application",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "2b9dcf33-add6-476d-a851-f452ea4f5c36",
@@ -56,7 +38,7 @@
       "source_url": "https://jobs.ashbyhq.com/airbyte/2b9dcf33-add6-476d-a851-f452ea4f5c36",
       "apply_url": "https://jobs.ashbyhq.com/airbyte/2b9dcf33-add6-476d-a851-f452ea4f5c36/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "3a2a2849-d19c-4344-bcf1-f795ffc90a34",
@@ -74,7 +56,7 @@
       "source_url": "https://jobs.ashbyhq.com/airbyte/3a2a2849-d19c-4344-bcf1-f795ffc90a34",
       "apply_url": "https://jobs.ashbyhq.com/airbyte/3a2a2849-d19c-4344-bcf1-f795ffc90a34/application",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "49a74b79-7c2a-455c-b714-84e74121403d",
@@ -92,7 +74,7 @@
       "source_url": "https://jobs.ashbyhq.com/airbyte/49a74b79-7c2a-455c-b714-84e74121403d",
       "apply_url": "https://jobs.ashbyhq.com/airbyte/49a74b79-7c2a-455c-b714-84e74121403d/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "4fd1cde7-b8c1-4d83-9d62-2c12af216ba5",
@@ -110,7 +92,7 @@
       "source_url": "https://jobs.ashbyhq.com/airbyte/4fd1cde7-b8c1-4d83-9d62-2c12af216ba5",
       "apply_url": "https://jobs.ashbyhq.com/airbyte/4fd1cde7-b8c1-4d83-9d62-2c12af216ba5/application",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5930fed9-c4f6-43c3-87be-3402c2c46489",
@@ -128,7 +110,7 @@
       "source_url": "https://jobs.ashbyhq.com/airbyte/5930fed9-c4f6-43c3-87be-3402c2c46489",
       "apply_url": "https://jobs.ashbyhq.com/airbyte/5930fed9-c4f6-43c3-87be-3402c2c46489/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5e394a39-58d4-43a6-9ce3-3c009a7362c8",
@@ -146,7 +128,7 @@
       "source_url": "https://jobs.ashbyhq.com/airbyte/5e394a39-58d4-43a6-9ce3-3c009a7362c8",
       "apply_url": "https://jobs.ashbyhq.com/airbyte/5e394a39-58d4-43a6-9ce3-3c009a7362c8/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "735d5deb-ba6e-49b2-88ba-5ebdf8d315a0",
@@ -164,7 +146,7 @@
       "source_url": "https://jobs.ashbyhq.com/airbyte/735d5deb-ba6e-49b2-88ba-5ebdf8d315a0",
       "apply_url": "https://jobs.ashbyhq.com/airbyte/735d5deb-ba6e-49b2-88ba-5ebdf8d315a0/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "9af619c8-163a-4170-bac6-6ceee93558fe",
@@ -182,7 +164,7 @@
       "source_url": "https://jobs.ashbyhq.com/airbyte/9af619c8-163a-4170-bac6-6ceee93558fe",
       "apply_url": "https://jobs.ashbyhq.com/airbyte/9af619c8-163a-4170-bac6-6ceee93558fe/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "b59bbc91-fb77-4a08-9c47-0fca7f755942",
@@ -200,7 +182,7 @@
       "source_url": "https://jobs.ashbyhq.com/airbyte/b59bbc91-fb77-4a08-9c47-0fca7f755942",
       "apply_url": "https://jobs.ashbyhq.com/airbyte/b59bbc91-fb77-4a08-9c47-0fca7f755942/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "fc53d441-aa69-4d69-8cc4-6bd5607ba780",
@@ -218,7 +200,7 @@
       "source_url": "https://jobs.ashbyhq.com/airbyte/fc53d441-aa69-4d69-8cc4-6bd5607ba780",
       "apply_url": "https://jobs.ashbyhq.com/airbyte/fc53d441-aa69-4d69-8cc4-6bd5607ba780/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     }
   ],
   "ats": "ashby",

@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-09T20:50:07Z",
+  "checked_at": "2026-12-10T22:33:54Z",
   "failed_at": null,
   "etag": "W/\"400e4a579b1f6431956249c267d84257\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5072855101",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5072855101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5072855101",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     }
   ],
   "ats": "greenhouse",

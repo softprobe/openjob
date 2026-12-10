@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-09T20:50:07Z",
+  "checked_at": "2026-12-10T22:33:54Z",
   "failed_at": null,
-  "etag": "W/\"217997eee9c01eab075957fdeb9a75f3\"",
+  "etag": "W/\"dafe826d9e567b3ade422eb88691c907\"",
   "jobs": [
     {
       "id": "7114644",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/7114644",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/7114644",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7137777",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/7137777",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/7137777",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7722778",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/7722778",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/7722778",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7728023",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/7728023",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/7728023",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7728039",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/7728039",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/7728039",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7921523",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/7921523",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/7921523",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7921645",
@@ -128,11 +128,11 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/7921645",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/7921645",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7974328",
-      "title": "Staff Operations Engineer",
+      "title": "Senior Infrastructure Engineer",
       "company": "Mozilla",
       "location": "Remote US",
       "remote": "remote",
@@ -141,16 +141,16 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-10",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/7974328",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/7974328",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7997148",
-      "title": "Staff Operations Engineer",
+      "title": "Senior Infrastructure Engineer",
       "company": "Mozilla",
       "location": "Remote Canada",
       "remote": "remote",
@@ -159,16 +159,16 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-10",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/7997148",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/7997148",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7997152",
-      "title": "Staff Operations Engineer",
+      "title": "Senior Infrastructure Engineer",
       "company": "Mozilla",
       "location": "Remote Germany",
       "remote": "remote",
@@ -177,12 +177,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-10",
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/7997152",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/7997152",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8105952",
@@ -200,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8105952",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8105952",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8106006",
@@ -218,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8106006",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8106006",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8142161",
@@ -236,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8142161",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8142161",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8142616",
@@ -254,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8142616",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8142616",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8155077",
@@ -272,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8155077",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8155077",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8177715",
@@ -290,7 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8177715",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8177715",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8191511",
@@ -308,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8191511",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8191511",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8198112",
@@ -326,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8198112",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8198112",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8198114",
@@ -344,7 +344,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8198114",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8198114",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8202652",
@@ -362,7 +362,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8202652",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8202652",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8202797",
@@ -380,7 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8202797",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8202797",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8220545",
@@ -398,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8220545",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8220545",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8220780",
@@ -416,7 +416,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8220780",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8220780",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8223520",
@@ -434,7 +434,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8223520",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8223520",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8231781",
@@ -452,7 +452,25 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8231781",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8231781",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
+    },
+    {
+      "id": "8239648",
+      "title": "Contract Staff Software Engineer – Bug Burndown, Firefox",
+      "company": "Mozilla",
+      "location": "Remote Canada",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-10-06",
+      "updated": "2026-12-10",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8239648",
+      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8239648",
+      "first_seen": "2026-12-10T22:33:54Z",
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8247430",
@@ -470,7 +488,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8247430",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8247430",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8248113",
@@ -488,7 +506,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8248113",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8248113",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8248212",
@@ -506,7 +524,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8248212",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8248212",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8259822",
@@ -524,7 +542,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8259822",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8259822",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8265116",
@@ -542,7 +560,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8265116",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8265116",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8265117",
@@ -560,7 +578,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8265117",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8265117",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8265662",
@@ -578,7 +596,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8265662",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8265662",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8265977",
@@ -596,7 +614,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8265977",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8265977",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8278949",
@@ -614,7 +632,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8278949",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8278949",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8287978",
@@ -632,7 +650,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8287978",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8287978",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8287979",
@@ -650,7 +668,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8287979",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8287979",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8287980",
@@ -668,7 +686,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8287980",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8287980",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8301275",
@@ -686,7 +704,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8301275",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8301275",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8302305",
@@ -704,7 +722,43 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8302305",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8302305",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
+    },
+    {
+      "id": "8303335",
+      "title": "Contract Staff Software Engineer-Bug Burndown, Firefox",
+      "company": "Mozilla",
+      "location": "Remote UK",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-10-20",
+      "updated": "2026-12-10",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8303335",
+      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8303335",
+      "first_seen": "2026-12-10T22:33:54Z",
+      "last_checked": "2026-12-10T22:33:54Z"
+    },
+    {
+      "id": "8303336",
+      "title": "Contract Staff Software Engineer-Bug Burndown, Firefox",
+      "company": "Mozilla",
+      "location": "Remote Germany",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-10-20",
+      "updated": "2026-12-10",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8303336",
+      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8303336",
+      "first_seen": "2026-12-10T22:33:54Z",
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8304171",
@@ -722,7 +776,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304171",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304171",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8304172",
@@ -740,7 +794,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304172",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304172",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8304391",
@@ -758,7 +812,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304391",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304391",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8304489",
@@ -776,7 +830,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304489",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304489",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8304499",
@@ -794,7 +848,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304499",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304499",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315175",
@@ -812,7 +866,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315175",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315175",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315181",
@@ -830,7 +884,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315181",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315181",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315185",
@@ -848,7 +902,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315185",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315185",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315189",
@@ -866,7 +920,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315189",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315189",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315191",
@@ -884,7 +938,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315191",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315191",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315192",
@@ -902,7 +956,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315192",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315192",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315195",
@@ -920,7 +974,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315195",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315195",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315197",
@@ -938,7 +992,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315197",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315197",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315198",
@@ -956,7 +1010,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315198",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315198",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315203",
@@ -974,7 +1028,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315203",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315203",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315204",
@@ -992,7 +1046,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315204",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315204",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315221",
@@ -1010,7 +1064,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315221",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315221",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315278",
@@ -1028,7 +1082,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315278",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315278",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315350",
@@ -1046,7 +1100,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315350",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315350",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8315412",
@@ -1064,7 +1118,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315412",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315412",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8324476",
@@ -1082,7 +1136,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8324482",
@@ -1100,7 +1154,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8324517",
@@ -1118,7 +1172,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8324517",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8324517",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8325999",
@@ -1136,7 +1190,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8325999",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8325999",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8328169",
@@ -1154,7 +1208,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8328169",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8328169",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8328239",
@@ -1172,7 +1226,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8328239",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8328239",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8334922",
@@ -1190,7 +1244,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8334922",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8334922",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8337384",
@@ -1208,7 +1262,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8337384",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8337384",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8351060",
@@ -1226,7 +1280,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8351060",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8351060",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8351300",
@@ -1244,7 +1298,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8351300",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8351300",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8353272",
@@ -1262,7 +1316,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8353272",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8353272",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8356685",
@@ -1280,7 +1334,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8356685",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8356685",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8360088",
@@ -1298,7 +1352,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360088",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360088",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8360089",
@@ -1316,7 +1370,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360089",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360089",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8360414",
@@ -1334,7 +1388,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360414",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360414",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8360433",
@@ -1352,7 +1406,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360433",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360433",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8366764",
@@ -1370,7 +1424,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8366764",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8366764",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8366765",
@@ -1388,7 +1442,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8366765",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8366765",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8366767",
@@ -1406,7 +1460,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8366767",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8366767",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8367089",
@@ -1424,7 +1478,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8367089",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8367089",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8367095",
@@ -1442,7 +1496,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8367095",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8367095",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8367114",
@@ -1460,7 +1514,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8367114",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8367114",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8367122",
@@ -1478,7 +1532,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8367122",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8367122",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8367137",
@@ -1496,7 +1550,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8367137",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8367137",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8375679",
@@ -1514,7 +1568,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8375679",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8375679",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8375686",
@@ -1532,7 +1586,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8375686",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8375686",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8386192",
@@ -1550,7 +1604,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8386192",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8386192",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8394825",
@@ -1568,7 +1622,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8394825",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8394825",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8394830",
@@ -1586,7 +1640,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8394830",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8394830",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395579",
@@ -1604,7 +1658,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395579",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395579",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395586",
@@ -1622,7 +1676,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395586",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395586",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395587",
@@ -1640,7 +1694,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395587",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395587",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395599",
@@ -1658,7 +1712,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395599",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395599",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395602",
@@ -1676,7 +1730,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395602",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395602",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395611",
@@ -1694,7 +1748,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395611",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395611",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395632",
@@ -1712,7 +1766,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395632",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395632",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395633",
@@ -1730,7 +1784,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395633",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395633",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395637",
@@ -1748,7 +1802,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395637",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395637",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395642",
@@ -1766,7 +1820,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395642",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395642",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395647",
@@ -1784,7 +1838,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395647",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395647",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395653",
@@ -1802,7 +1856,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395653",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395653",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395665",
@@ -1820,7 +1874,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395665",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395665",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8396509",
@@ -1838,7 +1892,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396509",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396509",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8396525",
@@ -1856,7 +1910,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396525",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396525",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8396542",
@@ -1874,7 +1928,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396542",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396542",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8396578",
@@ -1892,7 +1946,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396578",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396578",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8396589",
@@ -1910,7 +1964,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396589",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396589",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8396595",
@@ -1928,7 +1982,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396595",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396595",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8396601",
@@ -1946,7 +2000,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396601",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396601",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8396602",
@@ -1964,7 +2018,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396602",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396602",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8396608",
@@ -1982,7 +2036,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396608",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396608",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8396611",
@@ -2000,7 +2054,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396611",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396611",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8397167",
@@ -2018,7 +2072,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8397167",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8397167",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8400936",
@@ -2031,12 +2085,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-23",
-      "updated": "2026-12-02",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8400936",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8400936",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8400944",
@@ -2049,12 +2103,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-23",
-      "updated": "2026-12-02",
+      "updated": "2026-12-09",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8400944",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8400944",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8402874",
@@ -2072,7 +2126,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8402874",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8402874",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8403507",
@@ -2090,7 +2144,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8403507",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8403507",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8417002",
@@ -2108,7 +2162,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417002",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417002",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8417059",
@@ -2126,7 +2180,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417059",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417059",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8417069",
@@ -2144,7 +2198,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417069",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417069",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8417072",
@@ -2162,7 +2216,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417072",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417072",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8417078",
@@ -2180,7 +2234,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417078",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417078",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8417086",
@@ -2198,7 +2252,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417086",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417086",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8417089",
@@ -2216,7 +2270,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417089",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417089",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8417094",
@@ -2234,7 +2288,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417094",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417094",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8417097",
@@ -2252,7 +2306,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417097",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417097",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8436143",
@@ -2270,7 +2324,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436143",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436143",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8436145",
@@ -2288,7 +2342,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436145",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436145",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8436156",
@@ -2306,7 +2360,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436156",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436156",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8436166",
@@ -2324,7 +2378,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436166",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436166",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8436168",
@@ -2342,7 +2396,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436168",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436168",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8436169",
@@ -2360,7 +2414,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436169",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436169",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8436170",
@@ -2378,7 +2432,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436170",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436170",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8436191",
@@ -2396,7 +2450,43 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436191",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436191",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
+    },
+    {
+      "id": "8462997",
+      "title": "Senior Machine Learning Engineer",
+      "company": "Mozilla",
+      "location": "Remote US",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8462997",
+      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8462997",
+      "first_seen": "2026-12-10T22:33:54Z",
+      "last_checked": "2026-12-10T22:33:54Z"
+    },
+    {
+      "id": "8471779",
+      "title": "Senior Machine Learning Engineer",
+      "company": "Mozilla",
+      "location": "Remote Canada",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-09",
+      "updated": "2026-12-09",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8471779",
+      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8471779",
+      "first_seen": "2026-12-10T22:33:54Z",
+      "last_checked": "2026-12-10T22:33:54Z"
     }
   ],
   "ats": "greenhouse",

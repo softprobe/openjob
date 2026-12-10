@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-09T20:50:07Z",
+  "checked_at": "2026-12-10T22:33:54Z",
   "failed_at": null,
-  "etag": "W/\"cf5c6e08db83300e5eb5836b899c942c\"",
+  "etag": "W/\"7f5b67615bea91d4e60f000b6e147c41\"",
   "jobs": [
     {
       "id": "6625049",
@@ -15,12 +15,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2025-08-04",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/6625049",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/6625049",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7168696",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7168696",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7168696",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7357545",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-04-29",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7357545",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7357545",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7369003",
@@ -69,12 +69,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2025-11-21",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7369003",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7369003",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7654934",
@@ -87,12 +87,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-23",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7654934",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7654934",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7656216",
@@ -105,12 +105,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-26",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7656216",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7656216",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7674093",
@@ -123,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-16",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7674093",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7674093",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7760341",
@@ -141,30 +141,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-27",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7760341",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7760341",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7773805",
       "title": "Future Opportunities: Partner Sales (CPA & Accounting Firm Experience)",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-04-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7773805",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7773805",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7833882",
@@ -177,12 +177,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-04-20",
-      "updated": "2026-11-18",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7833882",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7833882",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7905578",
@@ -195,12 +195,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-05-20",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7905578",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7905578",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7918214",
@@ -213,12 +213,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-06",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7918214",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7918214",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7942791",
@@ -231,12 +231,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-05-27",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7942791",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7942791",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7984008",
@@ -249,12 +249,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-04",
-      "updated": "2026-11-18",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7984008",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7984008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "7986047",
@@ -267,30 +267,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-22",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/7986047",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/7986047",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8001931",
       "title": "Future Opportunities: Early Career Sales Talent",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-11",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8001931",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8001931",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8008696",
@@ -303,12 +303,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-24",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8008696",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8008696",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8022501",
@@ -321,12 +321,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-18",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8022501",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8022501",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8039516",
@@ -339,12 +339,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-31",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8039516",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8039516",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8039525",
@@ -357,30 +357,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-15",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8039525",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8039525",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8092462",
       "title": "Expansion Account Executive",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-04",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8092462",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8092462",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8142163",
@@ -393,12 +393,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-08",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8142163",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8142163",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8168064",
@@ -411,12 +411,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-16",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8168064",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8168064",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8168848",
@@ -429,12 +429,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-30",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8168848",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8168848",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8174849",
@@ -447,30 +447,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-09",
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8174849",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8174849",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8189814",
       "title": "Partner Manager, Gusto Pro",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-09",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8189814",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8189814",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8192093",
@@ -483,30 +483,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-25",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8192093",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8192093",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8203030",
       "title": "Premier Account Partner",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-15",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8203030",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8203030",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8204399",
@@ -519,12 +519,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-18",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8204399",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8204399",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8204403",
@@ -537,12 +537,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-25",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8204403",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8204403",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8205075",
@@ -555,12 +555,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8205075",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8205075",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8205633",
@@ -573,12 +573,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-25",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8205633",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8205633",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8208422",
@@ -591,12 +591,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-25",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8208422",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8208422",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8230900",
@@ -609,12 +609,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8230900",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8230900",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8232302",
@@ -627,12 +627,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-30",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8232302",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8232302",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8241804",
@@ -645,12 +645,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-30",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8241804",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8241804",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8244949",
@@ -663,12 +663,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8244949",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8244949",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8244957",
@@ -681,12 +681,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-16",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8244957",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8244957",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8244981",
@@ -699,12 +699,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-16",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8244981",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8244981",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8247588",
@@ -717,12 +717,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-23",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8247588",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8247588",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8248374",
@@ -735,12 +735,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-04",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8248374",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8248374",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8250243",
@@ -753,12 +753,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-06",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8250243",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8250243",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8257486",
@@ -771,30 +771,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-21",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8257486",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8257486",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8257865",
       "title": "Senior Commercial Lines Account Manager",
       "company": "Gusto, Inc.",
-      "location": "Denver, CO - Hybrid",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-13",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8257865",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8257865",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8257983",
@@ -807,12 +807,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-19",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8257983",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8257983",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8260099",
@@ -825,12 +825,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-06",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8260099",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8260099",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8260696",
@@ -843,12 +843,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8260696",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8260696",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8263050",
@@ -861,12 +861,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8263050",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8263050",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8274972",
@@ -879,48 +879,48 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8274972",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8274972",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8281363",
       "title": "Staff Product Designer",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, Ontario - Remote",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-15",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8281363",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8281363",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8293217",
       "title": "Tax Resolution Advocate",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-18",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8293217",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8293217",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8301167",
@@ -933,12 +933,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-03",
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8301167",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8301167",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8304582",
@@ -951,12 +951,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-26",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8304582",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8304582",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8311020",
@@ -969,12 +969,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8311020",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8311020",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8319106",
@@ -987,12 +987,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8319106",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8319106",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8329271",
@@ -1005,12 +1005,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-23",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8329271",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8329271",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8346795",
@@ -1023,48 +1023,48 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-16",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8346795",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8346795",
       "first_seen": "2026-11-16T15:39:28Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8346975",
       "title": "Lead Sales Engineer",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8346975",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8346975",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8346979",
       "title": "Sales Engineer",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8346979",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8346979",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8347750",
@@ -1077,12 +1077,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-06",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8347750",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8347750",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8348189",
@@ -1095,12 +1095,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-06",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8348189",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8348189",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8351963",
@@ -1113,12 +1113,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-24",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8351963",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8351963",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8353774",
@@ -1131,48 +1131,48 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-04",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8353774",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8353774",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8353794",
       "title": "PEO Sales, Account Executive",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; San Francisco, CA - Hybrid",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid; San Francisco, CA - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-04",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8353794",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8353794",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8356810",
       "title": "Senior Performance Marketing Manager, Paid Social",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Burlingame, CA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, Ontario - Remote",
+      "location": "Atlanta, GA - Remote; Burlingame, CA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid; Toronto, Ontario - Remote",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8356810",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8356810",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8360497",
@@ -1185,48 +1185,48 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-09",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8360497",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8360497",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8373808",
       "title": "Future Opportunities: Franchise Sales",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-11-18",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8373808",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8373808",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8374008",
       "title": "Expansion AE, Gusto Pro",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-12",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8374008",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8374008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8394496",
@@ -1239,12 +1239,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-30",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8394496",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8394496",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8394504",
@@ -1257,12 +1257,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-23",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8394504",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8394504",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8394537",
@@ -1275,30 +1275,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-22",
-      "updated": "2026-12-03",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8394537",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8394537",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8394541",
       "title": "Senior IT Geek",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-29",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8394541",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8394541",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8395031",
@@ -1311,30 +1311,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8395031",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8395031",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8396208",
       "title": "Senior Partner Manager",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8396208",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8396208",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8407126",
@@ -1347,12 +1347,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8407126",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8407126",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8417564",
@@ -1365,12 +1365,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-08",
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8417564",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8417564",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8429935",
@@ -1383,48 +1383,48 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8429935",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8429935",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8431097",
       "title": "CX Business Recruiter",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Scottsdale, AZ - Hybrid",
+      "location": "Atlanta, GA - Remote; Scottsdale, AZ - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-03",
-      "updated": "2026-12-04",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8431097",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8431097",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8435379",
       "title": "Future Opportunities: Health Insurance Sales",
       "company": "Gusto, Inc.",
-      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+      "location": "Atlanta, GA - Remote; Denver, CO - Hybrid",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8435379",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8435379",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8457594",
@@ -1437,12 +1437,84 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8457594",
       "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8457594",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
+    },
+    {
+      "id": "8473715",
+      "title": "Product Marketing Lead, Employee Benefits",
+      "company": "Gusto, Inc.",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid",
+      "remote": "hybrid",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-10",
+      "updated": "2026-12-10",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8473715",
+      "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8473715",
+      "first_seen": "2026-12-10T22:33:54Z",
+      "last_checked": "2026-12-10T22:33:54Z"
+    },
+    {
+      "id": "8474251",
+      "title": "Benefits Account Executive II, Broker Sales",
+      "company": "Gusto, Inc.",
+      "location": "Denver, CO - Hybrid",
+      "remote": "hybrid",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-10",
+      "updated": "2026-12-10",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8474251",
+      "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8474251",
+      "first_seen": "2026-12-10T22:33:54Z",
+      "last_checked": "2026-12-10T22:33:54Z"
+    },
+    {
+      "id": "8474273",
+      "title": "Benefits Account Executive I, Broker Sales",
+      "company": "Gusto, Inc.",
+      "location": "Denver, CO - Hybrid",
+      "remote": "hybrid",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-10",
+      "updated": "2026-12-10",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8474273",
+      "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8474273",
+      "first_seen": "2026-12-10T22:33:54Z",
+      "last_checked": "2026-12-10T22:33:54Z"
+    },
+    {
+      "id": "8474301",
+      "title": "Benefits Account Executive I, New Plans",
+      "company": "Gusto, Inc.",
+      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+      "remote": "hybrid",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-10",
+      "updated": "2026-12-10",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/gusto/jobs/8474301",
+      "apply_url": "https://job-boards.greenhouse.io/gusto/jobs/8474301",
+      "first_seen": "2026-12-10T22:33:54Z",
+      "last_checked": "2026-12-10T22:33:54Z"
     }
   ],
   "ats": "greenhouse",

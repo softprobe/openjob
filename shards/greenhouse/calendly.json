@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-09T20:50:07Z",
+  "checked_at": "2026-12-10T22:33:54Z",
   "failed_at": null,
-  "etag": "W/\"fd48f242cce5b269f31d95b3611ccd3e\"",
+  "etag": "W/\"a199eeb56f422abd2c2f8966685b5cca\"",
   "jobs": [
     {
       "id": "8728555002",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/calendly/jobs/8728555002",
       "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8728555002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "8790919002",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-10",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/calendly/jobs/8790919002",
       "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8790919002",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     }
   ],
   "ats": "greenhouse",

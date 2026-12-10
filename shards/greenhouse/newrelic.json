@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-09T20:50:07Z",
+  "checked_at": "2026-12-10T22:33:54Z",
   "failed_at": null,
-  "etag": "W/\"aa0b2b11bf552817a26e6dbddf261313\"",
+  "etag": "W/\"66ccbcd3c1d078be2aa94f89450d3b58\"",
   "jobs": [
     {
       "id": "5121001008",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5121001008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5121001008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5178523008",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5178523008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5178523008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5183911008",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5183911008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5183911008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5187670008",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5187670008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5187670008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5232041008",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5232041008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5232041008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5239967008",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5239967008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5239967008",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5287057008",
@@ -128,25 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5287057008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5287057008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
-    },
-    {
-      "id": "5316503008",
-      "title": "Senior Technical Program Manager - Security & Identity",
-      "company": "New Relic",
-      "location": "Atlanta, Georgia, USA; Austin, Texas, USA; Boulder, Colorado, USA; Charleston, South Carolina, USA; Chicago, Illinois, USA; Cleveland, Ohio, USA; Columbus, Ohio, USA; Dallas, Texas, USA; Detroit, Michigan, USA; Houston, Texas, USA; Indianapolis, Indiana, USA; Las Vegas, Nevada, USA; Madison, Wisconsin, USA; Orlando, Florida, USA; Phoenix, Arizona, USA; Portland, Oregon, USA; Reno, Nevada, USA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-15",
-      "updated": "2026-12-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5316503008",
-      "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5316503008",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5368437008",
@@ -164,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5368437008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5368437008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5368778008",
@@ -182,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5368778008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5368778008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5396630008",
@@ -200,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5396630008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5396630008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5417524008",
@@ -218,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5417524008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5417524008",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5424222008",
@@ -236,25 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5424222008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5424222008",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-09T20:50:07Z"
-    },
-    {
-      "id": "5429208008",
-      "title": "Senior Product Marketing Manager (Logs)",
-      "company": "New Relic",
-      "location": "New York City, New York, USA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-18",
-      "updated": "2026-12-04",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5429208008",
-      "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5429208008",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5430127008",
@@ -272,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5430127008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5430127008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5430948008",
@@ -290,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5430948008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5430948008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5431024008",
@@ -308,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5431024008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5431024008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5440858008",
@@ -326,7 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5440858008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5440858008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5448487008",
@@ -344,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5448487008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5448487008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5448914008",
@@ -362,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5448914008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5448914008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5450578008",
@@ -380,7 +344,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5450578008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5450578008",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5451869008",
@@ -398,7 +362,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5451869008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5451869008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5453056008",
@@ -416,7 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5453056008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5453056008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5453341008",
@@ -434,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5453341008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5453341008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5456996008",
@@ -452,7 +416,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5456996008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5456996008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5462648008",
@@ -470,7 +434,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5462648008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5462648008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5463259008",
@@ -488,7 +452,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5463259008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5463259008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5465612008",
@@ -506,7 +470,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5465612008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5465612008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5468037008",
@@ -524,7 +488,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5468037008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5468037008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5469526008",
@@ -542,7 +506,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5469526008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5469526008",
       "first_seen": "2026-11-16T15:39:28Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5470875008",
@@ -560,7 +524,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5470875008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5470875008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5479131008",
@@ -578,7 +542,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5479131008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5479131008",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5480569008",
@@ -596,7 +560,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5480569008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5480569008",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5484599008",
@@ -614,7 +578,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5484599008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5484599008",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5493662008",
@@ -632,7 +596,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5493662008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5493662008",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5497331008",
@@ -650,7 +614,7 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5497331008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5497331008",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5497332008",
@@ -668,7 +632,25 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5497332008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5497332008",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
+    },
+    {
+      "id": "5499399008",
+      "title": "Principal Software Engineer - AI Platform",
+      "company": "New Relic",
+      "location": "Los Angeles, California, USA; Portland, Oregon, USA; Sacramento, California, USA; San Diego, California, USA; San Francisco, California, USA; Seattle, Washington, USA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-08",
+      "updated": "2026-12-10",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5499399008",
+      "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5499399008",
+      "first_seen": "2026-12-10T22:33:54Z",
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
       "id": "5505863008",
@@ -686,25 +668,43 @@
       "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5505863008",
       "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5505863008",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "last_checked": "2026-12-10T22:33:54Z"
     },
     {
-      "id": "5505866008",
-      "title": "Senior Software Engineer - IAM",
+      "id": "5506721008",
+      "title": "Manager, GTM Planning, Systems & Automation",
       "company": "New Relic",
-      "location": "Atlanta, Georgia, USA; Austin, Texas, USA; Chicago, Illinois, USA; Dallas, Texas, USA; Portland, Oregon, USA",
+      "location": "Dublin, Ireland",
       "remote": "unspecified",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-12-08",
-      "updated": "2026-12-08",
+      "posted": "2026-12-10",
+      "updated": "2026-12-10",
       "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5505866008",
-      "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5505866008",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-09T20:50:07Z"
+      "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5506721008",
+      "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5506721008",
+      "first_seen": "2026-12-10T22:33:54Z",
+      "last_checked": "2026-12-10T22:33:54Z"
+    },
+    {
+      "id": "5507993008",
+      "title": "Senior Technical Success Manager",
+      "company": "New Relic",
+      "location": "San Francisco, California, USA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-10",
+      "updated": "2026-12-10",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/newrelic/jobs/5507993008",
+      "apply_url": "https://job-boards.greenhouse.io/newrelic/jobs/5507993008",
+      "first_seen": "2026-12-10T22:33:54Z",
+      "last_checked": "2026-12-10T22:33:54Z"
     }
   ],
   "ats": "greenhouse",
