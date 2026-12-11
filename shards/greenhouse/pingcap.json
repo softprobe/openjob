@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-10T22:33:54Z",
+  "checked_at": "2026-12-11T23:23:09Z",
   "failed_at": null,
   "etag": "W/\"b7622f6bb7ef1e07e44ae99749515906\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4006525009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4006525009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4006526009",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4006526009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4006526009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4087978009",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4087978009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4087978009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4322459009",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4322459009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4322459009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4404752009",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4404752009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4404752009",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4417468009",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4417468009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4417468009",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4510117009",
@@ -128,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4510117009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4510117009",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4516539009",
@@ -146,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4516539009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4516539009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4523963009",
@@ -164,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4523963009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4523963009",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4527796009",
@@ -182,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4527796009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4527796009",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4540151009",
@@ -200,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4540151009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4540151009",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4546054009",
@@ -218,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4546054009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4546054009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     }
   ],
   "ats": "greenhouse",

@@ -1,27 +1,9 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-10T22:33:54Z",
+  "checked_at": "2026-12-11T23:23:09Z",
   "failed_at": null,
-  "etag": "W/\"82e73561fa04b9dab9c04953a0761165\"",
+  "etag": "W/\"798b751d89cce8f73ea0879f8ebb511a\"",
   "jobs": [
-    {
-      "id": "6123850004",
-      "title": "Account Executive - Digital Marketing",
-      "company": "Digible",
-      "location": "Remote",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-23",
-      "updated": "2026-11-02",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/digible/jobs/6123850004",
-      "apply_url": "https://job-boards.greenhouse.io/digible/jobs/6123850004",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
-    },
     {
       "id": "6214657004",
       "title": "Group Product Manager",
@@ -38,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/digible/jobs/6214657004",
       "apply_url": "https://job-boards.greenhouse.io/digible/jobs/6214657004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "6255686004",
@@ -56,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/digible/jobs/6255686004",
       "apply_url": "https://job-boards.greenhouse.io/digible/jobs/6255686004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     }
   ],
   "ats": "greenhouse",

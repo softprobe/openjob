@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-10T22:33:54Z",
+  "checked_at": "2026-12-11T23:23:09Z",
   "failed_at": null,
-  "etag": "W/\"400e4a579b1f6431956249c267d84257\"",
+  "etag": "W/\"64b88506c0dc61618e8a7b7379c9faab\"",
   "jobs": [
     {
       "id": "5044086101",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "5072855101",
@@ -38,7 +38,25 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5072855101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5072855101",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "5075969101",
+      "title": "Creator & Influencer Marketing Associate",
+      "company": "Gymshark",
+      "location": "New York",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "2026-12-31",
+      "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5075969101",
+      "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5075969101",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
     }
   ],
   "ats": "greenhouse",

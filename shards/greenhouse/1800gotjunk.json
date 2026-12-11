@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-10T22:33:54Z",
+  "checked_at": "2026-12-11T23:23:09Z",
   "failed_at": null,
-  "etag": "W/\"258a9e9e6c630b9e31971798a62dae6d\"",
+  "etag": "W/\"d5bae2f5e5320d7f16491a3012526e93\"",
   "jobs": [
     {
       "id": "4506157009",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4506157009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4506157009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4506160009",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4506160009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4506160009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4508669009",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4508669009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4508669009",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4525954009",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4525954009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4525954009",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4525961009",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4525961009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4525961009",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4525963009",
@@ -110,169 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4525963009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4525963009",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
-    },
-    {
-      "id": "4535753009",
-      "title": "Customer Service & General Labour",
-      "company": "1-800-GOT-JUNK?",
-      "location": "Calgary, AB",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-05",
-      "updated": "2026-12-05",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535753009",
-      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535753009",
-      "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-10T22:33:54Z"
-    },
-    {
-      "id": "4535754009",
-      "title": "Junk Removal Specialist",
-      "company": "1-800-GOT-JUNK?",
-      "location": "Edmonton, AB",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-05",
-      "updated": "2026-12-05",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535754009",
-      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535754009",
-      "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-10T22:33:54Z"
-    },
-    {
-      "id": "4535755009",
-      "title": "Junk Removal and Customer Service",
-      "company": "1-800-GOT-JUNK?",
-      "location": "Burnaby, BC",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-05",
-      "updated": "2026-12-05",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535755009",
-      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535755009",
-      "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-10T22:33:54Z"
-    },
-    {
-      "id": "4535756009",
-      "title": "Junk Removal & Customer Service",
-      "company": "1-800-GOT-JUNK?",
-      "location": "Tucson, AZ",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-05",
-      "updated": "2026-12-05",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535756009",
-      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535756009",
-      "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-10T22:33:54Z"
-    },
-    {
-      "id": "4535757009",
-      "title": "Junk Removal and Customer Service",
-      "company": "1-800-GOT-JUNK?",
-      "location": "Honolulu, HI",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-05",
-      "updated": "2026-12-05",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535757009",
-      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535757009",
-      "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-10T22:33:54Z"
-    },
-    {
-      "id": "4535760009",
-      "title": "Junk and Route Sales Associate",
-      "company": "1-800-GOT-JUNK?",
-      "location": "Dallas, TX",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-05",
-      "updated": "2026-12-05",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535760009",
-      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535760009",
-      "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-10T22:33:54Z"
-    },
-    {
-      "id": "4535761009",
-      "title": "Junk Removal and Customer Service",
-      "company": "1-800-GOT-JUNK?",
-      "location": "Tempe, AZ",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-05",
-      "updated": "2026-12-05",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535761009",
-      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535761009",
-      "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-10T22:33:54Z"
-    },
-    {
-      "id": "4535762009",
-      "title": "Junk Removal and Customer Service",
-      "company": "1-800-GOT-JUNK?",
-      "location": "Reno, NV",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-05",
-      "updated": "2026-12-05",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535762009",
-      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4535762009",
-      "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-10T22:33:54Z"
-    },
-    {
-      "id": "4536735009",
-      "title": "Junk Removal and Sales Training",
-      "company": "1-800-GOT-JUNK?",
-      "location": "Prairieville, LA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-06",
-      "updated": "2026-12-06",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536735009",
-      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536735009",
-      "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4536736009",
@@ -290,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536736009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536736009",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4536737009",
@@ -308,43 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536737009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536737009",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-10T22:33:54Z"
-    },
-    {
-      "id": "4536738009",
-      "title": "Junk Removal and Customer Service",
-      "company": "1-800-GOT-JUNK?",
-      "location": "Boise, ID",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-06",
-      "updated": "2026-12-06",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536738009",
-      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536738009",
-      "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-10T22:33:54Z"
-    },
-    {
-      "id": "4536739009",
-      "title": "Junk Removal and Sales Training",
-      "company": "1-800-GOT-JUNK?",
-      "location": "Burbank, CA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-06",
-      "updated": "2026-12-06",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536739009",
-      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4536739009",
-      "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4537516009",
@@ -362,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4537516009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4537516009",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4539017009",
@@ -380,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4539017009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4539017009",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4546120009",
@@ -398,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546120009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546120009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4546121009",
@@ -416,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546121009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546121009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4546122009",
@@ -434,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546122009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546122009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4546128009",
@@ -452,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546128009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546128009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4546129009",
@@ -470,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546129009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546129009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4546130009",
@@ -488,7 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546130009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546130009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4546155009",
@@ -506,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546155009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546155009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4546158009",
@@ -524,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546158009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546158009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4546159009",
@@ -542,7 +344,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546159009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546159009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4546160009",
@@ -560,7 +362,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546160009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546160009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4546163009",
@@ -578,7 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546163009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546163009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4546164009",
@@ -596,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546164009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4546164009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4547193009",
@@ -614,7 +416,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547193009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547193009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4547290009",
@@ -632,7 +434,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547290009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547290009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4547291009",
@@ -650,7 +452,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547291009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547291009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4547297009",
@@ -668,7 +470,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547297009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547297009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4547301009",
@@ -686,7 +488,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547301009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547301009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4547307009",
@@ -704,7 +506,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547307009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547307009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4547311009",
@@ -722,7 +524,7 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547311009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547311009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4547320009",
@@ -735,12 +537,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547320009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547320009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4547487009",
@@ -758,7 +560,349 @@
       "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547487009",
       "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547487009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4547974009",
+      "title": "Junk Removal & On-Site Sales",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Indianapolis, Indiana, United States",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547974009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547974009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4547976009",
+      "title": "Junk Removal & Route Sales",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Jacksonville, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547976009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547976009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4547977009",
+      "title": "Junk Removal & Route Sales",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Pensacola, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547977009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547977009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4547980009",
+      "title": "Junk Removal & On-Site Sales",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Clearwater, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547980009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4547980009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4548153009",
+      "title": "Sales Training and Junk Removal",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Prairieville, LA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548153009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548153009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4548157009",
+      "title": "Junk Removal and Customer Service",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Boise, ID",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548157009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548157009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4548158009",
+      "title": "Sales Training and Junk Removal",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Burbank, CA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548158009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548158009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4548159009",
+      "title": "Sales Training and Junk Removal",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Westlake Village, CA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548159009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548159009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4548176009",
+      "title": "Sales Training and Junk Removal",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Sacramento, CA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548176009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548176009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4548435009",
+      "title": "Junk Removal & Route Sales",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Fort Myers, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548435009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548435009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4548941009",
+      "title": "Junk Removal & Field Sales",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Riviera Beach, FL",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548941009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4548941009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4549179009",
+      "title": "Customer Service & General Labour",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Calgary, AB",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549179009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549179009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4549181009",
+      "title": "Junk Removal Specialist",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Edmonton, AB",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549181009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549181009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4549185009",
+      "title": "Junk Removal and Customer Service",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Burnaby, BC",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549185009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549185009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4549194009",
+      "title": "Junk Removal and Customer Service",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Honolulu, HI",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549194009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549194009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4549205009",
+      "title": "Junk and Route Sales Associate",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Dallas, TX",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549205009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549205009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4549299009",
+      "title": "Junk Removal and Customer Service",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Tempe, AZ",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549299009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549299009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4549301009",
+      "title": "Junk Removal and Customer Service",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Reno, NV",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549301009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549301009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4549303009",
+      "title": "Junk Removal & Customer Service",
+      "company": "1-800-GOT-JUNK?",
+      "location": "Tucson, AZ",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549303009",
+      "apply_url": "https://job-boards.greenhouse.io/1800gotjunk/jobs/4549303009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
     }
   ],
   "ats": "greenhouse",

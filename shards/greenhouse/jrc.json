@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-10T22:33:54Z",
+  "checked_at": "2026-12-11T23:23:09Z",
   "failed_at": null,
-  "etag": "W/\"1b94b46a2b006d9692dfb21b41ce1ca7\"",
+  "etag": "W/\"6e912fde0c46fb8647cbb7ff9fe2905c\"",
   "jobs": [
     {
       "id": "4474187009",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4474187009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4474187009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4475905009",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4475905009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4475905009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4485922009",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4485922009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4485922009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4488565009",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4488565009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4488565009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4488594009",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4488594009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4488594009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4506477009",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4506477009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4506477009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4512159009",
@@ -128,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4512159009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4512159009",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4512199009",
@@ -146,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4512199009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4512199009",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4513768009",
@@ -164,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4513768009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4513768009",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4518218009",
@@ -182,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4518218009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4518218009",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4520560009",
@@ -200,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4520560009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4520560009",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4520597009",
@@ -218,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4520597009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4520597009",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4520616009",
@@ -236,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4520616009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4520616009",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4531060009",
@@ -254,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4531060009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4531060009",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4534234009",
@@ -272,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4534234009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4534234009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4534272009",
@@ -290,7 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4534272009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4534272009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4538498009",
@@ -308,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4538498009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4538498009",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4539749009",
@@ -326,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4539749009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4539749009",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4539760009",
@@ -344,7 +344,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4539760009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4539760009",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4540141009",
@@ -362,7 +362,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4540141009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4540141009",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4540585009",
@@ -380,7 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4540585009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4540585009",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4540634009",
@@ -398,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4540634009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4540634009",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "4541007009",
@@ -416,7 +416,25 @@
       "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4541007009",
       "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4541007009",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
+    },
+    {
+      "id": "4547991009",
+      "title": "Aegis Combat Systems Baseline Analyst",
+      "company": "JRC Careers",
+      "location": "Dahlgren, Virginia, United States",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-11",
+      "updated": "2026-12-11",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/jrc/jobs/4547991009",
+      "apply_url": "https://job-boards.greenhouse.io/jrc/jobs/4547991009",
+      "first_seen": "2026-12-11T23:23:09Z",
+      "last_checked": "2026-12-11T23:23:09Z"
     }
   ],
   "ats": "greenhouse",

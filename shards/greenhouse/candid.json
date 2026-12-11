@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-10T22:33:54Z",
+  "checked_at": "2026-12-11T23:23:09Z",
   "failed_at": null,
   "etag": "W/\"002fb787f75628fc14d8ce4063ea60c1\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/candid/jobs/7935714002",
       "apply_url": "https://job-boards.greenhouse.io/candid/jobs/7935714002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "8728619002",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/candid/jobs/8728619002",
       "apply_url": "https://job-boards.greenhouse.io/candid/jobs/8728619002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "8801096002",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/candid/jobs/8801096002",
       "apply_url": "https://job-boards.greenhouse.io/candid/jobs/8801096002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "8801110002",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/candid/jobs/8801110002",
       "apply_url": "https://job-boards.greenhouse.io/candid/jobs/8801110002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "8828075002",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/candid/jobs/8828075002",
       "apply_url": "https://job-boards.greenhouse.io/candid/jobs/8828075002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     },
     {
       "id": "8931092002",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/candid/jobs/8931092002",
       "apply_url": "https://job-boards.greenhouse.io/candid/jobs/8931092002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-10T22:33:54Z"
+      "last_checked": "2026-12-11T23:23:09Z"
     }
   ],
   "ats": "greenhouse",
