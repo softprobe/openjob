@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-12T22:04:29Z",
+  "generated": "2026-12-13T21:27:13Z",
   "publish": true,
   "companies": 369,
-  "jobs": 32318,
+  "jobs": 32314,
   "before": {
-    "moka": 14409,
-    "lever": 1812,
-    "greenhouse": 12583,
-    "ashby": 3516,
-    "workable": 7
+    "greenhouse": 12587,
+    "workable": 7,
+    "lever": 1803,
+    "ashby": 3513,
+    "moka": 14408
   },
   "after": {
-    "greenhouse": 12587,
+    "greenhouse": 12578,
     "ashby": 3513,
-    "lever": 1803,
-    "moka": 14408,
+    "lever": 1800,
+    "moka": 14416,
     "workable": 7
   },
   "dropped": [],
@@ -33,6 +33,11 @@
       "ats": "ashby",
       "board": "cursor",
       "slug": "cursor"
+    },
+    {
+      "ats": "greenhouse",
+      "board": "liberate",
+      "slug": "liberate"
     },
     {
       "ats": "greenhouse",
