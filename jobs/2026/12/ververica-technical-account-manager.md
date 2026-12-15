@@ -8,7 +8,7 @@ location: "Remote, Americas (UTC-4 to UTC-7)"
 remote: remote
 employment_type: FULL_TIME
 languages: [en]
-tags: ["technical-account-manager", "apache-flink", "stream-processing"]
+tags: ["account-manager", "apache-flink", "stream-processing"]
 apply: https://www.ververica.com/careers
 posted: 2026-12-15
 expires: 2027-02-13
