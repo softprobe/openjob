@@ -1,45 +1,9 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-13T21:27:13Z",
+  "checked_at": "2026-12-15T01:31:10Z",
   "failed_at": null,
-  "etag": "W/\"332b9b21c108b2aae61614c412f7f2e1\"",
+  "etag": "W/\"4fb0100c9f1a18edaeddf16f1a3571c3\"",
   "jobs": [
-    {
-      "id": "5422167008",
-      "title": "Server Assistant",
-      "company": "Intown Golf Club",
-      "location": "Nashville, TN",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-11",
-      "updated": "2026-09-11",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5422167008",
-      "apply_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5422167008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-13T21:27:13Z"
-    },
-    {
-      "id": "5452849008",
-      "title": "Line Cook",
-      "company": "Intown Golf Club",
-      "location": "Columbus, OH",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-14",
-      "updated": "2026-10-14",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5452849008",
-      "apply_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5452849008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-13T21:27:13Z"
-    },
     {
       "id": "5463362008",
       "title": "Dining Room Manager",
@@ -56,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5463362008",
       "apply_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5463362008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "5466095008",
@@ -74,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5466095008",
       "apply_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5466095008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "5479262008",
@@ -92,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5479262008",
       "apply_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5479262008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "5486480008",
@@ -110,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5486480008",
       "apply_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5486480008",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "5487103008",
@@ -128,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5487103008",
       "apply_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5487103008",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "5495636008",
@@ -146,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5495636008",
       "apply_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5495636008",
       "first_seen": "2026-11-28T15:27:45Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "5495698008",
@@ -164,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5495698008",
       "apply_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5495698008",
       "first_seen": "2026-11-28T15:27:45Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "5503895008",
@@ -182,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5503895008",
       "apply_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5503895008",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "5508142008",
@@ -200,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5508142008",
       "apply_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5508142008",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "5508645008",
@@ -218,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5508645008",
       "apply_url": "https://job-boards.greenhouse.io/intowngolfclub/jobs/5508645008",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     }
   ],
   "ats": "greenhouse",

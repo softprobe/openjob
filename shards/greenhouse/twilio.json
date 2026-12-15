@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-13T21:27:13Z",
+  "checked_at": "2026-12-15T01:31:10Z",
   "failed_at": null,
-  "etag": "W/\"b313d9c5693cf00924b3e144bbf12fe7\"",
+  "etag": "W/\"c4393a9751b29b0a3f8cfff7400aa6c1\"",
   "jobs": [
     {
       "id": "6372770",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/6372770",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/6372770",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "7782805",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/7782805",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/7782805",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "7865849",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-04-29",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/7865849",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/7865849",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "7966928",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/7966928",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/7966928",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "7993959",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/7993959",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/7993959",
       "first_seen": "2026-12-06T15:36:55Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8001804",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8001804",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8001804",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8007449",
@@ -123,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-16",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8007449",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8007449",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8028473",
@@ -141,48 +141,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-13T21:27:13Z"
-    },
-    {
-      "id": "8028958",
-      "title": "Technical Account Manager 3",
-      "company": "Twilio",
-      "location": "Remote - Colombia",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-06",
-      "updated": "2026-12-11",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8028958",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8028958",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
-    },
-    {
-      "id": "8044650",
-      "title": "Senior Analytics Engineer",
-      "company": "Twilio",
-      "location": "Remote - US",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-28",
-      "updated": "2026-12-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8044650",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8044650",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8056276",
@@ -200,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8056276",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8056276",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8064090",
@@ -213,12 +177,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-20",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8064090",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8064090",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8065040",
@@ -236,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8065040",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8065040",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8076981",
@@ -249,12 +213,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-30",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8076981",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8076981",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8108771",
@@ -267,12 +231,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-05",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8108771",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8108771",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8112239",
@@ -285,12 +249,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-18",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8112239",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8112239",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8114393",
@@ -303,12 +267,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-28",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8114393",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8114393",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8125581",
@@ -321,12 +285,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-13",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8125581",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8125581",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8131089",
@@ -344,25 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8131089",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8131089",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-13T21:27:13Z"
-    },
-    {
-      "id": "8143768",
-      "title": "New Business Account Executive (German speaker)",
-      "company": "Twilio",
-      "location": "Remote - United Kingdom",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-24",
-      "updated": "2026-12-11",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8143768",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8143768",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8160532",
@@ -375,12 +321,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-02",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8160532",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8160532",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8175075",
@@ -398,7 +344,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8175075",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8175075",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8195222",
@@ -416,7 +362,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8195222",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8195222",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8213826",
@@ -434,7 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8213826",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8213826",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8236862",
@@ -452,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8236862",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8236862",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8240288",
@@ -465,12 +411,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-29",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8240288",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8240288",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8247182",
@@ -488,25 +434,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8247182",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8247182",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-13T21:27:13Z"
-    },
-    {
-      "id": "8256114",
-      "title": "Senior Financial Manager, Partnerships",
-      "company": "Twilio",
-      "location": "Remote - US",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-05",
-      "updated": "2026-12-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8256114",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8256114",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8256427",
@@ -524,7 +452,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8256427",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8256427",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8256912",
@@ -537,12 +465,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-09",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8256912",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8256912",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8258581",
@@ -555,12 +483,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-26",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8258581",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8258581",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8258587",
@@ -573,12 +501,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-08",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8258587",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8258589",
@@ -591,12 +519,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-23",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8258589",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8258589",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8258593",
@@ -609,12 +537,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-08",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8258593",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8258597",
@@ -632,7 +560,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8258597",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8258597",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8261245",
@@ -645,12 +573,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-07",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8261245",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8261245",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8261247",
@@ -668,7 +596,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8261247",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8261247",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8267928",
@@ -681,30 +609,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-09",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8267928",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8267928",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
-    },
-    {
-      "id": "8280711",
-      "title": "Technical Support Expert 2",
-      "company": "Twilio",
-      "location": "Remote - Colombia",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-22",
-      "updated": "2026-12-11",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8280711",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8280711",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8306760",
@@ -722,25 +632,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8306760",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8306760",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-13T21:27:13Z"
-    },
-    {
-      "id": "8310632",
-      "title": "Staff Product Designer",
-      "company": "Twilio",
-      "location": "Remote - US",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-12",
-      "updated": "2026-12-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8310632",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8310632",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8316035",
@@ -758,7 +650,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8316035",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8316035",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8319160",
@@ -776,7 +668,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8319160",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8319160",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8327942",
@@ -794,7 +686,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8327942",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8327942",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8330326",
@@ -807,12 +699,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-28",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8330326",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8330326",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8350195",
@@ -830,7 +722,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8350195",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8350195",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8350197",
@@ -848,7 +740,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8350197",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8350197",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8350289",
@@ -861,12 +753,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8350289",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8350289",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8355804",
@@ -879,12 +771,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-06",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8355804",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8355804",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8356811",
@@ -902,7 +794,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8356811",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8356811",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8366792",
@@ -915,12 +807,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-12",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8366792",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8366792",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8370335",
@@ -933,12 +825,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-12-09",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8370335",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8370335",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8373065",
@@ -956,7 +848,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8373065",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8373065",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8379039",
@@ -969,12 +861,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-19",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8379039",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8379039",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8382226",
@@ -992,7 +884,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8382226",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8382226",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8383319",
@@ -1005,12 +897,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8383319",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8383319",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8384556",
@@ -1028,7 +920,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8384556",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8384556",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8385420",
@@ -1041,12 +933,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8385420",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8385420",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8385422",
@@ -1064,7 +956,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8385422",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8385422",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8385595",
@@ -1082,7 +974,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8385595",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8385595",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8386024",
@@ -1100,7 +992,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8386024",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8386024",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8393928",
@@ -1118,7 +1010,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8393928",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8393928",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8393931",
@@ -1136,7 +1028,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8393931",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8393931",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8393933",
@@ -1149,30 +1041,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-26",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8393933",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-13T21:27:13Z"
-    },
-    {
-      "id": "8393935",
-      "title": "Senior HR Partner",
-      "company": "Twilio",
-      "location": "Remote - Canada",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-16",
-      "updated": "2026-12-11",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8393935",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8393935",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8394774",
@@ -1185,12 +1059,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-19",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8394774",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8394774",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8394776",
@@ -1203,12 +1077,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8394776",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8394776",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8396809",
@@ -1226,11 +1100,11 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8396809",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8396809",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
-      "id": "8400404",
-      "title": "Staff Platform Engineer",
+      "id": "8405793",
+      "title": "Staff, Applied Data Scientist",
       "company": "Twilio",
       "location": "Remote - US",
       "remote": "remote",
@@ -1238,13 +1112,13 @@
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-12-10",
-      "updated": "2026-12-10",
+      "posted": "2026-12-14",
+      "updated": "2026-12-14",
       "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8400404",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8400404",
-      "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8405793",
+      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405793",
+      "first_seen": "2026-12-15T01:31:10Z",
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8405799",
@@ -1262,7 +1136,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8405799",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405799",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8405801",
@@ -1275,12 +1149,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-24",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405801",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8405805",
@@ -1298,7 +1172,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8405805",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405805",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8405807",
@@ -1311,30 +1185,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8405807",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405807",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-13T21:27:13Z"
-    },
-    {
-      "id": "8405809",
-      "title": "Software Engineer (L2) Supernetwork",
-      "company": "Twilio",
-      "location": "Remote - Ireland",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-20",
-      "updated": "2026-12-11",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8405809",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405809",
-      "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8405811",
@@ -1352,7 +1208,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8405811",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405811",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8405813",
@@ -1370,7 +1226,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8405813",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405813",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8405815",
@@ -1383,12 +1239,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-27",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8405815",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405815",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8405829",
@@ -1401,12 +1257,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-24",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405829",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8405831",
@@ -1424,7 +1280,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8405831",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8405831",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8406753",
@@ -1437,12 +1293,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8406753",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8406753",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8406763",
@@ -1455,12 +1311,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8406763",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8406763",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8406767",
@@ -1478,25 +1334,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8406767",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8406767",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-13T21:27:13Z"
-    },
-    {
-      "id": "8411651",
-      "title": "Senior Account Executive",
-      "company": "Twilio",
-      "location": "Remote - US",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-24",
-      "updated": "2026-12-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8411651",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8411651",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8411656",
@@ -1514,7 +1352,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8411656",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8411656",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8414242",
@@ -1527,12 +1365,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-01",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8414242",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8417806",
@@ -1550,7 +1388,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8417806",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8417806",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8419044",
@@ -1568,7 +1406,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8433710",
@@ -1586,7 +1424,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8433710",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8433710",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8437959",
@@ -1599,12 +1437,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8437959",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8437959",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8438111",
@@ -1617,12 +1455,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8438111",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8438111",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8438361",
@@ -1635,12 +1473,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8438361",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8438361",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8443786",
@@ -1653,12 +1491,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-04",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8443786",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8443786",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8443790",
@@ -1671,12 +1509,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-04",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8443790",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8443790",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8443792",
@@ -1689,12 +1527,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-04",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8443792",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8443792",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8447684",
@@ -1712,7 +1550,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8447684",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8447684",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8447760",
@@ -1730,7 +1568,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8447760",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8447760",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8447879",
@@ -1743,12 +1581,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8447879",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8447879",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8448058",
@@ -1766,7 +1604,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8448058",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8448058",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8456952",
@@ -1779,12 +1617,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8456952",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8456952",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8458308",
@@ -1802,7 +1640,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8458308",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8458308",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8460569",
@@ -1820,25 +1658,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8460569",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8460569",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-13T21:27:13Z"
-    },
-    {
-      "id": "8464885",
-      "title": "Strategic Account Executive",
-      "company": "Twilio",
-      "location": "Remote - US",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-08",
-      "updated": "2026-12-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8464885",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8464885",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8469226",
@@ -1856,7 +1676,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8469226",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8469226",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8469228",
@@ -1869,12 +1689,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8469228",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8469228",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8469230",
@@ -1892,7 +1712,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8469230",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8469230",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8469581",
@@ -1910,7 +1730,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8469581",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8469581",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8470840",
@@ -1923,12 +1743,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-14",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8470840",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8470840",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8470849",
@@ -1946,7 +1766,25 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8470849",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8470849",
       "first_seen": "2026-12-12T22:04:29Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
+    },
+    {
+      "id": "8473209",
+      "title": "Technical Support Engineer 2",
+      "company": "Twilio",
+      "location": "Remote - India",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-14",
+      "updated": "2026-12-14",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8473209",
+      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8473209",
+      "first_seen": "2026-12-15T01:31:10Z",
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8476922",
@@ -1964,7 +1802,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8476922",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8476922",
       "first_seen": "2026-12-12T22:04:29Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8476924",
@@ -1982,7 +1820,7 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8476924",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8476924",
       "first_seen": "2026-12-12T22:04:29Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "8476926",
@@ -2000,7 +1838,25 @@
       "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8476926",
       "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8476926",
       "first_seen": "2026-12-12T22:04:29Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
+    },
+    {
+      "id": "8485441",
+      "title": "Presales Architect",
+      "company": "Twilio",
+      "location": "Remote - Brazil",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-14",
+      "updated": "2026-12-14",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/twilio/jobs/8485441",
+      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8485441",
+      "first_seen": "2026-12-15T01:31:10Z",
+      "last_checked": "2026-12-15T01:31:10Z"
     }
   ],
   "ats": "greenhouse",

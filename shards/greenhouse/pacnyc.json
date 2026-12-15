@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-13T21:27:13Z",
+  "checked_at": "2026-12-15T01:31:10Z",
   "failed_at": null,
-  "etag": "W/\"a64c86c532945ea4abdf06cd8e040469\"",
+  "etag": "W/\"4974a66fdc8ef07b414a164fee7a3573\"",
   "jobs": [
     {
       "id": "4701378006",
@@ -15,12 +15,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-30",
-      "updated": "2026-10-05",
+      "updated": "2026-12-13",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/pacnyc/jobs/4701378006",
       "apply_url": "https://job-boards.greenhouse.io/pacnyc/jobs/4701378006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "4717142006",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/pacnyc/jobs/4717142006",
       "apply_url": "https://job-boards.greenhouse.io/pacnyc/jobs/4717142006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     },
     {
       "id": "4719367006",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/pacnyc/jobs/4719367006",
       "apply_url": "https://job-boards.greenhouse.io/pacnyc/jobs/4719367006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-13T21:27:13Z"
+      "last_checked": "2026-12-15T01:31:10Z"
     }
   ],
   "ats": "greenhouse",
