@@ -1,9 +1,27 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-15T01:31:10Z",
+  "checked_at": "2026-12-16T02:16:34Z",
   "failed_at": null,
-  "etag": "W/\"977e2b26b5d3c07bdd656c462dbe1f1d\"",
+  "etag": "W/\"3f1c297665267d1dbf536398ae0c58b3\"",
   "jobs": [
+    {
+      "id": "5044086101",
+      "title": "Head of Influencer Marketing",
+      "company": "Gymshark",
+      "location": "Solihull, England, United Kingdom",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-11-22",
+      "updated": "2026-12-15",
+      "deadline": "2026-12-30",
+      "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
+      "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
+      "first_seen": "2026-12-16T02:16:34Z",
+      "last_checked": "2026-12-16T02:16:34Z"
+    },
     {
       "id": "5072855101",
       "title": "Retail Department Manager",
@@ -20,7 +38,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5072855101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5072855101",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "5075969101",
@@ -38,7 +56,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5075969101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5075969101",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     }
   ],
   "ats": "greenhouse",

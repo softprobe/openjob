@@ -1,27 +1,9 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-15T01:31:10Z",
+  "checked_at": "2026-12-16T02:16:34Z",
   "failed_at": null,
-  "etag": "W/\"7295ec65d5ec5cd8e23267cb5de9d9b8\"",
+  "etag": "W/\"c4b0c25df4820a4e0f0a1a64b74b8fef\"",
   "jobs": [
-    {
-      "id": "8728555002",
-      "title": "Staff Product Manager, AI Assistant",
-      "company": "Calendly",
-      "location": "San Francisco (Hybrid)",
-      "remote": "hybrid",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-19",
-      "updated": "2026-12-10",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/calendly/jobs/8728555002",
-      "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8728555002",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-15T01:31:10Z"
-    },
     {
       "id": "8790919002",
       "title": "Senior Manager, Product Security",
@@ -38,7 +20,25 @@
       "source_url": "https://job-boards.greenhouse.io/calendly/jobs/8790919002",
       "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8790919002",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
+    },
+    {
+      "id": "8987108002",
+      "title": "Staff Product Researcher, Strategy & Insights",
+      "company": "Calendly",
+      "location": "Remote - US",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-15",
+      "updated": "2026-12-15",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/calendly/jobs/8987108002",
+      "apply_url": "https://job-boards.greenhouse.io/calendly/jobs/8987108002",
+      "first_seen": "2026-12-16T02:16:34Z",
+      "last_checked": "2026-12-16T02:16:34Z"
     }
   ],
   "ats": "greenhouse",

@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-15T01:31:10Z",
+  "checked_at": "2026-12-16T02:16:34Z",
   "failed_at": null,
-  "etag": "W/\"e9357440936c1f4bb63a4a09c2f7d8e8\"",
+  "etag": "W/\"f1199b5e303b59b9b0e89e0a8e8d6416\"",
   "jobs": [
     {
       "id": "7617658003",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7617658003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7617658003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "7751501003",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7751501003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7751501003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "7771376003",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7771376003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7771376003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "7782765003",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7782765003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7782765003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "7787463003",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7787463003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7787463003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "7787467003",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7787467003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7787467003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "7787472003",
@@ -128,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7787472003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7787472003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "7787477003",
@@ -146,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7787477003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7787477003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "7792318003",
@@ -164,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7792318003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7792318003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "7800929003",
@@ -182,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7800929003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7800929003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "7804421003",
@@ -200,7 +200,25 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7804421003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7804421003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
+    },
+    {
+      "id": "7827676003",
+      "title": "Senior Security Vulnerability Engineer",
+      "company": "Rockstar Games",
+      "location": "Bengaluru, Karnataka, India",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-08-05",
+      "updated": "2026-12-15",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7827676003",
+      "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7827676003",
+      "first_seen": "2026-12-16T02:16:34Z",
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "7862721003",
@@ -218,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7862721003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/7862721003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "8009072003",
@@ -236,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/8009072003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/8009072003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "8014479003",
@@ -254,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/8014479003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/8014479003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "8228632003",
@@ -272,7 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/8228632003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/8228632003",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     },
     {
       "id": "8229627003",
@@ -290,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/rockstargames/jobs/8229627003",
       "apply_url": "https://job-boards.greenhouse.io/rockstargames/jobs/8229627003",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-15T01:31:10Z"
+      "last_checked": "2026-12-16T02:16:34Z"
     }
   ],
   "ats": "greenhouse",
