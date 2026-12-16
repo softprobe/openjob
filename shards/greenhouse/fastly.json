@@ -1,27 +1,9 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-16T02:16:34Z",
+  "checked_at": "2026-12-16T17:09:51Z",
   "failed_at": null,
-  "etag": "W/\"212529881dc0753843e2d39501b48d6c\"",
+  "etag": "W/\"f2a1ad9141a4823d02d69d0994ac2fc1\"",
   "jobs": [
-    {
-      "id": "7858609",
-      "title": "Senior Engineer - Network Management Platform",
-      "company": "Fastly",
-      "location": "Denver, CO; New York City, NY; San Francisco, CA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-06-17",
-      "updated": "2026-12-09",
-      "deadline": "",
-      "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=7858609",
-      "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=7858609",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
     {
       "id": "7901940",
       "title": "Senior Manager, Engineering - Platform Security",
@@ -38,25 +20,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=7901940",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=7901940",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "8045052",
-      "title": "Senior SRE - Networks",
-      "company": "Fastly",
-      "location": "United Kingdom (Remote)",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-03",
-      "updated": "2026-12-09",
-      "deadline": "",
-      "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8045052",
-      "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8045052",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8079946",
@@ -74,7 +38,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8079946",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8079946",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8089199",
@@ -92,7 +56,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8089199",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8089199",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8103116",
@@ -110,7 +74,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8103116",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8103116",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8105433",
@@ -128,7 +92,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8105433",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8105433",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8153142",
@@ -146,7 +110,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8153142",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8153142",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8180885",
@@ -164,25 +128,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8180885",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8180885",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "8184616",
-      "title": "Strategic Sales Account Manager",
-      "company": "Fastly",
-      "location": "Mumbai, India",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-08",
-      "updated": "2026-12-11",
-      "deadline": "",
-      "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8184616",
-      "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8184616",
-      "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8188597",
@@ -200,7 +146,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8188597",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8188597",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8220907",
@@ -218,7 +164,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8220907",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8220907",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8226276",
@@ -236,7 +182,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8226276",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8226276",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8237484",
@@ -254,7 +200,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8237484",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8237484",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8237553",
@@ -272,7 +218,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8237553",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8237553",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8239218",
@@ -290,7 +236,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8239218",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8239218",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8249816",
@@ -308,7 +254,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8249816",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8249816",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8260034",
@@ -326,7 +272,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8260034",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8260034",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8263424",
@@ -344,7 +290,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8263424",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8263424",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8278933",
@@ -362,7 +308,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8278933",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8278933",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8280745",
@@ -380,7 +326,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8280745",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8280745",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8284458",
@@ -398,7 +344,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284458",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284458",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8284505",
@@ -416,7 +362,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284505",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284505",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8300769",
@@ -434,7 +380,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8300769",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8300769",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8301586",
@@ -452,7 +398,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8301586",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8301586",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8334023",
@@ -470,7 +416,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8334023",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8334023",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8337296",
@@ -488,7 +434,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8337296",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8337296",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8337806",
@@ -506,7 +452,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8337806",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8337806",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8347932",
@@ -524,7 +470,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8347932",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8347932",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8349719",
@@ -542,7 +488,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8349719",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8349719",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8364688",
@@ -560,7 +506,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8364688",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8364688",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8371972",
@@ -578,7 +524,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8371972",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8371972",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8373849",
@@ -596,7 +542,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8373849",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8373849",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8399827",
@@ -614,7 +560,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8399827",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8399827",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8399830",
@@ -632,7 +578,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8399830",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8399830",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8404656",
@@ -650,7 +596,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8404656",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8404656",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8407013",
@@ -668,7 +614,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8407013",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8407013",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8412456",
@@ -686,7 +632,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8412456",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8412456",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8412485",
@@ -704,7 +650,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8412485",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8412485",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8430271",
@@ -722,7 +668,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8430271",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8430271",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8431214",
@@ -740,7 +686,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8431214",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8431214",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8441910",
@@ -758,7 +704,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8441910",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8441910",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8443426",
@@ -776,7 +722,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8443426",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8443426",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8446667",
@@ -794,7 +740,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8446667",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8446667",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8461754",
@@ -812,7 +758,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8461754",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8461754",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8463979",
@@ -830,7 +776,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8463979",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8463979",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8464191",
@@ -848,7 +794,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8464191",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8464191",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8464881",
@@ -866,7 +812,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8464881",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8464881",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8465421",
@@ -884,7 +830,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8465421",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8465421",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8469408",
@@ -902,7 +848,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8469408",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8469408",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8471893",
@@ -920,11 +866,11 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8471893",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8471893",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8476390",
-      "title": "Customer Success Specialist",
+      "title": "Customer Success Manager",
       "company": "Fastly",
       "location": "Pune, India",
       "remote": "unspecified",
@@ -933,12 +879,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-16",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8476390",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8476390",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8477237",
@@ -956,7 +902,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8477237",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8477237",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8486137",
@@ -974,7 +920,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8486137",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8486137",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     }
   ],
   "ats": "greenhouse",

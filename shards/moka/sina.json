@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-16T02:16:34Z",
+  "checked_at": "2026-12-16T17:09:51Z",
   "failed_at": null,
-  "etag": "W/\"37428-waRwtzQinGr5yYN2Dck0mg\"",
+  "etag": "W/\"2a78d-R3pt6khTfeYzkeCw1Q730A\"",
   "jobs": [
     {
       "id": "02fef3cc-8389-451d-aee7-39a04370f952",
@@ -20,7 +20,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/02fef3cc-8389-451d-aee7-39a04370f952",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/02fef3cc-8389-451d-aee7-39a04370f952/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "073fe516-2cfc-4d90-a26d-a41622d35da9",
@@ -38,25 +38,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/073fe516-2cfc-4d90-a26d-a41622d35da9",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/073fe516-2cfc-4d90-a26d-a41622d35da9/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "0779175c-ac93-4e08-97f1-99183c517597",
-      "title": "信息流广告策略运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "新浪&微博",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-21",
-      "updated": "2026-07-21",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/0779175c-ac93-4e08-97f1-99183c517597",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/0779175c-ac93-4e08-97f1-99183c517597/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "08ee222d-5b7d-4f46-99eb-143b0d3b97c7",
@@ -74,7 +56,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/08ee222d-5b7d-4f46-99eb-143b0d3b97c7",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/08ee222d-5b7d-4f46-99eb-143b0d3b97c7/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "104f164b-c701-406c-92ef-966525580711",
@@ -92,7 +74,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/104f164b-c701-406c-92ef-966525580711",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/104f164b-c701-406c-92ef-966525580711/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "1312d221-ddb9-407e-b887-cee0143ce2ff",
@@ -110,7 +92,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/1312d221-ddb9-407e-b887-cee0143ce2ff",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/1312d221-ddb9-407e-b887-cee0143ce2ff/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "1420f4b2-55ea-4268-a673-8f47b2994830",
@@ -128,7 +110,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/1420f4b2-55ea-4268-a673-8f47b2994830",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/1420f4b2-55ea-4268-a673-8f47b2994830/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "1440f9d4-258a-457c-99d7-65a13f8ad625",
@@ -146,7 +128,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/1440f9d4-258a-457c-99d7-65a13f8ad625",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/1440f9d4-258a-457c-99d7-65a13f8ad625/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "145085a0-fed4-4df5-97ba-95c6e41d7b40",
@@ -164,25 +146,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/145085a0-fed4-4df5-97ba-95c6e41d7b40",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/145085a0-fed4-4df5-97ba-95c6e41d7b40/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "169e2ba9-f68a-4708-9d97-fa928cb60337",
-      "title": "年轻人内容活动运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-08",
-      "updated": "2026-07-08",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/169e2ba9-f68a-4708-9d97-fa928cb60337",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/169e2ba9-f68a-4708-9d97-fa928cb60337/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "19a55fd9-7224-4ffd-b24d-1cc72f8543b3",
@@ -200,25 +164,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/19a55fd9-7224-4ffd-b24d-1cc72f8543b3",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/19a55fd9-7224-4ffd-b24d-1cc72f8543b3/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "1c2b8416-49b6-4803-b2c6-a9229316b9a2",
-      "title": "微博游戏动漫电商 BD 营销经理",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-23",
-      "updated": "2026-09-23",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/1c2b8416-49b6-4803-b2c6-a9229316b9a2",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/1c2b8416-49b6-4803-b2c6-a9229316b9a2/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "1d6b3da0-2f1e-4b4c-8291-32dec1aa9216",
@@ -236,7 +182,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/1d6b3da0-2f1e-4b4c-8291-32dec1aa9216",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/1d6b3da0-2f1e-4b4c-8291-32dec1aa9216/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "21385510-371f-4568-b62b-475026666c56",
@@ -254,7 +200,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/21385510-371f-4568-b62b-475026666c56",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/21385510-371f-4568-b62b-475026666c56/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "2232b6ec-adbe-40c0-a4c0-d72b8492b30e",
@@ -272,25 +218,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/2232b6ec-adbe-40c0-a4c0-d72b8492b30e",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/2232b6ec-adbe-40c0-a4c0-d72b8492b30e/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "24ef9d9a-51a7-4349-9ac9-77ec890c2cf4",
-      "title": "家电活动及栏目运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-08",
-      "updated": "2026-10-08",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/24ef9d9a-51a7-4349-9ac9-77ec890c2cf4",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/24ef9d9a-51a7-4349-9ac9-77ec890c2cf4/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "278d063d-dfcc-45d7-95f6-efddedfe4a52",
@@ -308,25 +236,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/278d063d-dfcc-45d7-95f6-efddedfe4a52",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/278d063d-dfcc-45d7-95f6-efddedfe4a52/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "281780f0-8763-4e9f-be83-d279f2e8dba3",
-      "title": "微博体育视频运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-18",
-      "updated": "2026-09-18",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/281780f0-8763-4e9f-be83-d279f2e8dba3",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/281780f0-8763-4e9f-be83-d279f2e8dba3/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "2821867f-a70b-4680-a8d4-75df1baf399d",
@@ -344,7 +254,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/2821867f-a70b-4680-a8d4-75df1baf399d",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/2821867f-a70b-4680-a8d4-75df1baf399d/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "29983280-c82d-43ab-8460-fef7e6e48367",
@@ -362,7 +272,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/29983280-c82d-43ab-8460-fef7e6e48367",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/29983280-c82d-43ab-8460-fef7e6e48367/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "2a4602c6-259a-4632-9f7e-9cce77263f63",
@@ -380,25 +290,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/2a4602c6-259a-4632-9f7e-9cce77263f63",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/2a4602c6-259a-4632-9f7e-9cce77263f63/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "2dc55d6a-beed-4f56-bbb3-e1df0eaa329b",
-      "title": "市场活动主管",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-20",
-      "updated": "2026-07-20",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/2dc55d6a-beed-4f56-bbb3-e1df0eaa329b",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/2dc55d6a-beed-4f56-bbb3-e1df0eaa329b/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "2dea72dc-14b1-463f-b337-5689c1784d18",
@@ -416,7 +308,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/2dea72dc-14b1-463f-b337-5689c1784d18",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/2dea72dc-14b1-463f-b337-5689c1784d18/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "317f74e3-87d2-475b-88ab-4ecaec25b84a",
@@ -434,7 +326,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/317f74e3-87d2-475b-88ab-4ecaec25b84a",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/317f74e3-87d2-475b-88ab-4ecaec25b84a/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "31eb3f46-59a0-48da-9d79-f6ff12450432",
@@ -452,7 +344,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/31eb3f46-59a0-48da-9d79-f6ff12450432",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/31eb3f46-59a0-48da-9d79-f6ff12450432/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "38edc8a1-0211-45d7-a784-08e270b20ccb",
@@ -470,43 +362,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/38edc8a1-0211-45d7-a784-08e270b20ccb",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/38edc8a1-0211-45d7-a784-08e270b20ccb/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "3b1f0c03-66d9-4892-8fa1-15c3b0e978d3",
-      "title": "微博军事（航空航天）领域运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-16",
-      "updated": "2026-09-16",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/3b1f0c03-66d9-4892-8fa1-15c3b0e978d3",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/3b1f0c03-66d9-4892-8fa1-15c3b0e978d3/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "3f355359-019a-42d0-b71e-d0baff192d32",
-      "title": "热点用户运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "新浪&微博",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-10",
-      "updated": "2026-11-10",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/3f355359-019a-42d0-b71e-d0baff192d32",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/3f355359-019a-42d0-b71e-d0baff192d32/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "40ab16ec-bace-4c56-bfb4-40f7cf317d14",
@@ -524,7 +380,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/40ab16ec-bace-4c56-bfb4-40f7cf317d14",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/40ab16ec-bace-4c56-bfb4-40f7cf317d14/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "41c8dbef-e2a6-4814-b71e-ec38da9e2be2",
@@ -542,25 +398,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/41c8dbef-e2a6-4814-b71e-ec38da9e2be2",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/41c8dbef-e2a6-4814-b71e-ec38da9e2be2/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "45b60984-7f66-43ac-b2ef-d58337e25cb4",
-      "title": "微博短剧运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "新浪&微博",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2025-12-01",
-      "updated": "2025-12-22",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/45b60984-7f66-43ac-b2ef-d58337e25cb4",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/45b60984-7f66-43ac-b2ef-d58337e25cb4/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "4bec86c7-1f19-455e-934f-ca0e334d61ff",
@@ -578,7 +416,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/4bec86c7-1f19-455e-934f-ca0e334d61ff",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/4bec86c7-1f19-455e-934f-ca0e334d61ff/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "4e30e239-3b51-4fd1-979b-1e376ef4dae7",
@@ -596,7 +434,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/4e30e239-3b51-4fd1-979b-1e376ef4dae7",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/4e30e239-3b51-4fd1-979b-1e376ef4dae7/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "4eb11308-c728-4984-a4df-1c8c2a76a010",
@@ -614,7 +452,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/4eb11308-c728-4984-a4df-1c8c2a76a010",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/4eb11308-c728-4984-a4df-1c8c2a76a010/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "50235afc-dfcc-4b17-b4c4-37f093e684a2",
@@ -632,25 +470,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/50235afc-dfcc-4b17-b4c4-37f093e684a2",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/50235afc-dfcc-4b17-b4c4-37f093e684a2/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "525c0713-8b53-4bdb-8813-6b9935d1468f",
-      "title": "微博动漫声优/广播剧运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-09",
-      "updated": "2026-09-09",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/525c0713-8b53-4bdb-8813-6b9935d1468f",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/525c0713-8b53-4bdb-8813-6b9935d1468f/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "58376a2b-cf59-4bcb-8cef-82ef9965d98f",
@@ -668,7 +488,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/58376a2b-cf59-4bcb-8cef-82ef9965d98f",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/58376a2b-cf59-4bcb-8cef-82ef9965d98f/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "585e0476-92b9-45d2-a395-e8f20608375b",
@@ -686,7 +506,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/585e0476-92b9-45d2-a395-e8f20608375b",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/585e0476-92b9-45d2-a395-e8f20608375b/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "58ed349a-9336-494b-ba9c-55351677f71f",
@@ -704,7 +524,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/58ed349a-9336-494b-ba9c-55351677f71f",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/58ed349a-9336-494b-ba9c-55351677f71f/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "595f72eb-ca14-4a0f-9145-af6dc50710c0",
@@ -722,7 +542,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/595f72eb-ca14-4a0f-9145-af6dc50710c0",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/595f72eb-ca14-4a0f-9145-af6dc50710c0/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "5ce9c190-0752-4b7a-8354-0901b4986057",
@@ -740,25 +560,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/5ce9c190-0752-4b7a-8354-0901b4986057",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/5ce9c190-0752-4b7a-8354-0901b4986057/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "5f4b8762-ba04-44f2-9578-0ed7580699ac",
-      "title": "微博电竞赛事运营（FPS方向）",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-23",
-      "updated": "2026-09-23",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/5f4b8762-ba04-44f2-9578-0ed7580699ac",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/5f4b8762-ba04-44f2-9578-0ed7580699ac/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "61827b52-7bc6-43ad-9752-b193935a948b",
@@ -776,7 +578,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/61827b52-7bc6-43ad-9752-b193935a948b",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/61827b52-7bc6-43ad-9752-b193935a948b/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "618dfd73-6689-400d-8102-63c49be5f1cd",
@@ -794,25 +596,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/618dfd73-6689-400d-8102-63c49be5f1cd",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/618dfd73-6689-400d-8102-63c49be5f1cd/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "63cd9490-2d27-4483-8133-ae331b3f1f4a",
-      "title": "视频创作者运营（作者引入方向）",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-26",
-      "updated": "2026-08-26",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/63cd9490-2d27-4483-8133-ae331b3f1f4a",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/63cd9490-2d27-4483-8133-ae331b3f1f4a/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "65e1aa77-7890-4649-9cb2-f842ea771ffc",
@@ -830,7 +614,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/65e1aa77-7890-4649-9cb2-f842ea771ffc",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/65e1aa77-7890-4649-9cb2-f842ea771ffc/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "66124a80-fff4-4bf3-a583-f0923288a32e",
@@ -848,7 +632,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/66124a80-fff4-4bf3-a583-f0923288a32e",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/66124a80-fff4-4bf3-a583-f0923288a32e/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "665a00cf-f18a-41ee-b6ab-6e2018194294",
@@ -866,7 +650,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/665a00cf-f18a-41ee-b6ab-6e2018194294",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/665a00cf-f18a-41ee-b6ab-6e2018194294/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "68ad7d32-5d2d-4f98-af8b-beed6c9c87a0",
@@ -884,7 +668,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/68ad7d32-5d2d-4f98-af8b-beed6c9c87a0",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/68ad7d32-5d2d-4f98-af8b-beed6c9c87a0/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "68e35649-2925-4fd5-b9c8-4e1448cf5601",
@@ -902,25 +686,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/68e35649-2925-4fd5-b9c8-4e1448cf5601",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/68e35649-2925-4fd5-b9c8-4e1448cf5601/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "6ad106dd-768b-459f-b11b-476036807597",
-      "title": "微博电竞粉丝运营项目经理",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-14",
-      "updated": "2026-08-17",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/6ad106dd-768b-459f-b11b-476036807597",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/6ad106dd-768b-459f-b11b-476036807597/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "6e5fbde9-f563-4f4c-a906-2ba48f185d56",
@@ -938,7 +704,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/6e5fbde9-f563-4f4c-a906-2ba48f185d56",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/6e5fbde9-f563-4f4c-a906-2ba48f185d56/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "6feafc80-871f-4a05-8cf8-298868642982",
@@ -956,7 +722,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/6feafc80-871f-4a05-8cf8-298868642982",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/6feafc80-871f-4a05-8cf8-298868642982/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "726a559e-d42e-41d3-911b-be8453e5b4ec",
@@ -974,7 +740,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/726a559e-d42e-41d3-911b-be8453e5b4ec",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/726a559e-d42e-41d3-911b-be8453e5b4ec/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "743a85d2-3ce6-4769-8abe-c336615d6b5f",
@@ -992,7 +758,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/743a85d2-3ce6-4769-8abe-c336615d6b5f",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/743a85d2-3ce6-4769-8abe-c336615d6b5f/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "780a4a78-09e4-4c06-ab12-98078c407392",
@@ -1010,7 +776,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/780a4a78-09e4-4c06-ab12-98078c407392",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/780a4a78-09e4-4c06-ab12-98078c407392/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "7bd91d56-a3d9-4957-8221-af9f72628190",
@@ -1028,7 +794,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/7bd91d56-a3d9-4957-8221-af9f72628190",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/7bd91d56-a3d9-4957-8221-af9f72628190/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "7c335fec-4f22-43f6-876c-9df4e2b5205f",
@@ -1046,79 +812,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/7c335fec-4f22-43f6-876c-9df4e2b5205f",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/7c335fec-4f22-43f6-876c-9df4e2b5205f/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "80b93284-e648-41de-92a5-80b23f3eff6a",
-      "title": "原生广告产品经理",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "新浪&微博",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-28",
-      "updated": "2026-07-28",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/80b93284-e648-41de-92a5-80b23f3eff6a",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/80b93284-e648-41de-92a5-80b23f3eff6a/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "816ec54c-4ab5-42c9-9117-b73bfc247648",
-      "title": "微博游戏运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-08",
-      "updated": "2026-10-08",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/816ec54c-4ab5-42c9-9117-b73bfc247648",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/816ec54c-4ab5-42c9-9117-b73bfc247648/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "835994f5-6d60-4b4b-a2a5-342c9e6281f8",
-      "title": "短剧-生态运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-04-21",
-      "updated": "2026-06-17",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/835994f5-6d60-4b4b-a2a5-342c9e6281f8",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/835994f5-6d60-4b4b-a2a5-342c9e6281f8/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "85762105-2e96-42f3-8cc3-ec2ea20b3c8d",
-      "title": "AI Agent 开发工程师（北京）",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "新浪&微博",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-21",
-      "updated": "2026-10-21",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/85762105-2e96-42f3-8cc3-ec2ea20b3c8d",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/85762105-2e96-42f3-8cc3-ec2ea20b3c8d/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "88cfa3bb-baa4-4c05-bd9c-1dd4741b82af",
@@ -1136,7 +830,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/88cfa3bb-baa4-4c05-bd9c-1dd4741b82af",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/88cfa3bb-baa4-4c05-bd9c-1dd4741b82af/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "89092fb1-3635-4eb9-a8ea-328441ba0fd6",
@@ -1154,7 +848,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/89092fb1-3635-4eb9-a8ea-328441ba0fd6",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/89092fb1-3635-4eb9-a8ea-328441ba0fd6/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "9556714a-6bc0-455d-969f-ce2f1463c554",
@@ -1172,25 +866,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/9556714a-6bc0-455d-969f-ce2f1463c554",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/9556714a-6bc0-455d-969f-ce2f1463c554/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "97ec3abb-d3ce-4d55-8a7e-346be9603f8b",
-      "title": "安全策略运营（视频策略）",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "新浪&微博",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-31",
-      "updated": "2026-08-31",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/97ec3abb-d3ce-4d55-8a7e-346be9603f8b",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/97ec3abb-d3ce-4d55-8a7e-346be9603f8b/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "9b581401-7f93-4c34-b742-22a729d9fe30",
@@ -1208,7 +884,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/9b581401-7f93-4c34-b742-22a729d9fe30",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/9b581401-7f93-4c34-b742-22a729d9fe30/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "9bd9c5b9-d67f-47a2-aa13-d90c1eafbccc",
@@ -1226,7 +902,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/9bd9c5b9-d67f-47a2-aa13-d90c1eafbccc",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/9bd9c5b9-d67f-47a2-aa13-d90c1eafbccc/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "9c87b93a-8bac-4108-a154-eb473842ac6d",
@@ -1244,7 +920,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/9c87b93a-8bac-4108-a154-eb473842ac6d",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/9c87b93a-8bac-4108-a154-eb473842ac6d/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "9cb267d9-093d-4823-8c2a-fde1ed44d10d",
@@ -1262,97 +938,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/9cb267d9-093d-4823-8c2a-fde1ed44d10d",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/9cb267d9-093d-4823-8c2a-fde1ed44d10d/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "9dfa8fa7-d7ee-49b1-bd25-df91aeb56283",
-      "title": "微博动漫画师运营（二次元内容生态方向）",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-20",
-      "updated": "2026-09-20",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/9dfa8fa7-d7ee-49b1-bd25-df91aeb56283",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/9dfa8fa7-d7ee-49b1-bd25-df91aeb56283/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "a0886c98-3dd5-4d65-8946-490d42e4a030",
-      "title": "创作者运营岗（医疗方向）",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-17",
-      "updated": "2026-07-17",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/a0886c98-3dd5-4d65-8946-490d42e4a030",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/a0886c98-3dd5-4d65-8946-490d42e4a030/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "a4d13d90-4c43-4b65-80df-f9ba79b2411b",
-      "title": "微博动漫｜Coser运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-22",
-      "updated": "2026-09-22",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/a4d13d90-4c43-4b65-80df-f9ba79b2411b",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/a4d13d90-4c43-4b65-80df-f9ba79b2411b/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "a9428c88-18e6-4c1f-80b3-d0ac17899094",
-      "title": "微博电竞战队选手运营经理（微博平台主站岗位）",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-23",
-      "updated": "2026-09-23",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/a9428c88-18e6-4c1f-80b3-d0ac17899094",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/a9428c88-18e6-4c1f-80b3-d0ac17899094/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "aad5ce55-3eff-4f1f-a578-5bc74c17dc6b",
-      "title": "游戏热点&活动运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-25",
-      "updated": "2026-08-27",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/aad5ce55-3eff-4f1f-a578-5bc74c17dc6b",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/aad5ce55-3eff-4f1f-a578-5bc74c17dc6b/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "b01339c9-0dc0-4ce7-9161-1c4222081b2b",
@@ -1370,7 +956,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/b01339c9-0dc0-4ce7-9161-1c4222081b2b",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/b01339c9-0dc0-4ce7-9161-1c4222081b2b/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "b20f248e-b08b-49ea-b23f-685122abc4a5",
@@ -1388,7 +974,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/b20f248e-b08b-49ea-b23f-685122abc4a5",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/b20f248e-b08b-49ea-b23f-685122abc4a5/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "b9993479-3584-4e1d-b214-0ec2aa43d546",
@@ -1406,7 +992,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/b9993479-3584-4e1d-b214-0ec2aa43d546",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/b9993479-3584-4e1d-b214-0ec2aa43d546/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "bbb30462-899e-4535-9a30-298aa1b4f469",
@@ -1424,7 +1010,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/bbb30462-899e-4535-9a30-298aa1b4f469",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/bbb30462-899e-4535-9a30-298aa1b4f469/apply?pure=1",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "bf1e2a65-4948-424b-83d2-ca881304c129",
@@ -1442,7 +1028,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/bf1e2a65-4948-424b-83d2-ca881304c129",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/bf1e2a65-4948-424b-83d2-ca881304c129/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "bff944aa-4ae1-4e73-8f31-ea3a550b3526",
@@ -1460,43 +1046,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/bff944aa-4ae1-4e73-8f31-ea3a550b3526",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/bff944aa-4ae1-4e73-8f31-ea3a550b3526/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "c018d168-a824-4ed5-af57-6a0e3d3b0783",
-      "title": "商业化广告策略产品",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "新浪&微博",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-28",
-      "updated": "2026-07-28",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/c018d168-a824-4ed5-af57-6a0e3d3b0783",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/c018d168-a824-4ed5-af57-6a0e3d3b0783/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "c0469084-c89d-4c13-b417-80905d48c8a2",
-      "title": "安全策略运营-数据策略方向",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "新浪&微博",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-11",
-      "updated": "2026-08-11",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/c0469084-c89d-4c13-b417-80905d48c8a2",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/c0469084-c89d-4c13-b417-80905d48c8a2/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "c73b5b51-c13e-422e-a4ee-88b2c52256f7",
@@ -1514,7 +1064,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/c73b5b51-c13e-422e-a4ee-88b2c52256f7",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/c73b5b51-c13e-422e-a4ee-88b2c52256f7/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "c7778954-62ac-4b1e-a4a9-cc49d5514929",
@@ -1532,7 +1082,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/c7778954-62ac-4b1e-a4a9-cc49d5514929",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/c7778954-62ac-4b1e-a4a9-cc49d5514929/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "c78a1d4e-b2aa-4473-8ee0-4e3e65a18e08",
@@ -1550,43 +1100,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/c78a1d4e-b2aa-4473-8ee0-4e3e65a18e08",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/c78a1d4e-b2aa-4473-8ee0-4e3e65a18e08/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "c8d7ba58-4162-48cd-94b5-52f1f129ec05",
-      "title": "商业化运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-23",
-      "updated": "2026-10-23",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/c8d7ba58-4162-48cd-94b5-52f1f129ec05",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/c8d7ba58-4162-48cd-94b5-52f1f129ec05/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "c91b3701-c041-49d6-b613-91c8efb9252d",
-      "title": "短剧-产品运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-04",
-      "updated": "2026-11-04",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/c91b3701-c041-49d6-b613-91c8efb9252d",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/c91b3701-c041-49d6-b613-91c8efb9252d/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "c91f87d4-85b1-4e5c-956a-629b83c3458b",
@@ -1604,7 +1118,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/c91f87d4-85b1-4e5c-956a-629b83c3458b",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/c91f87d4-85b1-4e5c-956a-629b83c3458b/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "ca903323-52ce-4f5f-9257-374b8a2d0cce",
@@ -1622,7 +1136,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/ca903323-52ce-4f5f-9257-374b8a2d0cce",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/ca903323-52ce-4f5f-9257-374b8a2d0cce/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "cab41190-ba5b-4e25-9df2-6be0bd200bd1",
@@ -1640,7 +1154,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/cab41190-ba5b-4e25-9df2-6be0bd200bd1",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/cab41190-ba5b-4e25-9df2-6be0bd200bd1/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "ccc684e3-d553-4bb8-a034-09a0fdbc04ea",
@@ -1658,25 +1172,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/ccc684e3-d553-4bb8-a034-09a0fdbc04ea",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/ccc684e3-d553-4bb8-a034-09a0fdbc04ea/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "ce61e26c-e974-4ef0-978b-4e374988f952",
-      "title": "数据库工程师",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "新浪&微博",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-17",
-      "updated": "2026-08-17",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/ce61e26c-e974-4ef0-978b-4e374988f952",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/ce61e26c-e974-4ef0-978b-4e374988f952/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "cf8e7487-dd7a-43d2-ae43-229ef9f35883",
@@ -1694,25 +1190,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/cf8e7487-dd7a-43d2-ae43-229ef9f35883",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/cf8e7487-dd7a-43d2-ae43-229ef9f35883/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "d13f4b3d-e74a-48cd-915a-d2239798d3b6",
-      "title": "数码家电品牌和商业运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-23",
-      "updated": "2026-09-23",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/d13f4b3d-e74a-48cd-915a-d2239798d3b6",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/d13f4b3d-e74a-48cd-915a-d2239798d3b6/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "d215e8f9-1684-4b98-998b-635bf763d15f",
@@ -1730,25 +1208,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/d215e8f9-1684-4b98-998b-635bf763d15f",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/d215e8f9-1684-4b98-998b-635bf763d15f/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "d35ca47a-6538-488f-b472-cd381047bcb6",
-      "title": "预算管理",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-10",
-      "updated": "2026-10-10",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/d35ca47a-6538-488f-b472-cd381047bcb6",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/d35ca47a-6538-488f-b472-cd381047bcb6/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "d6830b7e-9a2d-4b1e-8452-4d6eaa08e089",
@@ -1766,43 +1226,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/d6830b7e-9a2d-4b1e-8452-4d6eaa08e089",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/d6830b7e-9a2d-4b1e-8452-4d6eaa08e089/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "d711da68-59fd-461c-a7aa-6bef845ab5d3",
-      "title": "违法策略运营",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "新浪&微博",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-21",
-      "updated": "2026-08-21",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/d711da68-59fd-461c-a7aa-6bef845ab5d3",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/d711da68-59fd-461c-a7aa-6bef845ab5d3/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "d93ca9f6-acad-4468-8dc7-9ca54e21ec77",
-      "title": "视频创作者运营（策略/活动运营）",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-26",
-      "updated": "2026-10-26",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/d93ca9f6-acad-4468-8dc7-9ca54e21ec77",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/d93ca9f6-acad-4468-8dc7-9ca54e21ec77/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "d9d5fd0c-d9a7-4eed-9a3b-cc2e67bcfe96",
@@ -1820,7 +1244,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/d9d5fd0c-d9a7-4eed-9a3b-cc2e67bcfe96",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/d9d5fd0c-d9a7-4eed-9a3b-cc2e67bcfe96/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "d9e0dbe7-ef52-4e85-a9cf-e4e9414cafb5",
@@ -1838,7 +1262,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/d9e0dbe7-ef52-4e85-a9cf-e4e9414cafb5",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/d9e0dbe7-ef52-4e85-a9cf-e4e9414cafb5/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "db4b140e-1c37-4e60-b62c-d006362271a0",
@@ -1856,7 +1280,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/db4b140e-1c37-4e60-b62c-d006362271a0",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/db4b140e-1c37-4e60-b62c-d006362271a0/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "e0c8544b-3d32-41a5-be0d-79db08e36c19",
@@ -1874,25 +1298,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/e0c8544b-3d32-41a5-be0d-79db08e36c19",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/e0c8544b-3d32-41a5-be0d-79db08e36c19/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "e29d7553-e51b-4472-89cc-687b340af4cf",
-      "title": "视频策略产品经理（C端方向）",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "微博运营部",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-11",
-      "updated": "2026-09-11",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/e29d7553-e51b-4472-89cc-687b340af4cf",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/e29d7553-e51b-4472-89cc-687b340af4cf/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "e6a4d0a2-8392-425f-9c4f-20ac7a34e329",
@@ -1910,25 +1316,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/e6a4d0a2-8392-425f-9c4f-20ac7a34e329",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/e6a4d0a2-8392-425f-9c4f-20ac7a34e329/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "e8243e4b-2223-4a73-9c08-d1088891e433",
-      "title": "系统开发工程师（云存储 AI Agent方向）",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "新浪&微博",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-21",
-      "updated": "2026-10-21",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/e8243e4b-2223-4a73-9c08-d1088891e433",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/e8243e4b-2223-4a73-9c08-d1088891e433/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "ec0ca028-f747-488b-aa08-e971911d681c",
@@ -1946,25 +1334,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/ec0ca028-f747-488b-aa08-e971911d681c",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/ec0ca028-f747-488b-aa08-e971911d681c/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "f2eccfb1-fbb0-45a0-b156-7de57da829c6",
-      "title": "安全策略运营 （时政方向）",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "新浪&微博",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-11",
-      "updated": "2026-08-11",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/f2eccfb1-fbb0-45a0-b156-7de57da829c6",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/f2eccfb1-fbb0-45a0-b156-7de57da829c6/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "f749068c-829b-458c-b633-96439d4e65a7",
@@ -1982,7 +1352,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/f749068c-829b-458c-b633-96439d4e65a7",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/f749068c-829b-458c-b633-96439d4e65a7/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "f9684aae-5768-414a-ac4f-afcd43d4ae8c",
@@ -2000,7 +1370,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/f9684aae-5768-414a-ac4f-afcd43d4ae8c",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/f9684aae-5768-414a-ac4f-afcd43d4ae8c/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "fa58c1d2-0c17-4b60-abc7-3ba82b9a63c8",
@@ -2018,7 +1388,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/fa58c1d2-0c17-4b60-abc7-3ba82b9a63c8",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/fa58c1d2-0c17-4b60-abc7-3ba82b9a63c8/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "fbe9f321-1943-4fb0-b182-7ab1bdaaba75",
@@ -2036,7 +1406,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/fbe9f321-1943-4fb0-b182-7ab1bdaaba75",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/fbe9f321-1943-4fb0-b182-7ab1bdaaba75/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "fdf40c30-8c72-4395-8043-d31cbb33dac0",
@@ -2054,25 +1424,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/fdf40c30-8c72-4395-8043-d31cbb33dac0",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/fdf40c30-8c72-4395-8043-d31cbb33dac0/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "ff3815e6-40d9-4f13-bf51-8c2249e71bfd",
-      "title": "税务经理",
-      "company": "新浪微博",
-      "location": "北京市, 中国",
-      "remote": "unspecified",
-      "department": "新浪&微博",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-06",
-      "updated": "2026-11-10",
-      "deadline": "",
-      "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/ff3815e6-40d9-4f13-bf51-8c2249e71bfd",
-      "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/ff3815e6-40d9-4f13-bf51-8c2249e71bfd/apply?pure=1",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "ff3ff2df-81ea-4582-95d3-d59382e6461a",
@@ -2090,7 +1442,7 @@
       "source_url": "https://app.mokahr.com/social-recruitment/sina/43535#/job/ff3ff2df-81ea-4582-95d3-d59382e6461a",
       "apply_url": "https://app.mokahr.com/apply/sina/43535#/job/ff3ff2df-81ea-4582-95d3-d59382e6461a/apply?pure=1",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     }
   ],
   "ats": "moka",

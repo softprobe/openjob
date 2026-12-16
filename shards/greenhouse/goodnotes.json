@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-16T02:16:34Z",
+  "checked_at": "2026-12-16T17:09:51Z",
   "failed_at": null,
-  "etag": "W/\"98538076acbf8ac206d4ca4fd3c61e6c\"",
+  "etag": "W/\"6429878bc3e521d63361bf90971c846d\"",
   "jobs": [
     {
       "id": "6216615004",
@@ -15,12 +15,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-06",
-      "updated": "2026-11-27",
+      "updated": "2026-12-16",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6216615004",
       "apply_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6216615004",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "6229304004",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-20",
-      "updated": "2026-11-29",
+      "updated": "2026-12-16",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6229304004",
       "apply_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6229304004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "6234324004",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-26",
-      "updated": "2026-10-26",
+      "updated": "2026-12-16",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6234324004",
       "apply_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6234324004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "6234388004",
@@ -69,12 +69,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-29",
-      "updated": "2026-11-16",
+      "updated": "2026-12-16",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6234388004",
       "apply_url": "https://job-boards.greenhouse.io/goodnotes/jobs/6234388004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     }
   ],
   "ats": "greenhouse",

@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-16T02:16:34Z",
+  "checked_at": "2026-12-16T17:09:51Z",
   "failed_at": null,
   "etag": "W/\"2b5f45e5a4042cb56c373e7b0462c227\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/firaxis/jobs/6270031003",
       "apply_url": "https://job-boards.greenhouse.io/firaxis/jobs/6270031003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     }
   ],
   "ats": "greenhouse",

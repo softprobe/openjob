@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-16T02:16:34Z",
+  "checked_at": "2026-12-16T17:09:51Z",
   "failed_at": null,
-  "etag": "W/\"660405fc59c1bfcb0cd31a72a4c67a00\"",
+  "etag": "W/\"751ee4c97370b201233d0b34cd077237\"",
   "jobs": [
     {
       "id": "6096185003",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/6096185003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/6096185003",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "6100538003",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/6100538003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/6100538003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "7777942003",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/7777942003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/7777942003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "7985382003",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/7985382003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/7985382003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "7998617003",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/7998617003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/7998617003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8015702003",
@@ -110,25 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8015702003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8015702003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T02:16:34Z"
-    },
-    {
-      "id": "8044416003",
-      "title": "Environmental Lead",
-      "company": "Braskem",
-      "location": "Oyster Creek, TX; Seadrift, TX",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-26",
-      "updated": "2026-10-29",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8044416003",
-      "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8044416003",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8044736003",
@@ -146,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8044736003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8044736003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8177874003",
@@ -164,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8177874003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8177874003",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8197541003",
@@ -182,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8197541003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8197541003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8219909003",
@@ -200,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8219909003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8219909003",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8221743003",
@@ -218,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8221743003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8221743003",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8229651003",
@@ -236,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8229651003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8229651003",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     },
     {
       "id": "8234246003",
@@ -254,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/braskem/jobs/8234246003",
       "apply_url": "https://job-boards.greenhouse.io/braskem/jobs/8234246003",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-16T02:16:34Z"
+      "last_checked": "2026-12-16T17:09:51Z"
     }
   ],
   "ats": "greenhouse",
