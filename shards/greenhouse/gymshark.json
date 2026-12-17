@@ -1,9 +1,27 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-16T17:09:51Z",
+  "checked_at": "2026-12-17T12:56:52Z",
   "failed_at": null,
-  "etag": "W/\"3f1c297665267d1dbf536398ae0c58b3\"",
+  "etag": "W/\"45c8fbdd74088050a0a6b572afe84c57\"",
   "jobs": [
+    {
+      "id": "5042226101",
+      "title": "Floor Lead - Retail Operations",
+      "company": "Gymshark",
+      "location": "New York, New York, United States",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-11-19",
+      "updated": "2026-12-16",
+      "deadline": "",
+      "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5042226101",
+      "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5042226101",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
+    },
     {
       "id": "5044086101",
       "title": "Head of Influencer Marketing",
@@ -20,7 +38,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "5072855101",
@@ -38,7 +56,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5072855101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5072855101",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "5075969101",
@@ -56,7 +74,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5075969101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5075969101",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     }
   ],
   "ats": "greenhouse",

@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-16T17:09:51Z",
+  "checked_at": "2026-12-17T12:56:52Z",
   "failed_at": null,
-  "etag": "W/\"05b9b03b0e9e247f3e21dff476fbefdc\"",
+  "etag": "W/\"03fbc90131f709d36f2777efa43ec850\"",
   "jobs": [
     {
       "id": "5231479004",
@@ -15,12 +15,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2024-07-15",
-      "updated": "2026-11-04",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5231479004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5231479004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "5658123004",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-11",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5658123004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5658123004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "5670374004",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2025-11-04",
-      "updated": "2026-11-12",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5670374004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5670374004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "5704053004",
@@ -69,12 +69,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2025-11-13",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5704053004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5704053004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "5728537004",
@@ -87,12 +87,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-01-11",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5728537004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5728537004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "5784406004",
@@ -105,12 +105,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-02-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5784406004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5784406004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "5790147004",
@@ -123,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-02-06",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5790147004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5790147004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "5808193004",
@@ -141,12 +141,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-31",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5808193004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5808193004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "5811641004",
@@ -159,12 +159,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-02-25",
-      "updated": "2026-10-20",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5811641004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5811641004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "5811642004",
@@ -177,12 +177,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-11",
-      "updated": "2026-12-15",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5811642004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5811642004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "5813408004",
@@ -195,12 +195,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-02-26",
-      "updated": "2026-10-20",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5813408004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5813408004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "5833004004",
@@ -213,12 +213,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-05-12",
-      "updated": "2026-12-15",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5833004004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5833004004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6014125004",
@@ -231,12 +231,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-04",
-      "updated": "2026-11-12",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6014125004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6014125004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6017235004",
@@ -249,12 +249,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-25",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6017235004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6017235004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6020669004",
@@ -267,12 +267,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-11",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6020669004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6020669004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6104668004",
@@ -285,12 +285,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-16",
-      "updated": "2026-11-19",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6104668004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6104668004",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6105549004",
@@ -303,12 +303,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-11-05",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6105549004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6105549004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6114705004",
@@ -321,12 +321,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-13",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6114705004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6114705004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6126653004",
@@ -339,12 +339,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-10",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126653004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126653004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6126659004",
@@ -357,12 +357,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-11",
-      "updated": "2026-11-01",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126659004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126659004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6126660004",
@@ -375,12 +375,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-06",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126660004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126660004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6126661004",
@@ -393,12 +393,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-27",
-      "updated": "2026-11-24",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126661004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126661004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6126663004",
@@ -411,12 +411,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-11",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126663004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126663004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6126669004",
@@ -429,12 +429,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-20",
-      "updated": "2026-11-25",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126669004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126669004",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6133362004",
@@ -447,12 +447,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-05",
-      "updated": "2026-11-01",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6133362004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6133362004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6139511004",
@@ -465,12 +465,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-10",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6139511004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6139511004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6163433004",
@@ -483,12 +483,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-26",
-      "updated": "2026-11-20",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6163433004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6163433004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6179175004",
@@ -501,12 +501,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-20",
-      "updated": "2026-11-05",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6179175004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6179175004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6203025004",
@@ -519,12 +519,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-06",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6203025004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6203025004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6206085004",
@@ -537,12 +537,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-22",
-      "updated": "2026-10-20",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6206085004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6206085004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6208020004",
@@ -555,12 +555,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-24",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6208020004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6208020004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6210419004",
@@ -573,12 +573,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-19",
-      "updated": "2026-11-19",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6210419004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6210419004",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6215257004",
@@ -591,12 +591,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-05",
-      "updated": "2026-11-02",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6215257004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6215257004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6216217004",
@@ -609,12 +609,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-02",
-      "updated": "2026-10-20",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6216217004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6216217004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6216824004",
@@ -627,12 +627,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-05",
-      "updated": "2026-10-20",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6216824004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6216824004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6217042004",
@@ -645,12 +645,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-24",
-      "updated": "2026-11-24",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6217042004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6217042004",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6218155004",
@@ -663,12 +663,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-06",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6218155004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6218155004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6220233004",
@@ -681,12 +681,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-06",
-      "updated": "2026-11-06",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6220233004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6220233004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6222859004",
@@ -699,12 +699,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-19",
-      "updated": "2026-11-24",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6222859004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6222859004",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6223347004",
@@ -717,12 +717,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-13",
-      "updated": "2026-10-20",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6223347004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6223347004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6229335004",
@@ -735,12 +735,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-11-10",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6229335004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6229335004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6229347004",
@@ -753,12 +753,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-12-04",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6229347004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6229347004",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6229531004",
@@ -771,12 +771,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-03",
-      "updated": "2026-11-03",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6229531004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6229531004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6230851004",
@@ -789,12 +789,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6230851004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6230851004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6232105004",
@@ -807,12 +807,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-28",
-      "updated": "2026-10-28",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6232105004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6232105004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6238263004",
@@ -825,12 +825,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-09",
-      "updated": "2026-11-09",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6238263004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6238263004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6238432004",
@@ -843,12 +843,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-29",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6238432004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6238432004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6238438004",
@@ -861,12 +861,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-29",
-      "updated": "2026-10-30",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6238438004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6238438004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6240469004",
@@ -879,12 +879,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-03",
-      "updated": "2026-11-03",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6240469004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6240469004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6248386004",
@@ -897,12 +897,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-09",
-      "updated": "2026-11-18",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6248386004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6248386004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6250051004",
@@ -915,12 +915,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-11-16",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6250051004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6250051004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6250367004",
@@ -933,12 +933,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-11-06",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6250367004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6250367004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6250401004",
@@ -951,12 +951,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-11-20",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6250401004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6250401004",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6254082004",
@@ -969,12 +969,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6254082004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6254082004",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6264795004",
@@ -987,12 +987,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-11-25",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6264795004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6264795004",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6265885004",
@@ -1005,12 +1005,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6265885004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6265885004",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6271885004",
@@ -1023,12 +1023,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6271885004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6271885004",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6271887004",
@@ -1041,12 +1041,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6271887004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6271887004",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
+    },
+    {
+      "id": "6277318004",
+      "title": "Customer Success Manager - Scale Team",
+      "company": "Smartly",
+      "location": "Philippines",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-17",
+      "updated": "2026-12-17",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6277318004",
+      "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6277318004",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6280487004",
@@ -1059,12 +1077,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6280487004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6280487004",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6280491004",
@@ -1077,12 +1095,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-03",
-      "updated": "2026-12-03",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6280491004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6280491004",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6280587004",
@@ -1095,12 +1113,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6280587004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6280587004",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6280656004",
@@ -1113,12 +1131,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6280656004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6280656004",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "6284158004",
@@ -1131,12 +1149,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-17",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6284158004",
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6284158004",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     }
   ],
   "ats": "greenhouse",

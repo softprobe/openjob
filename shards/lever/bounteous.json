@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "stale",
   "checked_at": "2026-12-16T17:09:51Z",
-  "failed_at": null,
+  "failed_at": "2026-12-17T12:56:52Z",
   "etag": "W/\"b8b78-ELdeWEQS3GSTGsy2aZTxpjrs4Wo\"",
   "jobs": [
     {

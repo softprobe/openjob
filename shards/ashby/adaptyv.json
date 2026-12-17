@@ -1,30 +1,12 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-16T17:09:51Z",
+  "checked_at": "2026-12-17T12:56:52Z",
   "failed_at": null,
-  "etag": "W/\"job-board:3dbac5f90ad8ffe444dd77a4d0258ae1e3ab66633307dbde200c2ab281300043\"",
+  "etag": "W/\"job-board:119e1342fc7d6dcdbd461ca1dbb7e999da44770fb70734a959aa3a47562aa984\"",
   "jobs": [
     {
-      "id": "042e044a-a9f8-4156-8ec5-b77bfd48d335",
-      "title": "Lab Technician / Research Associate, DNA & Molecular Biology",
-      "company": "Adaptyv",
-      "location": "London",
-      "remote": "onsite",
-      "department": "Biology",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-08",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/042e044a-a9f8-4156-8ec5-b77bfd48d335",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/042e044a-a9f8-4156-8ec5-b77bfd48d335/application",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T17:09:51Z"
-    },
-    {
-      "id": "0990795e-e4bc-4649-ab16-035ff682e91d",
-      "title": "Lab Technician / Research Associate, DNA & Molecular Biology",
+      "id": "075d1d84-810f-4143-8743-8ee0f2679a06",
+      "title": "Senior Scientist, Production",
       "company": "Adaptyv",
       "location": "Lausanne",
       "remote": "onsite",
@@ -32,13 +14,13 @@
       "employment_type": "FULL_TIME",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-12-08",
+      "posted": "2026-12-17",
       "updated": "",
       "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/0990795e-e4bc-4649-ab16-035ff682e91d",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/0990795e-e4bc-4649-ab16-035ff682e91d/application",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/075d1d84-810f-4143-8743-8ee0f2679a06",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/075d1d84-810f-4143-8743-8ee0f2679a06/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "0cd63584-35d7-4356-be16-d6efeda118ef",
@@ -56,7 +38,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/0cd63584-35d7-4356-be16-d6efeda118ef",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/0cd63584-35d7-4356-be16-d6efeda118ef/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "15a5a280-7fc9-4800-8a09-48184eb41da9",
@@ -74,43 +56,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/15a5a280-7fc9-4800-8a09-48184eb41da9",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/15a5a280-7fc9-4800-8a09-48184eb41da9/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
-    },
-    {
-      "id": "181fc5b0-b891-4342-9ac5-d87e2e315122",
-      "title": "Scientist, Protein Expression & Purification",
-      "company": "Adaptyv",
-      "location": "Lausanne",
-      "remote": "onsite",
-      "department": "Biology",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-19",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/181fc5b0-b891-4342-9ac5-d87e2e315122",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/181fc5b0-b891-4342-9ac5-d87e2e315122/application",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
-    },
-    {
-      "id": "25d39949-9c4d-467b-9e0c-63be0706e2e5",
-      "title": "Bioengineer, Binding Assays",
-      "company": "Adaptyv",
-      "location": "London",
-      "remote": "onsite",
-      "department": "Biology",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-08",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/25d39949-9c4d-467b-9e0c-63be0706e2e5",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/25d39949-9c4d-467b-9e0c-63be0706e2e5/application",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "264e3a54-8b7a-4cef-9a40-227698d4e4fb",
@@ -128,79 +74,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/264e3a54-8b7a-4cef-9a40-227698d4e4fb",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/264e3a54-8b7a-4cef-9a40-227698d4e4fb/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
-    },
-    {
-      "id": "2e7d1bc6-42ff-4716-92e9-bacb8b62bb0d",
-      "title": "Bioengineer, Protein Characterization",
-      "company": "Adaptyv",
-      "location": "London",
-      "remote": "onsite",
-      "department": "Biology",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-08",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/2e7d1bc6-42ff-4716-92e9-bacb8b62bb0d",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/2e7d1bc6-42ff-4716-92e9-bacb8b62bb0d/application",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T17:09:51Z"
-    },
-    {
-      "id": "30e6bbb8-4bcc-4735-bce4-a6c7a9699e33",
-      "title": "Cell Culture Engineer",
-      "company": "Adaptyv",
-      "location": "Lausanne",
-      "remote": "onsite",
-      "department": "Biology",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-13",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/30e6bbb8-4bcc-4735-bce4-a6c7a9699e33",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/30e6bbb8-4bcc-4735-bce4-a6c7a9699e33/application",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
-    },
-    {
-      "id": "32b4fe9e-cd0a-4600-bea3-2fe44ff781fb",
-      "title": "Senior Scientist, Production",
-      "company": "Adaptyv",
-      "location": "Lausanne",
-      "remote": "onsite",
-      "department": "Biology",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-19",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/32b4fe9e-cd0a-4600-bea3-2fe44ff781fb",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/32b4fe9e-cd0a-4600-bea3-2fe44ff781fb/application",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
-    },
-    {
-      "id": "3660493b-abdd-4e39-8217-e3acea9b8ea7",
-      "title": "Lab Technician / Research Associate, Protein Expression & Purification",
-      "company": "Adaptyv",
-      "location": "Lausanne",
-      "remote": "onsite",
-      "department": "Biology",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-08",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/3660493b-abdd-4e39-8217-e3acea9b8ea7",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/3660493b-abdd-4e39-8217-e3acea9b8ea7/application",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "3cc2c8ea-7973-46a8-8f6c-a8ec461437e1",
@@ -218,7 +92,25 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/3cc2c8ea-7973-46a8-8f6c-a8ec461437e1",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/3cc2c8ea-7973-46a8-8f6c-a8ec461437e1/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
+    },
+    {
+      "id": "5364fbac-e4ea-4abe-a77f-196ae9b816e9",
+      "title": "Forward Deployed Scientist",
+      "company": "Adaptyv",
+      "location": "London",
+      "remote": "onsite",
+      "department": "Biology",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-17",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/5364fbac-e4ea-4abe-a77f-196ae9b816e9",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/5364fbac-e4ea-4abe-a77f-196ae9b816e9/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "558ada04-914f-493f-a2ef-9aad547b3def",
@@ -236,25 +128,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/558ada04-914f-493f-a2ef-9aad547b3def",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/558ada04-914f-493f-a2ef-9aad547b3def/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
-    },
-    {
-      "id": "5cd87a16-59de-47da-a9b2-94daeaab1daa",
-      "title": "Lab Technician / Research Associate, Enzyme Assays",
-      "company": "Adaptyv",
-      "location": "Lausanne",
-      "remote": "onsite",
-      "department": "Biology",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-08",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/5cd87a16-59de-47da-a9b2-94daeaab1daa",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/5cd87a16-59de-47da-a9b2-94daeaab1daa/application",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "624170d8-3cee-4859-a1ea-e74658d0b50c",
@@ -272,7 +146,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/624170d8-3cee-4859-a1ea-e74658d0b50c",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/624170d8-3cee-4859-a1ea-e74658d0b50c/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "66157a9c-61ed-40a1-b7cf-1b95e27828d2",
@@ -290,7 +164,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/66157a9c-61ed-40a1-b7cf-1b95e27828d2",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/66157a9c-61ed-40a1-b7cf-1b95e27828d2/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "67bfe7a8-7a57-4643-8c20-a8516a1462f8",
@@ -308,25 +182,25 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/67bfe7a8-7a57-4643-8c20-a8516a1462f8",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/67bfe7a8-7a57-4643-8c20-a8516a1462f8/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
-      "id": "6dbe734e-2c04-4db1-b77b-e1ed142abef5",
+      "id": "67dbe6f4-222b-41ae-aa38-b971cfe44e7f",
       "title": "Lab Technician / Research Associate, Protein Expression & Purification",
       "company": "Adaptyv",
-      "location": "London",
+      "location": "Lausanne",
       "remote": "onsite",
       "department": "Biology",
       "employment_type": "FULL_TIME",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-12-08",
+      "posted": "2026-12-17",
       "updated": "",
       "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/6dbe734e-2c04-4db1-b77b-e1ed142abef5",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/6dbe734e-2c04-4db1-b77b-e1ed142abef5/application",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/67dbe6f4-222b-41ae-aa38-b971cfe44e7f",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/67dbe6f4-222b-41ae-aa38-b971cfe44e7f/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "71e7b346-1db7-4d87-808d-9abdf615e488",
@@ -344,7 +218,25 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/71e7b346-1db7-4d87-808d-9abdf615e488",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/71e7b346-1db7-4d87-808d-9abdf615e488/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
+    },
+    {
+      "id": "761db769-424a-4ce8-ab71-b85351a4ae93",
+      "title": "Bioengineer, Binding Assays",
+      "company": "Adaptyv",
+      "location": "Lausanne",
+      "remote": "onsite",
+      "department": "Biology",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-17",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/761db769-424a-4ce8-ab71-b85351a4ae93",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/761db769-424a-4ce8-ab71-b85351a4ae93/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "7f8a9526-a956-4e3a-8722-baa21c9abcde",
@@ -362,25 +254,25 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/7f8a9526-a956-4e3a-8722-baa21c9abcde",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/7f8a9526-a956-4e3a-8722-baa21c9abcde/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
-      "id": "88451659-b23b-4f27-a082-2e5635d8126a",
-      "title": "Scientist, Binding Kinetics",
+      "id": "870f55ee-d58d-4fb7-9632-e52c21f2b0fd",
+      "title": "Lab Technician / Research Associate, DNA & Molecular Biology",
       "company": "Adaptyv",
-      "location": "Lausanne",
+      "location": "London",
       "remote": "onsite",
       "department": "Biology",
       "employment_type": "FULL_TIME",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-10-19",
+      "posted": "2026-12-17",
       "updated": "",
       "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/88451659-b23b-4f27-a082-2e5635d8126a",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/88451659-b23b-4f27-a082-2e5635d8126a/application",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/870f55ee-d58d-4fb7-9632-e52c21f2b0fd",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/870f55ee-d58d-4fb7-9632-e52c21f2b0fd/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "8e67b2b8-0cff-4dcf-96c2-572926ffeb73",
@@ -398,29 +290,47 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/8e67b2b8-0cff-4dcf-96c2-572926ffeb73",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/8e67b2b8-0cff-4dcf-96c2-572926ffeb73/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
-      "id": "9196b535-70c5-48f3-9607-6c259d10f6f3",
+      "id": "93873191-66d2-468d-b2a3-471be44409bd",
       "title": "Bioengineer, Protein Characterization",
       "company": "Adaptyv",
-      "location": "Lausanne",
+      "location": "London",
       "remote": "onsite",
       "department": "Biology",
       "employment_type": "FULL_TIME",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-12-08",
+      "posted": "2026-12-17",
       "updated": "",
       "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/9196b535-70c5-48f3-9607-6c259d10f6f3",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/9196b535-70c5-48f3-9607-6c259d10f6f3/application",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/93873191-66d2-468d-b2a3-471be44409bd",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/93873191-66d2-468d-b2a3-471be44409bd/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
-      "id": "9bfcccdb-8d60-4766-9600-295e0440349d",
-      "title": "Intern, Molecular Biology",
+      "id": "a640ea59-e085-47a8-999c-9da532da38a6",
+      "title": "Bioengineer, Binding Assays",
+      "company": "Adaptyv",
+      "location": "London",
+      "remote": "onsite",
+      "department": "Biology",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-17",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/a640ea59-e085-47a8-999c-9da532da38a6",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/a640ea59-e085-47a8-999c-9da532da38a6/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
+    },
+    {
+      "id": "a8af1b61-cb8f-423d-9664-69c5dcbf618c",
+      "title": "Scientist, Protein Expression & Purification",
       "company": "Adaptyv",
       "location": "Lausanne",
       "remote": "onsite",
@@ -428,31 +338,13 @@
       "employment_type": "FULL_TIME",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-10-19",
+      "posted": "2026-12-17",
       "updated": "",
       "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/9bfcccdb-8d60-4766-9600-295e0440349d",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/9bfcccdb-8d60-4766-9600-295e0440349d/application",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
-    },
-    {
-      "id": "a6f40152-e49c-4bdd-a0cd-650776b785b9",
-      "title": "Lab Technician, Lab Operations",
-      "company": "Adaptyv",
-      "location": "Lausanne",
-      "remote": "onsite",
-      "department": "Biology",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-19",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/a6f40152-e49c-4bdd-a0cd-650776b785b9",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/a6f40152-e49c-4bdd-a0cd-650776b785b9/application",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/a8af1b61-cb8f-423d-9664-69c5dcbf618c",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/a8af1b61-cb8f-423d-9664-69c5dcbf618c/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "a95097a3-8f00-433c-812e-9b646165d4a6",
@@ -470,7 +362,25 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/a95097a3-8f00-433c-812e-9b646165d4a6",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/a95097a3-8f00-433c-812e-9b646165d4a6/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
+    },
+    {
+      "id": "ab03c402-cd3e-4396-9cc5-b6ece208e13b",
+      "title": "Lab Technician, Lab Operations",
+      "company": "Adaptyv",
+      "location": "Lausanne",
+      "remote": "onsite",
+      "department": "Biology",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-17",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/ab03c402-cd3e-4396-9cc5-b6ece208e13b",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/ab03c402-cd3e-4396-9cc5-b6ece208e13b/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "aff79f6b-278a-43f4-8b62-1bd8b9422a2a",
@@ -488,7 +398,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/aff79f6b-278a-43f4-8b62-1bd8b9422a2a",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/aff79f6b-278a-43f4-8b62-1bd8b9422a2a/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "b0644880-ba6d-4a92-bdb1-372926d0f637",
@@ -506,11 +416,11 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/b0644880-ba6d-4a92-bdb1-372926d0f637",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/b0644880-ba6d-4a92-bdb1-372926d0f637/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
-      "id": "b2312743-326f-465a-8561-8b5ffe2dc3f3",
-      "title": "Bioengineer, Binding Assays",
+      "id": "b5c8ec81-1b6c-4072-9b89-a0212c3bf9c1",
+      "title": "Bioengineer, Protein Characterization",
       "company": "Adaptyv",
       "location": "Lausanne",
       "remote": "onsite",
@@ -518,49 +428,13 @@
       "employment_type": "FULL_TIME",
       "salary_text": "",
       "salary_source": "",
-      "posted": "2026-12-08",
+      "posted": "2026-12-17",
       "updated": "",
       "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/b2312743-326f-465a-8561-8b5ffe2dc3f3",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/b2312743-326f-465a-8561-8b5ffe2dc3f3/application",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T17:09:51Z"
-    },
-    {
-      "id": "b2c2a4af-0f45-42fe-a1a9-cac27072a79b",
-      "title": "Lab Technician / Research Associate, Developability",
-      "company": "Adaptyv",
-      "location": "Lausanne",
-      "remote": "onsite",
-      "department": "Biology",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-08",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/b2c2a4af-0f45-42fe-a1a9-cac27072a79b",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/b2c2a4af-0f45-42fe-a1a9-cac27072a79b/application",
-      "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-16T17:09:51Z"
-    },
-    {
-      "id": "b3342c86-3661-4221-a7cf-ad59208dccf7",
-      "title": "Forward Deployed Scientist",
-      "company": "Adaptyv",
-      "location": "London",
-      "remote": "onsite",
-      "department": "Biology",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-12",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/adaptyv/b3342c86-3661-4221-a7cf-ad59208dccf7",
-      "apply_url": "https://jobs.ashbyhq.com/adaptyv/b3342c86-3661-4221-a7cf-ad59208dccf7/application",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/b5c8ec81-1b6c-4072-9b89-a0212c3bf9c1",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/b5c8ec81-1b6c-4072-9b89-a0212c3bf9c1/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "ba00389d-8530-4902-8636-42ec80f96503",
@@ -578,7 +452,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/ba00389d-8530-4902-8636-42ec80f96503",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/ba00389d-8530-4902-8636-42ec80f96503/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "c47da44c-2bc6-4cf2-8a3e-e3d390074213",
@@ -596,7 +470,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/c47da44c-2bc6-4cf2-8a3e-e3d390074213",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/c47da44c-2bc6-4cf2-8a3e-e3d390074213/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "ccddb521-28db-436e-950f-97fb464c2549",
@@ -614,7 +488,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/ccddb521-28db-436e-950f-97fb464c2549",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/ccddb521-28db-436e-950f-97fb464c2549/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "cce5e244-1e74-4018-b225-c58112574db5",
@@ -632,7 +506,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/cce5e244-1e74-4018-b225-c58112574db5",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/cce5e244-1e74-4018-b225-c58112574db5/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "cf3cc792-16d2-4370-a9e8-091380fff318",
@@ -650,7 +524,25 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/cf3cc792-16d2-4370-a9e8-091380fff318",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/cf3cc792-16d2-4370-a9e8-091380fff318/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
+    },
+    {
+      "id": "d2a62996-fca0-4caf-8db2-01e94e4ea888",
+      "title": "Intern, Molecular Biology",
+      "company": "Adaptyv",
+      "location": "Lausanne",
+      "remote": "onsite",
+      "department": "Biology",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-17",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/d2a62996-fca0-4caf-8db2-01e94e4ea888",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/d2a62996-fca0-4caf-8db2-01e94e4ea888/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "d2f42399-54b0-4262-bf85-d173cb21bbaf",
@@ -668,7 +560,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/d2f42399-54b0-4262-bf85-d173cb21bbaf",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/d2f42399-54b0-4262-bf85-d173cb21bbaf/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "d490ee05-1c8f-464f-978a-f67467ed3f4e",
@@ -686,7 +578,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/d490ee05-1c8f-464f-978a-f67467ed3f4e",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/d490ee05-1c8f-464f-978a-f67467ed3f4e/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "db44407e-14c1-47ae-a561-3409b806d334",
@@ -704,7 +596,61 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/db44407e-14c1-47ae-a561-3409b806d334",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/db44407e-14c1-47ae-a561-3409b806d334/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
+    },
+    {
+      "id": "e8881e89-a470-43ab-8fd8-2a47bff9773a",
+      "title": "Lab Technician / Research Associate, Developability",
+      "company": "Adaptyv",
+      "location": "Lausanne",
+      "remote": "onsite",
+      "department": "Biology",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-17",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/e8881e89-a470-43ab-8fd8-2a47bff9773a",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/e8881e89-a470-43ab-8fd8-2a47bff9773a/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
+    },
+    {
+      "id": "eab25b04-40f0-4fc2-a40a-4c77f289fe51",
+      "title": "Lab Technician / Research Associate, DNA & Molecular Biology",
+      "company": "Adaptyv",
+      "location": "Lausanne",
+      "remote": "onsite",
+      "department": "Biology",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-17",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/eab25b04-40f0-4fc2-a40a-4c77f289fe51",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/eab25b04-40f0-4fc2-a40a-4c77f289fe51/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
+    },
+    {
+      "id": "eb22ef01-b5a4-49ea-84d2-d3631975496e",
+      "title": "Lab Technician / Research Associate, Enzyme Assays",
+      "company": "Adaptyv",
+      "location": "Lausanne",
+      "remote": "onsite",
+      "department": "Biology",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-17",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/eb22ef01-b5a4-49ea-84d2-d3631975496e",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/eb22ef01-b5a4-49ea-84d2-d3631975496e/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "ec9a66de-1538-4922-9141-655d8432e78c",
@@ -722,7 +668,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/ec9a66de-1538-4922-9141-655d8432e78c",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/ec9a66de-1538-4922-9141-655d8432e78c/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "eeaa3a4f-ec6d-42ee-abba-2f781e3f7307",
@@ -740,7 +686,25 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/eeaa3a4f-ec6d-42ee-abba-2f781e3f7307",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/eeaa3a4f-ec6d-42ee-abba-2f781e3f7307/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
+    },
+    {
+      "id": "eec6eb95-4a4e-48f0-876f-015815423c78",
+      "title": "Lab Technician / Research Associate, Protein Expression & Purification",
+      "company": "Adaptyv",
+      "location": "London",
+      "remote": "onsite",
+      "department": "Biology",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-17",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/eec6eb95-4a4e-48f0-876f-015815423c78",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/eec6eb95-4a4e-48f0-876f-015815423c78/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "efd825e2-65a1-4174-ab56-a0e9cad61495",
@@ -758,7 +722,43 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/efd825e2-65a1-4174-ab56-a0e9cad61495",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/efd825e2-65a1-4174-ab56-a0e9cad61495/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
+    },
+    {
+      "id": "f498f9f7-7104-448c-836c-3e755e47bf4c",
+      "title": "Cell Culture Engineer",
+      "company": "Adaptyv",
+      "location": "Lausanne",
+      "remote": "onsite",
+      "department": "Biology",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-17",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/f498f9f7-7104-448c-836c-3e755e47bf4c",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/f498f9f7-7104-448c-836c-3e755e47bf4c/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
+    },
+    {
+      "id": "fa0bd39c-7759-4fe0-94ae-210fc06ba146",
+      "title": "Scientist, Binding Kinetics",
+      "company": "Adaptyv",
+      "location": "Lausanne",
+      "remote": "onsite",
+      "department": "Biology",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-17",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/adaptyv/fa0bd39c-7759-4fe0-94ae-210fc06ba146",
+      "apply_url": "https://jobs.ashbyhq.com/adaptyv/fa0bd39c-7759-4fe0-94ae-210fc06ba146/application",
+      "first_seen": "2026-12-17T12:56:52Z",
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "faedde8a-170f-4253-8d73-48576f99cc34",
@@ -776,7 +776,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/faedde8a-170f-4253-8d73-48576f99cc34",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/faedde8a-170f-4253-8d73-48576f99cc34/application",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     },
     {
       "id": "fdf1a2b3-4ce8-4839-9022-19f5b320d84a",
@@ -794,7 +794,7 @@
       "source_url": "https://jobs.ashbyhq.com/adaptyv/fdf1a2b3-4ce8-4839-9022-19f5b320d84a",
       "apply_url": "https://jobs.ashbyhq.com/adaptyv/fdf1a2b3-4ce8-4839-9022-19f5b320d84a/application",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-16T17:09:51Z"
+      "last_checked": "2026-12-17T12:56:52Z"
     }
   ],
   "ats": "ashby",
