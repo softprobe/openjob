@@ -289,6 +289,7 @@ def _archive_page(key: str, slug: str, title: str, number: int, pages: int, post
             '<link rel="stylesheet" href="../../../style.css">',
             "</head>",
             "<body>",
+            '<a class="skip" href="#results" data-i18n="skipResults">Skip to results</a>',
             '<div class="wrap">',
             '<header class="mast">',
             "<div>",
@@ -311,6 +312,7 @@ def _archive_page(key: str, slug: str, title: str, number: int, pages: int, post
     if next_href:
         head.append(f'<a rel="next" href="{escape(next_href)}" data-i18n="next">Next</a>')
     head.append("</nav>")
+    head.append('<main id="results" tabindex="-1">')
     if posts:
         head.append("<ul>")
         head.extend(item for post in posts if (item := _post_item(post, str(post.get("permalink") or ""))))
@@ -324,6 +326,7 @@ def _archive_page(key: str, slug: str, title: str, number: int, pages: int, post
         head.append(f'<p data-i18n="emptyLead.{escape(key)}">{escape(empty[key])}</p>')
     head.extend(
         [
+            "</main>",
             "</div>",
             '<script src="../../../i18n.js"></script>',
             "</body>",
