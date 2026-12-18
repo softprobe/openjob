@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-17T12:56:52Z",
+  "checked_at": "2026-12-18T12:38:11Z",
   "failed_at": null,
-  "etag": "W/\"e6f153339599c6d4b49d16f0c5e1354a\"",
+  "etag": "W/\"3f4322549e661bb96ac61dc65d3622b2\"",
   "jobs": [
     {
       "id": "8599010002",
@@ -20,61 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/odlesalescareers/jobs/8599010002",
       "apply_url": "https://job-boards.greenhouse.io/odlesalescareers/jobs/8599010002",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-17T12:56:52Z"
-    },
-    {
-      "id": "8925336002",
-      "title": "Law Enforcement Sales Representative",
-      "company": "Odle Sales",
-      "location": "Kansas City, Missouri",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "CONTRACTOR",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-30",
-      "updated": "2026-12-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/odlesalescareers/jobs/8925336002",
-      "apply_url": "https://job-boards.greenhouse.io/odlesalescareers/jobs/8925336002",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-17T12:56:52Z"
-    },
-    {
-      "id": "8925364002",
-      "title": "Law Enforcement Sales Representative",
-      "company": "Odle Sales",
-      "location": "St. Louis, Missouri",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "CONTRACTOR",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-30",
-      "updated": "2026-12-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/odlesalescareers/jobs/8925364002",
-      "apply_url": "https://job-boards.greenhouse.io/odlesalescareers/jobs/8925364002",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-17T12:56:52Z"
-    },
-    {
-      "id": "8925374002",
-      "title": "Law Enforcement Sales Representative",
-      "company": "Odle Sales",
-      "location": "Columbia, Missouri",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "CONTRACTOR",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-30",
-      "updated": "2026-12-09",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/odlesalescareers/jobs/8925374002",
-      "apply_url": "https://job-boards.greenhouse.io/odlesalescareers/jobs/8925374002",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-17T12:56:52Z"
+      "last_checked": "2026-12-18T12:38:11Z"
     }
   ],
   "ats": "greenhouse",

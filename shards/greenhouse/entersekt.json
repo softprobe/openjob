@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-17T12:56:52Z",
+  "checked_at": "2026-12-18T12:38:11Z",
   "failed_at": null,
-  "etag": "W/\"72a309104f41070ad775d22c5d4bfe4b\"",
+  "etag": "W/\"385b7977f667d25bb2507f1ab38059af\"",
   "jobs": [
     {
       "id": "6008895004",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/entersekt/jobs/6008895004",
       "apply_url": "https://job-boards.greenhouse.io/entersekt/jobs/6008895004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-17T12:56:52Z"
+      "last_checked": "2026-12-18T12:38:11Z"
     },
     {
       "id": "6225246004",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/entersekt/jobs/6225246004",
       "apply_url": "https://job-boards.greenhouse.io/entersekt/jobs/6225246004",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-17T12:56:52Z"
+      "last_checked": "2026-12-18T12:38:11Z"
     },
     {
       "id": "6280620004",
@@ -56,7 +56,25 @@
       "source_url": "https://job-boards.greenhouse.io/entersekt/jobs/6280620004",
       "apply_url": "https://job-boards.greenhouse.io/entersekt/jobs/6280620004",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-17T12:56:52Z"
+      "last_checked": "2026-12-18T12:38:11Z"
+    },
+    {
+      "id": "6289395004",
+      "title": "Customer Success Manager",
+      "company": "Entersekt",
+      "location": "Fully Remote, South Africa",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-18",
+      "updated": "2026-12-18",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/entersekt/jobs/6289395004",
+      "apply_url": "https://job-boards.greenhouse.io/entersekt/jobs/6289395004",
+      "first_seen": "2026-12-18T12:38:11Z",
+      "last_checked": "2026-12-18T12:38:11Z"
     }
   ],
   "ats": "greenhouse",
