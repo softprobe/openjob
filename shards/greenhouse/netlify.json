@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-19T11:58:02Z",
+  "checked_at": "2026-12-20T12:06:37Z",
   "failed_at": null,
   "etag": "W/\"70343a578e37310e4e61d8804562fbe3\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/netlify/jobs/4224129002",
       "apply_url": "https://job-boards.greenhouse.io/netlify/jobs/4224129002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-19T11:58:02Z"
+      "last_checked": "2026-12-20T12:06:37Z"
     },
     {
       "id": "8859322002",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/netlify/jobs/8859322002",
       "apply_url": "https://job-boards.greenhouse.io/netlify/jobs/8859322002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-19T11:58:02Z"
+      "last_checked": "2026-12-20T12:06:37Z"
     }
   ],
   "ats": "greenhouse",
