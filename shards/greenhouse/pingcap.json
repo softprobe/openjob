@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-20T12:06:37Z",
+  "checked_at": "2026-12-21T15:06:09Z",
   "failed_at": null,
-  "etag": "W/\"5de1d44ec1a5ca1667baefe6f6a77bd2\"",
+  "etag": "W/\"d368ff933db2aa7036b0303d72fb4d73\"",
   "jobs": [
     {
       "id": "4006525009",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4006525009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4006525009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     },
     {
       "id": "4006526009",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4006526009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4006526009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     },
     {
       "id": "4087978009",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4087978009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4087978009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     },
     {
       "id": "4322459009",
@@ -74,7 +74,25 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4322459009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4322459009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
+    },
+    {
+      "id": "4337325009",
+      "title": "ゲームセールスアカウントマネージャー（Game Sales Account Manager）",
+      "company": "TiDB",
+      "location": "Hybrid - Tokyo",
+      "remote": "hybrid",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-07-29",
+      "updated": "2026-12-21",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4337325009",
+      "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4337325009",
+      "first_seen": "2026-12-21T15:06:09Z",
+      "last_checked": "2026-12-21T15:06:09Z"
     },
     {
       "id": "4404752009",
@@ -92,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4404752009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4404752009",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     },
     {
       "id": "4417468009",
@@ -110,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4417468009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4417468009",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     },
     {
       "id": "4510117009",
@@ -128,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4510117009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4510117009",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     },
     {
       "id": "4516539009",
@@ -146,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4516539009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4516539009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     },
     {
       "id": "4523963009",
@@ -164,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4523963009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4523963009",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     },
     {
       "id": "4527796009",
@@ -182,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4527796009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4527796009",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     },
     {
       "id": "4540151009",
@@ -200,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4540151009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4540151009",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     },
     {
       "id": "4546054009",
@@ -218,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4546054009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4546054009",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     },
     {
       "id": "4547726009",
@@ -236,25 +254,25 @@
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4547726009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4547726009",
       "first_seen": "2026-12-17T12:56:52Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     },
     {
       "id": "4559659009",
       "title": "Senior Manager - Global Support Intelligence",
       "company": "TiDB",
-      "location": "Hybrid - Malaysia; Remote - Hong Kong",
+      "location": "Hybrid - Malaysia; Hybrid - Singapore; Remote - Hong Kong",
       "remote": "hybrid",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/pingcap/jobs/4559659009",
       "apply_url": "https://job-boards.greenhouse.io/pingcap/jobs/4559659009",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     }
   ],
   "ats": "greenhouse",

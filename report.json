@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-20T12:06:37Z",
+  "generated": "2026-12-21T15:06:09Z",
   "publish": true,
   "companies": 369,
-  "jobs": 31945,
+  "jobs": 31617,
   "before": {
-    "greenhouse": 12377,
-    "moka": 14239,
+    "greenhouse": 12369,
+    "moka": 13994,
     "workable": 5,
-    "ashby": 3546,
-    "lever": 1787
+    "ashby": 3543,
+    "lever": 1788
   },
   "after": {
-    "greenhouse": 12369,
-    "ashby": 3543,
-    "lever": 1788,
-    "moka": 14240,
+    "greenhouse": 12341,
+    "ashby": 3541,
+    "lever": 1784,
+    "moka": 13946,
     "workable": 5
   },
   "dropped": [],
@@ -28,6 +28,11 @@
       "ats": "greenhouse",
       "board": "amca",
       "slug": "amca"
+    },
+    {
+      "ats": "moka",
+      "board": "amec",
+      "slug": "amec"
     },
     {
       "ats": "ashby",
@@ -67,6 +72,11 @@
       "slug": "amec"
     },
     {
+      "ats": "lever",
+      "board": "ahschc",
+      "slug": "asian-health-services"
+    },
+    {
       "ats": "ashby",
       "board": "cursor",
       "slug": "cursor"
@@ -85,6 +95,11 @@
       "ats": "greenhouse",
       "board": "xai",
       "slug": "xai"
+    },
+    {
+      "ats": "moka",
+      "board": "zulong",
+      "slug": "zulong"
     }
   ]
 }

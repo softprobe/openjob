@@ -1,27 +1,9 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-20T12:06:37Z",
+  "checked_at": "2026-12-21T15:06:09Z",
   "failed_at": null,
-  "etag": "W/\"48b50a01923e881a22459fa2ad665aa8\"",
+  "etag": "W/\"dc9bdf1302aebc2546f29fd26e2297af\"",
   "jobs": [
-    {
-      "id": "8336735",
-      "title": "Senior Software Engineer II, Cloud Security",
-      "company": "Qualia",
-      "location": "Austin, TX",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-05",
-      "updated": "2026-11-05",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/qualia/jobs/8336735",
-      "apply_url": "https://job-boards.greenhouse.io/qualia/jobs/8336735",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-20T12:06:37Z"
-    },
     {
       "id": "8336737",
       "title": "Engineering Manager 2, Cloud Security",
@@ -38,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/qualia/jobs/8336737",
       "apply_url": "https://job-boards.greenhouse.io/qualia/jobs/8336737",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-20T12:06:37Z"
+      "last_checked": "2026-12-21T15:06:09Z"
     }
   ],
   "ats": "greenhouse",
