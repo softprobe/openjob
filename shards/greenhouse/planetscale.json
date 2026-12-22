@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-21T15:06:09Z",
+  "checked_at": "2026-12-22T13:55:35Z",
   "failed_at": null,
-  "etag": "W/\"b41ecaa21b97a1392faafa238e3904e1\"",
+  "etag": "W/\"046a7d8863eadb5c5cedb0ff82b0d1da\"",
   "jobs": [
     {
       "id": "4052805009",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/planetscale/jobs/4052805009",
       "apply_url": "https://job-boards.greenhouse.io/planetscale/jobs/4052805009",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "4417171009",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/planetscale/jobs/4417171009",
       "apply_url": "https://job-boards.greenhouse.io/planetscale/jobs/4417171009",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "4458342009",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/planetscale/jobs/4458342009",
       "apply_url": "https://job-boards.greenhouse.io/planetscale/jobs/4458342009",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "4473491009",
@@ -74,7 +74,25 @@
       "source_url": "https://job-boards.greenhouse.io/planetscale/jobs/4473491009",
       "apply_url": "https://job-boards.greenhouse.io/planetscale/jobs/4473491009",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
+    },
+    {
+      "id": "4563115009",
+      "title": "Growth Marketer",
+      "company": "PlanetScale",
+      "location": "Remote US",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-21",
+      "updated": "2026-12-21",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/planetscale/jobs/4563115009",
+      "apply_url": "https://job-boards.greenhouse.io/planetscale/jobs/4563115009",
+      "first_seen": "2026-12-22T13:55:35Z",
+      "last_checked": "2026-12-22T13:55:35Z"
     }
   ],
   "ats": "greenhouse",

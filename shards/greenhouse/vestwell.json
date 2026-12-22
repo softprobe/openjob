@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-21T15:06:09Z",
+  "checked_at": "2026-12-22T13:55:35Z",
   "failed_at": null,
-  "etag": "W/\"5504bcebdcff18cb26cb8721b09b0088\"",
+  "etag": "W/\"6493f1cb757db43bbbb9b111901adcf0\"",
   "jobs": [
     {
       "id": "6212756003",
@@ -15,12 +15,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2024-09-19",
-      "updated": "2026-11-25",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/6212756003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/6212756003",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7627350003",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-02-10",
-      "updated": "2026-11-30",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/7627350003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/7627350003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7775230003",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-17",
-      "updated": "2026-12-09",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/7775230003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/7775230003",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7787114003",
@@ -69,30 +69,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-26",
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/7787114003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/7787114003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
-    },
-    {
-      "id": "7787416003",
-      "title": "Manager, Software Engineer (AI)",
-      "company": "Vestwell",
-      "location": "New York, NY | Austin, TX",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-06-30",
-      "updated": "2026-11-17",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/7787416003",
-      "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/7787416003",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7807481003",
@@ -105,12 +87,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/7807481003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/7807481003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7871037003",
@@ -123,12 +105,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/7871037003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/7871037003",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7992906003",
@@ -141,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-11",
-      "updated": "2026-12-09",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/7992906003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/7992906003",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7997292003",
@@ -159,12 +141,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-16",
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/7997292003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/7997292003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7997331003",
@@ -177,12 +159,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-16",
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/7997331003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/7997331003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7998579003",
@@ -195,12 +177,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-17",
-      "updated": "2026-11-20",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/7998579003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/7998579003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8007000003",
@@ -213,12 +195,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-05",
-      "updated": "2026-12-10",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8007000003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8007000003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8028005003",
@@ -231,12 +213,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-14",
-      "updated": "2026-12-09",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8028005003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8028005003",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8039396003",
@@ -249,12 +231,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-23",
-      "updated": "2026-11-23",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8039396003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8039396003",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8039992003",
@@ -267,12 +249,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-21",
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8039992003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8039992003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8046106003",
@@ -285,12 +267,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8046106003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8046106003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8079065003",
@@ -303,12 +285,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-29",
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8079065003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8079065003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8196625003",
@@ -321,12 +303,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8196625003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8196625003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8196645003",
@@ -339,12 +321,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-05",
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8196645003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8196645003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8201517003",
@@ -357,12 +339,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-11",
-      "updated": "2026-11-17",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8201517003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8201517003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8203901003",
@@ -375,12 +357,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-13",
-      "updated": "2026-12-09",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8203901003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8203901003",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8206996003",
@@ -393,12 +375,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-12-02",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8206996003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8206996003",
       "first_seen": "2026-11-17T15:56:57Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8208657003",
@@ -411,12 +393,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-24",
-      "updated": "2026-12-15",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8208657003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8208657003",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8208700003",
@@ -429,12 +411,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-11-29",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8208700003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8208700003",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8209319003",
@@ -447,12 +429,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8209319003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8209319003",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8210979003",
@@ -465,12 +447,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-11-20",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8210979003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8210979003",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8211079003",
@@ -483,12 +465,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8211079003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8211079003",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8215501003",
@@ -501,12 +483,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-09",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8215501003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8215501003",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8217064003",
@@ -519,12 +501,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8217064003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8217064003",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8217068003",
@@ -537,12 +519,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-11-30",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8217068003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8217068003",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8217070003",
@@ -555,12 +537,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-11-30",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8217070003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8217070003",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8225680003",
@@ -573,12 +555,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-04",
-      "updated": "2026-12-16",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8225680003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8225680003",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8239044003",
@@ -591,12 +573,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8239044003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8239044003",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8239078003",
@@ -609,12 +591,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/vestwell/jobs/8239078003",
       "apply_url": "https://job-boards.greenhouse.io/vestwell/jobs/8239078003",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     }
   ],
   "ats": "greenhouse",

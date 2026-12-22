@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-21T15:06:09Z",
+  "checked_at": "2026-12-22T13:55:35Z",
   "failed_at": null,
-  "etag": "W/\"35b5fa2853bdb9e98a198723c549ee6b\"",
+  "etag": "W/\"4a02cf9ff3fa5e16a2dc1566d0615a62\"",
   "jobs": [
     {
       "id": "6671260",
@@ -20,7 +20,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=6671260",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=6671260",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "6899319",
@@ -38,7 +38,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=6899319",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=6899319",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "6948361",
@@ -56,7 +56,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=6948361",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=6948361",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7013739",
@@ -74,7 +74,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7013739",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7013739",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7233187",
@@ -92,7 +92,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7233187",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7233187",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7233212",
@@ -110,7 +110,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7233212",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7233212",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7247309",
@@ -128,7 +128,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7247309",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7247309",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7471202",
@@ -146,7 +146,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7471202",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7471202",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7529446",
@@ -164,7 +164,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7529446",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7529446",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7544049",
@@ -182,25 +182,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7544049",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7544049",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
-    },
-    {
-      "id": "7560775",
-      "title": "Staff Software Engineer, Delegated Administration (Auth0)",
-      "company": "Okta",
-      "location": "Dublin, Ireland",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-02-13",
-      "updated": "2026-12-11",
-      "deadline": "",
-      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7560775",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7560775",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7575679",
@@ -218,25 +200,25 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7575679",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7575679",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7586370",
       "title": "Sr. Commercial Account Executive",
       "company": "Okta",
-      "location": "Mexico",
+      "location": "Uruguay",
       "remote": "unspecified",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-02-04",
-      "updated": "2026-12-17",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7586370",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7586370",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7593555",
@@ -254,7 +236,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7593555",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7593555",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7599312",
@@ -272,7 +254,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7599312",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7607491",
@@ -290,7 +272,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7607491",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7607491",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7617976",
@@ -308,7 +290,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7617976",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7617976",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7626222",
@@ -326,7 +308,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7626222",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7626222",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7660357",
@@ -339,12 +321,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-02-27",
-      "updated": "2026-12-15",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7660357",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7660357",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7696955",
@@ -362,7 +344,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7696955",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7696955",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7741663",
@@ -380,7 +362,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7741663",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7741663",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7744555",
@@ -398,7 +380,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7744555",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7744555",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7765038",
@@ -416,7 +398,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7765038",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7765038",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7781674",
@@ -434,7 +416,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7781674",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7781674",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7821050",
@@ -452,7 +434,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7821050",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7821050",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7821640",
@@ -470,7 +452,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7821640",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7821640",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7831189",
@@ -488,7 +470,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7831189",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7831189",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7834352",
@@ -506,7 +488,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7834352",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7834352",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7849955",
@@ -524,7 +506,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7849955",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7849955",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7860180",
@@ -542,7 +524,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7860180",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7860180",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7882676",
@@ -560,7 +542,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7882676",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7882676",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7905576",
@@ -578,7 +560,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7905576",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7905576",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7936541",
@@ -596,7 +578,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7936541",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7936541",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7960157",
@@ -614,7 +596,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7960157",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7960157",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7982838",
@@ -632,25 +614,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7982838",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7982838",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-21T15:06:09Z"
-    },
-    {
-      "id": "7988286",
-      "title": "Strategic Account Executive UK/I",
-      "company": "Okta",
-      "location": "London, United Kingdom",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-06-10",
-      "updated": "2026-12-11",
-      "deadline": "",
-      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7988286",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7988286",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7992071",
@@ -668,7 +632,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7992071",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7992071",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "7992342",
@@ -686,7 +650,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7992342",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7992342",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8007091",
@@ -704,7 +668,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8007091",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8007091",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8022189",
@@ -722,7 +686,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022189",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022189",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8022950",
@@ -735,12 +699,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022950",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022950",
       "first_seen": "2026-12-16T17:09:51Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8022979",
@@ -758,7 +722,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022979",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8022979",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8036390",
@@ -776,7 +740,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8036390",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8036390",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8039085",
@@ -794,7 +758,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039085",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8039368",
@@ -812,7 +776,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039368",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8039368",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8054427",
@@ -830,7 +794,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8054427",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8054427",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8056218",
@@ -848,7 +812,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8056218",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8056218",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8059294",
@@ -866,7 +830,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8059294",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8059294",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8069707",
@@ -884,7 +848,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8069707",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8069707",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8071442",
@@ -902,7 +866,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8071442",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8071442",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8071448",
@@ -920,25 +884,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8071448",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8071448",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
-    },
-    {
-      "id": "8072515",
-      "title": "Senior Product Manager - Auth0",
-      "company": "Okta",
-      "location": "Bellevue, Washington; Chicago, Illinois; New York, New York; Toronto, Ontario, Canada; Washington, DC",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-07-28",
-      "updated": "2026-12-11",
-      "deadline": "",
-      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8072515",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8072515",
-      "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8073062",
@@ -956,7 +902,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8073062",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8073062",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8073066",
@@ -974,7 +920,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8073066",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8073066",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8074824",
@@ -992,7 +938,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8074824",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8074824",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8079016",
@@ -1010,7 +956,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8079016",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8079016",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8081016",
@@ -1028,7 +974,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8081016",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8081016",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8081732",
@@ -1046,7 +992,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8081732",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8081732",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8087739",
@@ -1064,7 +1010,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8087739",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8087739",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8088417",
@@ -1082,7 +1028,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8088417",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8088417",
       "first_seen": "2026-12-12T22:04:29Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8090536",
@@ -1100,7 +1046,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8090536",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8090536",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8094082",
@@ -1118,7 +1064,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8094082",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8094082",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8097489",
@@ -1131,12 +1077,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-31",
-      "updated": "2026-12-11",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8097489",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8097489",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8102369",
@@ -1154,7 +1100,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8102369",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8102369",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8107083",
@@ -1172,7 +1118,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8107083",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8107083",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8110864",
@@ -1190,7 +1136,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8110864",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8110864",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8112913",
@@ -1208,7 +1154,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8112913",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8112913",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8113501",
@@ -1226,7 +1172,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8113501",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8113501",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8130056",
@@ -1244,7 +1190,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8130056",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8130056",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8139694",
@@ -1262,7 +1208,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8139694",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8139694",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8139707",
@@ -1280,7 +1226,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8139707",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8139707",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8143141",
@@ -1298,7 +1244,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8143141",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8143141",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8147075",
@@ -1316,7 +1262,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8147075",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8147075",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8154916",
@@ -1334,7 +1280,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8154916",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8154916",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8155421",
@@ -1352,7 +1298,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8155421",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8155421",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8156825",
@@ -1370,7 +1316,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8156825",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8156825",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8161278",
@@ -1388,7 +1334,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8161278",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8161278",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8162877",
@@ -1406,7 +1352,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8162877",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8162877",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8164066",
@@ -1424,7 +1370,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8164066",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8164066",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8168822",
@@ -1442,7 +1388,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8168822",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8168822",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8176095",
@@ -1460,7 +1406,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8176095",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8176095",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8176587",
@@ -1478,7 +1424,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8176587",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8176587",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8178030",
@@ -1496,7 +1442,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8178030",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8178030",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8184826",
@@ -1514,7 +1460,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8184826",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8184826",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8185311",
@@ -1532,7 +1478,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8185311",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8185311",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8186804",
@@ -1550,7 +1496,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8186804",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8186804",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8190028",
@@ -1568,7 +1514,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8190028",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8190028",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8203481",
@@ -1586,7 +1532,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8203481",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8203481",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8203628",
@@ -1604,7 +1550,25 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8203628",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8203628",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
+    },
+    {
+      "id": "8204938",
+      "title": "Marketing Analytics Manager",
+      "company": "Okta",
+      "location": "Bellevue, WA, United States; Chicago, Illinois, United States",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-09-15",
+      "updated": "2026-12-21",
+      "deadline": "",
+      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8204938",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8204938",
+      "first_seen": "2026-12-22T13:55:35Z",
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8208369",
@@ -1622,7 +1586,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8208369",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8208369",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8209123",
@@ -1640,7 +1604,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8209123",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8209123",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8210784",
@@ -1658,7 +1622,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8210784",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8210784",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8210915",
@@ -1676,7 +1640,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8210915",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8210915",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8212358",
@@ -1694,7 +1658,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8212358",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8212358",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8213700",
@@ -1712,7 +1676,25 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8213700",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8213700",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
+    },
+    {
+      "id": "8213755",
+      "title": "Senior Product Manager - Okta Identity Governance",
+      "company": "Okta",
+      "location": "San Francisco, CA, United States",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-10-01",
+      "updated": "2026-12-21",
+      "deadline": "",
+      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8213755",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8213755",
+      "first_seen": "2026-12-22T13:55:35Z",
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8220226",
@@ -1730,7 +1712,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8220226",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8220226",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8220791",
@@ -1748,7 +1730,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8220791",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8220791",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8222505",
@@ -1766,7 +1748,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8222505",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8222505",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8223817",
@@ -1784,7 +1766,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8223817",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8223817",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8229326",
@@ -1802,7 +1784,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8229326",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8229326",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8229910",
@@ -1820,7 +1802,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8229910",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8229910",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8230852",
@@ -1838,7 +1820,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8230852",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8230852",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8236496",
@@ -1856,7 +1838,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236496",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236496",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8236508",
@@ -1874,7 +1856,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236508",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236508",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8236530",
@@ -1892,7 +1874,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236530",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236530",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8236758",
@@ -1910,7 +1892,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236758",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8236758",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8237524",
@@ -1928,7 +1910,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237524",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237524",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8237676",
@@ -1946,7 +1928,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237676",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237676",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8237681",
@@ -1964,7 +1946,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237681",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237681",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8237695",
@@ -1982,7 +1964,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237695",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237695",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8237969",
@@ -2000,7 +1982,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237969",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237969",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8239244",
@@ -2018,7 +2000,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8239244",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8239244",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8240685",
@@ -2036,7 +2018,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8240685",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8240685",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8242227",
@@ -2054,7 +2036,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242227",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242227",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8242296",
@@ -2072,7 +2054,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242296",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242296",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8242386",
@@ -2090,7 +2072,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242386",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242386",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8242449",
@@ -2108,7 +2090,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242449",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242449",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8242975",
@@ -2126,7 +2108,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242975",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242975",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8242984",
@@ -2144,7 +2126,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242984",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242984",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8243128",
@@ -2162,7 +2144,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243128",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243128",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8243981",
@@ -2180,7 +2162,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243981",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243981",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8243989",
@@ -2198,7 +2180,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243989",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243989",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8243997",
@@ -2216,7 +2198,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243997",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8243997",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8245298",
@@ -2234,7 +2216,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8245298",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8245298",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8248427",
@@ -2252,7 +2234,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8248427",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8248427",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8248830",
@@ -2270,7 +2252,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8248830",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8248830",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8250518",
@@ -2288,7 +2270,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8250518",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8250518",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8255907",
@@ -2306,7 +2288,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8255907",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8255907",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8258366",
@@ -2324,7 +2306,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8258366",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8258366",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8258402",
@@ -2342,7 +2324,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8258402",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8258402",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8262963",
@@ -2360,7 +2342,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8262963",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8262963",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8264443",
@@ -2378,7 +2360,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8264443",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8264443",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8266577",
@@ -2396,7 +2378,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8266577",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8266577",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8267278",
@@ -2414,7 +2396,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8267278",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8267278",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8267556",
@@ -2432,7 +2414,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8267556",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8267556",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8268917",
@@ -2450,7 +2432,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8268917",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8268917",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8269057",
@@ -2468,7 +2450,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8269057",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8269057",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8281941",
@@ -2486,7 +2468,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8281941",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8281941",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8284216",
@@ -2504,7 +2486,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8284216",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8284216",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8287639",
@@ -2522,7 +2504,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287639",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287639",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8287671",
@@ -2540,7 +2522,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287671",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287671",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8287809",
@@ -2558,7 +2540,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287809",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287809",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8287817",
@@ -2576,7 +2558,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287817",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8287817",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8288022",
@@ -2594,7 +2576,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288022",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288022",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8288476",
@@ -2612,7 +2594,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288476",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288476",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8288478",
@@ -2630,25 +2612,25 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288478",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8288478",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
-      "id": "8289582",
+      "id": "8289576",
       "title": "Strategic Account Executive",
       "company": "Okta",
-      "location": "Chicago, Illinois, United States",
-      "remote": "unspecified",
+      "location": "California Remote",
+      "remote": "remote",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-16",
-      "updated": "2026-12-15",
+      "updated": "2026-12-21",
       "deadline": "",
-      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289582",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289582",
-      "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289576",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289576",
+      "first_seen": "2026-12-22T13:55:35Z",
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8289589",
@@ -2666,7 +2648,25 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289589",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289589",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
+    },
+    {
+      "id": "8289602",
+      "title": "Strategic Account Executive",
+      "company": "Okta",
+      "location": "New York, New York, United States",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-10-16",
+      "updated": "2026-12-21",
+      "deadline": "",
+      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289602",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289602",
+      "first_seen": "2026-12-22T13:55:35Z",
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8289604",
@@ -2684,7 +2684,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289604",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289604",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8289804",
@@ -2702,7 +2702,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289804",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289804",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8289819",
@@ -2720,25 +2720,25 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289819",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289819",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8289887",
       "title": "Strategic Account Executive, Auth0",
       "company": "Okta",
-      "location": "Connecticut Remote; New Jersey Remote; New York, New York, United States; Pennsylvania Remote",
+      "location": "Chicago, Illinois, United States; Florida Remote; Georgia Remote; North Carolina Remote",
       "remote": "remote",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-16",
-      "updated": "2026-12-18",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289887",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289887",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8289910",
@@ -2756,7 +2756,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289910",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8289910",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8292718",
@@ -2774,7 +2774,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8292718",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8292718",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8293675",
@@ -2792,25 +2792,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8293675",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8293675",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
-    },
-    {
-      "id": "8300291",
-      "title": "Partner Strategy & Operations Manager - EMEA",
-      "company": "Okta",
-      "location": "Dublin, Ireland",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-21",
-      "updated": "2026-12-11",
-      "deadline": "",
-      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8300291",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8300291",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8300397",
@@ -2828,7 +2810,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8300397",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8300397",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8301847",
@@ -2846,7 +2828,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8301847",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8301847",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8303054",
@@ -2859,12 +2841,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-12-11",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8303054",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8303054",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8306620",
@@ -2882,43 +2864,25 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8306620",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8306620",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8311018",
       "title": "Senior Product Designer - Enterprise Security",
       "company": "Okta",
-      "location": "Dublin; Toronto, ON, Canada",
+      "location": "Toronto, ON, Canada",
       "remote": "unspecified",
       "department": "",
       "employment_type": "",
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-26",
-      "updated": "2026-12-18",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8311018",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8311018",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
-    },
-    {
-      "id": "8312605",
-      "title": "Manager, Customer Identity, Security Engineering",
-      "company": "Okta",
-      "location": "Bengaluru, India",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-02",
-      "updated": "2026-12-11",
-      "deadline": "",
-      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8312605",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8312605",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8314936",
@@ -2936,7 +2900,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8314936",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8314936",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8317558",
@@ -2954,7 +2918,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8317558",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8317558",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8317731",
@@ -2972,7 +2936,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8317731",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8317731",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8319247",
@@ -2990,7 +2954,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8319247",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8319247",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8323989",
@@ -3008,7 +2972,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8323989",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8323989",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8325962",
@@ -3026,7 +2990,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8325962",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8325962",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8329646",
@@ -3044,7 +3008,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8329646",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8329646",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8331195",
@@ -3062,7 +3026,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8331195",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8331195",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8331368",
@@ -3080,7 +3044,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8331368",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8331368",
       "first_seen": "2026-12-17T12:56:52Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8332521",
@@ -3098,7 +3062,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8332521",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8332521",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8333120",
@@ -3116,7 +3080,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8333120",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8333120",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8333990",
@@ -3134,7 +3098,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8333990",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8333990",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8335184",
@@ -3152,7 +3116,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8335184",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8335184",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8335959",
@@ -3170,7 +3134,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8335959",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8335959",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8336713",
@@ -3188,7 +3152,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8336713",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8336713",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8336985",
@@ -3206,7 +3170,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8336985",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8336985",
       "first_seen": "2026-11-16T15:39:28Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8345801",
@@ -3224,7 +3188,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8345801",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8345801",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8347758",
@@ -3242,7 +3206,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8347758",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8347758",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8351083",
@@ -3260,7 +3224,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351083",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351083",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8351216",
@@ -3278,7 +3242,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351216",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351216",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8351226",
@@ -3296,7 +3260,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351226",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351226",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8351304",
@@ -3314,7 +3278,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351304",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351304",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8351434",
@@ -3332,7 +3296,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351434",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351434",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8351641",
@@ -3350,7 +3314,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351641",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8351641",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8353207",
@@ -3368,7 +3332,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8353207",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8353207",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8354795",
@@ -3386,7 +3350,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354795",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354795",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8354829",
@@ -3404,7 +3368,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354829",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354829",
       "first_seen": "2026-11-16T15:39:28Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8354832",
@@ -3422,7 +3386,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354832",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8354832",
       "first_seen": "2026-12-16T17:09:51Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8356549",
@@ -3440,7 +3404,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8356549",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8356549",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8356592",
@@ -3458,7 +3422,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8356592",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8356592",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8358096",
@@ -3476,7 +3440,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8358096",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8358096",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8358102",
@@ -3494,7 +3458,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8358102",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8358102",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8358353",
@@ -3512,7 +3476,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8358353",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8358353",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8359831",
@@ -3530,7 +3494,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359831",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359831",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8359838",
@@ -3548,7 +3512,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359838",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359838",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8359853",
@@ -3566,7 +3530,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359853",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359853",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8359861",
@@ -3584,7 +3548,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359861",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359861",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8359871",
@@ -3602,7 +3566,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359871",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359871",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8359921",
@@ -3620,7 +3584,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359921",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359921",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8359929",
@@ -3638,7 +3602,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359929",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359929",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8359934",
@@ -3656,7 +3620,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359934",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359934",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8359941",
@@ -3674,7 +3638,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359941",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359941",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8359949",
@@ -3692,7 +3656,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359949",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359949",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8359953",
@@ -3710,7 +3674,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359953",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359953",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8360107",
@@ -3728,7 +3692,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8360107",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8360107",
       "first_seen": "2026-11-22T14:31:17Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8373834",
@@ -3746,7 +3710,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8373834",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8373834",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8374832",
@@ -3764,7 +3728,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8374832",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8374832",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8377182",
@@ -3782,7 +3746,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8377182",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8377182",
       "first_seen": "2026-11-16T15:39:28Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8378013",
@@ -3800,7 +3764,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8378013",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8378013",
       "first_seen": "2026-11-17T15:56:57Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8379112",
@@ -3818,7 +3782,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8379112",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8379112",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8384001",
@@ -3836,7 +3800,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384001",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384001",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8384022",
@@ -3854,7 +3818,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384022",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384022",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8384032",
@@ -3872,7 +3836,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384032",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8384032",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8385692",
@@ -3890,7 +3854,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385692",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385692",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8385706",
@@ -3908,7 +3872,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385706",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385706",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8385710",
@@ -3926,7 +3890,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385710",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385710",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8385852",
@@ -3944,7 +3908,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385852",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385852",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8385863",
@@ -3962,7 +3926,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385863",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8385863",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8395428",
@@ -3980,7 +3944,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8395428",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8395428",
       "first_seen": "2026-11-17T15:56:57Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8395735",
@@ -3998,7 +3962,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8395735",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8395735",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8396146",
@@ -4016,7 +3980,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396146",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396146",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8396674",
@@ -4034,7 +3998,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396674",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396674",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8396710",
@@ -4052,7 +4016,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396710",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396710",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8396722",
@@ -4070,7 +4034,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396722",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396722",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8396726",
@@ -4088,7 +4052,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396726",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396726",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8396761",
@@ -4106,7 +4070,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396761",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8396761",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8397952",
@@ -4124,7 +4088,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8397952",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8397952",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8397964",
@@ -4142,7 +4106,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8397964",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8397964",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8398418",
@@ -4160,7 +4124,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8398418",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8398418",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8398497",
@@ -4178,7 +4142,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8398497",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8398497",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8401257",
@@ -4196,7 +4160,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401257",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401257",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8401324",
@@ -4214,7 +4178,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401324",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401324",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8401378",
@@ -4232,7 +4196,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401378",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8401378",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8403496",
@@ -4245,12 +4209,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-19",
-      "updated": "2026-12-19",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8403496",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8403496",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8404661",
@@ -4268,7 +4232,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8404661",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8404661",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8404911",
@@ -4286,7 +4250,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8404911",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8404911",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8405177",
@@ -4304,7 +4268,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405177",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405177",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8405211",
@@ -4322,7 +4286,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405211",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405211",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8405220",
@@ -4340,7 +4304,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405220",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8405220",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8406600",
@@ -4358,7 +4322,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8406600",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8406600",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8407529",
@@ -4376,7 +4340,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407529",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407529",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8407531",
@@ -4394,7 +4358,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407531",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407531",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8407533",
@@ -4412,7 +4376,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407533",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407533",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8407547",
@@ -4430,7 +4394,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407547",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8407547",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8411574",
@@ -4448,7 +4412,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8411574",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8411574",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8411878",
@@ -4466,7 +4430,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8411878",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8411878",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8415766",
@@ -4484,7 +4448,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8415766",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8415766",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8416402",
@@ -4502,7 +4466,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8416402",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8416402",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8419201",
@@ -4520,7 +4484,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8419201",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8419201",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8420184",
@@ -4538,7 +4502,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420184",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420184",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8420186",
@@ -4556,7 +4520,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420186",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420186",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8420238",
@@ -4574,7 +4538,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420238",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8420238",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8430603",
@@ -4592,7 +4556,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8430603",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8430603",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8430605",
@@ -4610,7 +4574,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8430605",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8430605",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8431562",
@@ -4628,7 +4592,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431562",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431562",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8431564",
@@ -4646,7 +4610,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431564",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431564",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8431566",
@@ -4664,7 +4628,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431566",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431566",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8431725",
@@ -4682,7 +4646,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431725",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8431725",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8432325",
@@ -4700,7 +4664,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432325",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432325",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8432329",
@@ -4718,7 +4682,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432329",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432329",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8433250",
@@ -4736,7 +4700,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8433250",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8433250",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8433252",
@@ -4754,7 +4718,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8433252",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8433252",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8437968",
@@ -4772,7 +4736,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8437968",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8437968",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8438710",
@@ -4790,7 +4754,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8438710",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8438710",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8439439",
@@ -4808,7 +4772,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8439439",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8439439",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8439442",
@@ -4826,7 +4790,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8439442",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8439442",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8440095",
@@ -4844,7 +4808,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8440095",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8440095",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8440097",
@@ -4862,7 +4826,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8440097",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8440097",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8441027",
@@ -4880,7 +4844,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8441027",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8441027",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8443645",
@@ -4898,7 +4862,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443645",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443645",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8443723",
@@ -4916,7 +4880,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443723",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8443723",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8446246",
@@ -4934,7 +4898,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8446246",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8446246",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8447261",
@@ -4952,7 +4916,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8447261",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8447261",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8447941",
@@ -4970,7 +4934,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8447941",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8447941",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8448771",
@@ -4988,7 +4952,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8448771",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8448771",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8450541",
@@ -5006,7 +4970,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450541",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450541",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8450545",
@@ -5024,7 +4988,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450545",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450545",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8450547",
@@ -5042,7 +5006,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450547",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8450547",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8456152",
@@ -5060,7 +5024,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8456152",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8456152",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8458019",
@@ -5078,7 +5042,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458019",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458019",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8458119",
@@ -5096,7 +5060,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458119",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458119",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8458121",
@@ -5114,7 +5078,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458121",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8458365",
@@ -5132,7 +5096,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458365",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8458365",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8463503",
@@ -5150,7 +5114,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8463503",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8463503",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8463935",
@@ -5168,7 +5132,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8463935",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8463935",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8464073",
@@ -5186,7 +5150,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464073",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464073",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8464418",
@@ -5204,7 +5168,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464418",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464418",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8464946",
@@ -5222,7 +5186,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464946",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464946",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8465389",
@@ -5240,43 +5204,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8465389",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8465389",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
-    },
-    {
-      "id": "8465834",
-      "title": "Principal People Business Partner",
-      "company": "Okta",
-      "location": "San Francisco, CA, United States",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-09",
-      "updated": "2026-12-17",
-      "deadline": "",
-      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8465834",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8465834",
-      "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-21T15:06:09Z"
-    },
-    {
-      "id": "8468181",
-      "title": "Senior Product Designer, AI",
-      "company": "Okta",
-      "location": "Bengaluru",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-15",
-      "updated": "2026-12-15",
-      "deadline": "",
-      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8468181",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8468181",
-      "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8469066",
@@ -5294,7 +5222,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469066",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469066",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8469071",
@@ -5312,7 +5240,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469071",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469071",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8469232",
@@ -5330,7 +5258,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469232",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469232",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8469682",
@@ -5348,25 +5276,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469682",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469682",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-21T15:06:09Z"
-    },
-    {
-      "id": "8470500",
-      "title": "Principal People Business Partner",
-      "company": "Okta",
-      "location": "Chicago, Illinois, United States",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-09",
-      "updated": "2026-12-17",
-      "deadline": "",
-      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8470500",
-      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8470500",
-      "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8472498",
@@ -5384,7 +5294,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8472498",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8472498",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8472712",
@@ -5402,7 +5312,25 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8472712",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8472712",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
+    },
+    {
+      "id": "8474229",
+      "title": "Lead Recruiting Coordinator",
+      "company": "Okta",
+      "location": "San Francisco, CA, United States",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-21",
+      "updated": "2026-12-21",
+      "deadline": "",
+      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8474229",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8474229",
+      "first_seen": "2026-12-22T13:55:35Z",
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8474696",
@@ -5420,7 +5348,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8474696",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8474696",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8474698",
@@ -5438,7 +5366,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8474698",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8474698",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8484338",
@@ -5456,7 +5384,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484338",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484338",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8484344",
@@ -5474,7 +5402,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484344",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484344",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8484346",
@@ -5492,7 +5420,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484346",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484346",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8484371",
@@ -5510,7 +5438,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484371",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484371",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8485354",
@@ -5528,7 +5456,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8485354",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8485354",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8486261",
@@ -5546,7 +5474,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486261",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486261",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8486450",
@@ -5564,7 +5492,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486450",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486450",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8486465",
@@ -5582,7 +5510,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486465",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486465",
       "first_seen": "2026-12-16T17:09:51Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8486467",
@@ -5600,7 +5528,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486467",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486467",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8486469",
@@ -5618,7 +5546,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486469",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486469",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8486594",
@@ -5631,12 +5559,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486594",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486594",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8486741",
@@ -5654,7 +5582,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486741",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486741",
       "first_seen": "2026-12-16T17:09:51Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8487643",
@@ -5672,7 +5600,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487643",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487643",
       "first_seen": "2026-12-16T17:09:51Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8487716",
@@ -5690,7 +5618,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487716",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487716",
       "first_seen": "2026-12-16T17:09:51Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8487724",
@@ -5708,7 +5636,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487724",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487724",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8488025",
@@ -5726,7 +5654,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488025",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488025",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8488167",
@@ -5744,7 +5672,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488167",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488167",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8488176",
@@ -5762,7 +5690,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176",
       "first_seen": "2026-12-16T17:09:51Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8494258",
@@ -5775,12 +5703,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-21",
       "deadline": "",
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8494258",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8494258",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8495217",
@@ -5798,7 +5726,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8495217",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8495217",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8496426",
@@ -5816,7 +5744,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8496426",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8496426",
       "first_seen": "2026-12-17T12:56:52Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8497261",
@@ -5834,7 +5762,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8497261",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8497261",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8497263",
@@ -5852,7 +5780,25 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8497263",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8497263",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
+    },
+    {
+      "id": "8498051",
+      "title": "Staff Product Manager",
+      "company": "Okta",
+      "location": "United Kingdom Remote",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-21",
+      "updated": "2026-12-21",
+      "deadline": "",
+      "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8498051",
+      "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8498051",
+      "first_seen": "2026-12-22T13:55:35Z",
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8499496",
@@ -5870,7 +5816,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8499496",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8499496",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8500028",
@@ -5888,7 +5834,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8500028",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8500028",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8501105",
@@ -5906,7 +5852,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501105",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501105",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8501352",
@@ -5924,7 +5870,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501352",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501352",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8501357",
@@ -5942,7 +5888,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501357",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501357",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8501519",
@@ -5960,7 +5906,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501519",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501519",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8505853",
@@ -5978,7 +5924,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505853",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505853",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8505863",
@@ -5996,7 +5942,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505863",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505863",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8505865",
@@ -6014,7 +5960,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505865",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505865",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     },
     {
       "id": "8505874",
@@ -6032,7 +5978,7 @@
       "source_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505874",
       "apply_url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505874",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-21T15:06:09Z"
+      "last_checked": "2026-12-22T13:55:35Z"
     }
   ],
   "ats": "greenhouse",
