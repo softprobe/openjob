@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-22T13:55:35Z",
+  "checked_at": "2026-12-23T13:41:22Z",
   "failed_at": null,
   "etag": "W/\"63eeb01d9f745cd93b26fd22198dbaba\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/neuehealth/jobs/4891670004",
       "apply_url": "https://job-boards.greenhouse.io/neuehealth/jobs/4891670004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "6174269004",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6174269004",
       "apply_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6174269004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "6270579004",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6270579004",
       "apply_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6270579004",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "6284252004",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6284252004",
       "apply_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6284252004",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "6285381004",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6285381004",
       "apply_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6285381004",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "6294281004",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6294281004",
       "apply_url": "https://job-boards.greenhouse.io/neuehealth/jobs/6294281004",
       "first_seen": "2026-12-16T17:09:51Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     }
   ],
   "ats": "greenhouse",

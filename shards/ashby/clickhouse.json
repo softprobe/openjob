@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-22T13:55:35Z",
+  "checked_at": "2026-12-23T13:41:22Z",
   "failed_at": null,
-  "etag": "W/\"job-board:b36d3c01f78d842e9c07574217c2ca481aac9d1a922e95ab9e1df064f7c7c8f7\"",
+  "etag": "W/\"job-board:c2e891549ea55399051769fb45d5f3d3a9715a746b848198f9a8bb4edbc2ce40\"",
   "jobs": [
     {
       "id": "0087feaa-a275-427d-bf4a-14a508708687",
@@ -20,7 +20,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/0087feaa-a275-427d-bf4a-14a508708687",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/0087feaa-a275-427d-bf4a-14a508708687/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "00d30b77-5f95-4ae3-be98-b1c8319bcdce",
@@ -38,7 +38,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/00d30b77-5f95-4ae3-be98-b1c8319bcdce",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/00d30b77-5f95-4ae3-be98-b1c8319bcdce/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "03b2433e-6a7b-4f79-a75e-c7371365d527",
@@ -56,7 +56,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/03b2433e-6a7b-4f79-a75e-c7371365d527",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/03b2433e-6a7b-4f79-a75e-c7371365d527/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "0783beef-b3db-4396-918a-cd8cc7758fde",
@@ -74,7 +74,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/0783beef-b3db-4396-918a-cd8cc7758fde",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/0783beef-b3db-4396-918a-cd8cc7758fde/application",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "095fdff6-c00e-4635-92a6-fa3ec99288d5",
@@ -92,7 +92,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/095fdff6-c00e-4635-92a6-fa3ec99288d5",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/095fdff6-c00e-4635-92a6-fa3ec99288d5/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "09e41081-188d-4130-9007-3571d61d6981",
@@ -110,7 +110,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/09e41081-188d-4130-9007-3571d61d6981",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/09e41081-188d-4130-9007-3571d61d6981/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "0be406c8-5842-4665-8394-21e92e0a1c43",
@@ -128,7 +128,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/0be406c8-5842-4665-8394-21e92e0a1c43",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/0be406c8-5842-4665-8394-21e92e0a1c43/application",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "0c43faa1-e44d-4c2f-8c52-2a3a3cb18d6a",
@@ -146,7 +146,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/0c43faa1-e44d-4c2f-8c52-2a3a3cb18d6a",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/0c43faa1-e44d-4c2f-8c52-2a3a3cb18d6a/application",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "0d26ad9b-ff73-49e3-80a0-5886b7bab172",
@@ -164,7 +164,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/0d26ad9b-ff73-49e3-80a0-5886b7bab172",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/0d26ad9b-ff73-49e3-80a0-5886b7bab172/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "10e09c73-e42a-4b7d-8103-417b7c4b6306",
@@ -182,7 +182,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/10e09c73-e42a-4b7d-8103-417b7c4b6306",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/10e09c73-e42a-4b7d-8103-417b7c4b6306/application",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "11642227-5e2f-493c-8473-865e893d1d84",
@@ -200,7 +200,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/11642227-5e2f-493c-8473-865e893d1d84",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/11642227-5e2f-493c-8473-865e893d1d84/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "1176ec78-e10d-4acd-8af8-47406af929ee",
@@ -218,7 +218,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/1176ec78-e10d-4acd-8af8-47406af929ee",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/1176ec78-e10d-4acd-8af8-47406af929ee/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "118ccca5-be8b-46da-91f7-efeaa691a555",
@@ -236,7 +236,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/118ccca5-be8b-46da-91f7-efeaa691a555",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/118ccca5-be8b-46da-91f7-efeaa691a555/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "12eb05d0-98a6-46e2-a100-b637f534849c",
@@ -254,7 +254,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/12eb05d0-98a6-46e2-a100-b637f534849c",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/12eb05d0-98a6-46e2-a100-b637f534849c/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "131e04f8-04da-4f15-b39d-5d21c1ec6c31",
@@ -272,7 +272,43 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/131e04f8-04da-4f15-b39d-5d21c1ec6c31",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/131e04f8-04da-4f15-b39d-5d21c1ec6c31/application",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
+    },
+    {
+      "id": "15790e5e-d4b3-4d7f-942e-0ddf64b94e2c",
+      "title": "Solutions Architect - Israel",
+      "company": "ClickHouse",
+      "location": "Israel",
+      "remote": "remote",
+      "department": "Go-To-Market",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-22",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/clickhouse/15790e5e-d4b3-4d7f-942e-0ddf64b94e2c",
+      "apply_url": "https://jobs.ashbyhq.com/clickhouse/15790e5e-d4b3-4d7f-942e-0ddf64b94e2c/application",
+      "first_seen": "2026-12-23T13:41:22Z",
+      "last_checked": "2026-12-23T13:41:22Z"
+    },
+    {
+      "id": "16b96ca8-b2a7-4fdb-9e59-f289edcd3a23",
+      "title": "Enterprise Account Executive - Denmark",
+      "company": "ClickHouse",
+      "location": "Denmark",
+      "remote": "remote",
+      "department": "Go-To-Market",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-22",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/clickhouse/16b96ca8-b2a7-4fdb-9e59-f289edcd3a23",
+      "apply_url": "https://jobs.ashbyhq.com/clickhouse/16b96ca8-b2a7-4fdb-9e59-f289edcd3a23/application",
+      "first_seen": "2026-12-23T13:41:22Z",
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "1965ac6c-c160-4476-95e0-84c82a926dc9",
@@ -290,7 +326,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/1965ac6c-c160-4476-95e0-84c82a926dc9",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/1965ac6c-c160-4476-95e0-84c82a926dc9/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "1b957026-846a-4f96-8387-84ef3f2daa4d",
@@ -308,7 +344,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/1b957026-846a-4f96-8387-84ef3f2daa4d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/1b957026-846a-4f96-8387-84ef3f2daa4d/application",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "1b9f345d-47bc-4055-b962-ea6539042c75",
@@ -326,7 +362,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/1b9f345d-47bc-4055-b962-ea6539042c75",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/1b9f345d-47bc-4055-b962-ea6539042c75/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "1c633f41-6c9f-46a2-87fa-25f846cd54ef",
@@ -344,7 +380,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/1c633f41-6c9f-46a2-87fa-25f846cd54ef",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/1c633f41-6c9f-46a2-87fa-25f846cd54ef/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "202f70c6-1fe0-4bac-9cb4-ac3bcb9926c6",
@@ -362,7 +398,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/202f70c6-1fe0-4bac-9cb4-ac3bcb9926c6",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/202f70c6-1fe0-4bac-9cb4-ac3bcb9926c6/application",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "20545015-18e8-4dc4-a779-0cc1d669c17c",
@@ -380,7 +416,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/20545015-18e8-4dc4-a779-0cc1d669c17c",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/20545015-18e8-4dc4-a779-0cc1d669c17c/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "2137b19e-a226-4e3c-8c8d-0e0ca30415e6",
@@ -398,7 +434,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/2137b19e-a226-4e3c-8c8d-0e0ca30415e6",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/2137b19e-a226-4e3c-8c8d-0e0ca30415e6/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "220080d1-c844-42e6-a762-9f3453289ac1",
@@ -416,7 +452,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/220080d1-c844-42e6-a762-9f3453289ac1",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/220080d1-c844-42e6-a762-9f3453289ac1/application",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "2344ae13-045c-4513-ad01-94189029c46e",
@@ -434,7 +470,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/2344ae13-045c-4513-ad01-94189029c46e",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/2344ae13-045c-4513-ad01-94189029c46e/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "24aecf2b-0948-4fd0-94d2-1cb9875a59cd",
@@ -452,7 +488,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/24aecf2b-0948-4fd0-94d2-1cb9875a59cd",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/24aecf2b-0948-4fd0-94d2-1cb9875a59cd/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "24c7c129-0bb0-461e-9421-87c200b26e4b",
@@ -470,7 +506,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/24c7c129-0bb0-461e-9421-87c200b26e4b",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/24c7c129-0bb0-461e-9421-87c200b26e4b/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "26b657ca-20f4-474a-b832-c567de9fef5a",
@@ -488,7 +524,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/26b657ca-20f4-474a-b832-c567de9fef5a",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/26b657ca-20f4-474a-b832-c567de9fef5a/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "27ef5c5a-d73d-4320-9ab4-bd86044ff9a3",
@@ -506,7 +542,25 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/27ef5c5a-d73d-4320-9ab4-bd86044ff9a3",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/27ef5c5a-d73d-4320-9ab4-bd86044ff9a3/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
+    },
+    {
+      "id": "282e3dc0-77fb-4616-86a0-32038439f3a8",
+      "title": "Commercial Account Executive - Netherlands",
+      "company": "ClickHouse",
+      "location": "The Netherlands",
+      "remote": "remote",
+      "department": "Go-To-Market",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-22",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/clickhouse/282e3dc0-77fb-4616-86a0-32038439f3a8",
+      "apply_url": "https://jobs.ashbyhq.com/clickhouse/282e3dc0-77fb-4616-86a0-32038439f3a8/application",
+      "first_seen": "2026-12-23T13:41:22Z",
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "298a4b50-3d69-41f4-98e0-1d8dcdb0ffa2",
@@ -524,7 +578,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/298a4b50-3d69-41f4-98e0-1d8dcdb0ffa2",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/298a4b50-3d69-41f4-98e0-1d8dcdb0ffa2/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "2a0fa959-037e-44b7-b552-6b15d34e9ba9",
@@ -542,7 +596,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/2a0fa959-037e-44b7-b552-6b15d34e9ba9",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/2a0fa959-037e-44b7-b552-6b15d34e9ba9/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "2ce901c2-5f8f-412f-b150-0f1701093cde",
@@ -560,7 +614,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/2ce901c2-5f8f-412f-b150-0f1701093cde",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/2ce901c2-5f8f-412f-b150-0f1701093cde/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "2d3f9ad1-4471-4bf6-a13f-8a5636cacbc2",
@@ -578,7 +632,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/2d3f9ad1-4471-4bf6-a13f-8a5636cacbc2",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/2d3f9ad1-4471-4bf6-a13f-8a5636cacbc2/application",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "2fdde21b-48de-419f-96e6-b0016c7133e1",
@@ -596,7 +650,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/2fdde21b-48de-419f-96e6-b0016c7133e1",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/2fdde21b-48de-419f-96e6-b0016c7133e1/application",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "30c57f31-f787-40b6-9677-771c0a9ff3e6",
@@ -614,7 +668,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/30c57f31-f787-40b6-9677-771c0a9ff3e6",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/30c57f31-f787-40b6-9677-771c0a9ff3e6/application",
       "first_seen": "2026-12-13T21:27:13Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "30f59a13-094f-4ff5-bac7-b471495e68b0",
@@ -632,7 +686,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/30f59a13-094f-4ff5-bac7-b471495e68b0",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/30f59a13-094f-4ff5-bac7-b471495e68b0/application",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "31500bec-b690-4795-b4d6-0dce06a4c180",
@@ -650,7 +704,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/31500bec-b690-4795-b4d6-0dce06a4c180",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/31500bec-b690-4795-b4d6-0dce06a4c180/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "31f21f5f-1922-484d-9a38-d565c02b1fc4",
@@ -668,7 +722,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/31f21f5f-1922-484d-9a38-d565c02b1fc4",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/31f21f5f-1922-484d-9a38-d565c02b1fc4/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "33313f14-1a98-4cd1-8baa-edb818316e2b",
@@ -686,7 +740,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/33313f14-1a98-4cd1-8baa-edb818316e2b",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/33313f14-1a98-4cd1-8baa-edb818316e2b/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "34b4407c-b902-4745-9437-e25f9707bd9b",
@@ -704,7 +758,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/34b4407c-b902-4745-9437-e25f9707bd9b",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/34b4407c-b902-4745-9437-e25f9707bd9b/application",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "3504db6e-e54e-4066-ac66-7ce65b7b2274",
@@ -722,7 +776,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/3504db6e-e54e-4066-ac66-7ce65b7b2274",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/3504db6e-e54e-4066-ac66-7ce65b7b2274/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "3646aa4e-c900-4a10-9fc1-6b4669517bdb",
@@ -740,7 +794,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/3646aa4e-c900-4a10-9fc1-6b4669517bdb",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/3646aa4e-c900-4a10-9fc1-6b4669517bdb/application",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "368bda6e-28bf-43ff-b2ec-3e3a6ad66a8d",
@@ -758,7 +812,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/368bda6e-28bf-43ff-b2ec-3e3a6ad66a8d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/368bda6e-28bf-43ff-b2ec-3e3a6ad66a8d/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "3787b9f2-3184-4ed5-b78e-6454d5631f3d",
@@ -776,7 +830,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/3787b9f2-3184-4ed5-b78e-6454d5631f3d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/3787b9f2-3184-4ed5-b78e-6454d5631f3d/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "38d11d05-ca9b-416a-90f8-2fa28e8cee38",
@@ -794,7 +848,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/38d11d05-ca9b-416a-90f8-2fa28e8cee38",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/38d11d05-ca9b-416a-90f8-2fa28e8cee38/application",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "399ca6d5-9a30-40f7-ba58-7a712bb17831",
@@ -812,7 +866,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/399ca6d5-9a30-40f7-ba58-7a712bb17831",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/399ca6d5-9a30-40f7-ba58-7a712bb17831/application",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "39e42a38-1cbf-40c7-b373-717b4cdddbac",
@@ -830,7 +884,25 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/39e42a38-1cbf-40c7-b373-717b4cdddbac",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/39e42a38-1cbf-40c7-b373-717b4cdddbac/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
+    },
+    {
+      "id": "3a812755-7b40-4d59-a5ce-7e8488708296",
+      "title": "Solutions Architect - Spain",
+      "company": "ClickHouse",
+      "location": "Spain",
+      "remote": "remote",
+      "department": "Go-To-Market",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-22",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/clickhouse/3a812755-7b40-4d59-a5ce-7e8488708296",
+      "apply_url": "https://jobs.ashbyhq.com/clickhouse/3a812755-7b40-4d59-a5ce-7e8488708296/application",
+      "first_seen": "2026-12-23T13:41:22Z",
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "3bdf2378-11ae-4406-aa8a-60c18bd2a386",
@@ -848,7 +920,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/3bdf2378-11ae-4406-aa8a-60c18bd2a386",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/3bdf2378-11ae-4406-aa8a-60c18bd2a386/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "40a07d4e-3b7e-49c0-afd4-2f4dff005d1a",
@@ -866,7 +938,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/40a07d4e-3b7e-49c0-afd4-2f4dff005d1a",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/40a07d4e-3b7e-49c0-afd4-2f4dff005d1a/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "40afb024-2f2b-4045-8bed-48af9dd32cd6",
@@ -884,7 +956,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/40afb024-2f2b-4045-8bed-48af9dd32cd6",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/40afb024-2f2b-4045-8bed-48af9dd32cd6/application",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4189ca97-c383-4d3a-af52-be7f2bfd2137",
@@ -902,7 +974,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/4189ca97-c383-4d3a-af52-be7f2bfd2137",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/4189ca97-c383-4d3a-af52-be7f2bfd2137/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "41ac0701-d445-4e37-9c4d-ca92dcd20e37",
@@ -920,7 +992,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/41ac0701-d445-4e37-9c4d-ca92dcd20e37",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/41ac0701-d445-4e37-9c4d-ca92dcd20e37/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "43795357-543a-437a-b644-e7daf5be4021",
@@ -938,7 +1010,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/43795357-543a-437a-b644-e7daf5be4021",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/43795357-543a-437a-b644-e7daf5be4021/application",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "447d74c7-22bd-47e4-ae67-db5035ca6592",
@@ -956,7 +1028,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/447d74c7-22bd-47e4-ae67-db5035ca6592",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/447d74c7-22bd-47e4-ae67-db5035ca6592/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4590946c-3e3c-4ce9-9d59-dbe41b0503b8",
@@ -974,7 +1046,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/4590946c-3e3c-4ce9-9d59-dbe41b0503b8",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/4590946c-3e3c-4ce9-9d59-dbe41b0503b8/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "472afd00-456b-42cc-ae25-2bfc18fdf4cb",
@@ -992,7 +1064,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/472afd00-456b-42cc-ae25-2bfc18fdf4cb",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/472afd00-456b-42cc-ae25-2bfc18fdf4cb/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4ca29306-9b4a-4e20-bb3b-44288116f4a8",
@@ -1010,7 +1082,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/4ca29306-9b4a-4e20-bb3b-44288116f4a8",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/4ca29306-9b4a-4e20-bb3b-44288116f4a8/application",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4dc25e4c-6710-4b47-aedc-7caa260f043a",
@@ -1028,7 +1100,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/4dc25e4c-6710-4b47-aedc-7caa260f043a",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/4dc25e4c-6710-4b47-aedc-7caa260f043a/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4df87952-8400-439f-82e2-4a31b99b6232",
@@ -1046,7 +1118,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/4df87952-8400-439f-82e2-4a31b99b6232",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/4df87952-8400-439f-82e2-4a31b99b6232/application",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5012ea5c-05e5-4733-ab32-d1d2b979b716",
@@ -1064,7 +1136,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/5012ea5c-05e5-4733-ab32-d1d2b979b716",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/5012ea5c-05e5-4733-ab32-d1d2b979b716/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "512881ed-777f-4696-bcf9-cda2269aee70",
@@ -1082,7 +1154,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/512881ed-777f-4696-bcf9-cda2269aee70",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/512881ed-777f-4696-bcf9-cda2269aee70/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5411c0b8-c16d-4e8f-a0d8-5b83fbde2b2e",
@@ -1100,7 +1172,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/5411c0b8-c16d-4e8f-a0d8-5b83fbde2b2e",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/5411c0b8-c16d-4e8f-a0d8-5b83fbde2b2e/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "54bbf446-8b59-419d-b52e-035ed06fa645",
@@ -1118,7 +1190,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/54bbf446-8b59-419d-b52e-035ed06fa645",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/54bbf446-8b59-419d-b52e-035ed06fa645/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "558c0c16-5fde-407a-966b-7a2255d3531b",
@@ -1136,7 +1208,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/558c0c16-5fde-407a-966b-7a2255d3531b",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/558c0c16-5fde-407a-966b-7a2255d3531b/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "56992f29-17a5-4150-b50b-7a72206c2af6",
@@ -1154,7 +1226,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/56992f29-17a5-4150-b50b-7a72206c2af6",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/56992f29-17a5-4150-b50b-7a72206c2af6/application",
       "first_seen": "2026-11-16T15:39:28Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "57189dc4-51f7-4a93-884d-5fd81bfd25d4",
@@ -1172,7 +1244,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/57189dc4-51f7-4a93-884d-5fd81bfd25d4",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/57189dc4-51f7-4a93-884d-5fd81bfd25d4/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "57c9aa0c-ffca-4759-9bfd-878ce7a7ea8e",
@@ -1190,7 +1262,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/57c9aa0c-ffca-4759-9bfd-878ce7a7ea8e",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/57c9aa0c-ffca-4759-9bfd-878ce7a7ea8e/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5822f2c8-a00c-4499-b595-85e8796db3cd",
@@ -1208,7 +1280,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/5822f2c8-a00c-4499-b595-85e8796db3cd",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/5822f2c8-a00c-4499-b595-85e8796db3cd/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "586876a1-0847-4652-b799-1680eb2ef880",
@@ -1226,7 +1298,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/586876a1-0847-4652-b799-1680eb2ef880",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/586876a1-0847-4652-b799-1680eb2ef880/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "58e30f20-26a9-4940-bd56-f2021d3ae91d",
@@ -1244,7 +1316,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/58e30f20-26a9-4940-bd56-f2021d3ae91d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/58e30f20-26a9-4940-bd56-f2021d3ae91d/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5be47330-6fe8-4bd9-968f-fccda175f9f9",
@@ -1262,7 +1334,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/5be47330-6fe8-4bd9-968f-fccda175f9f9",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/5be47330-6fe8-4bd9-968f-fccda175f9f9/application",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5bf525ff-b7dc-4c28-a521-8999bb190d8c",
@@ -1280,7 +1352,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/5bf525ff-b7dc-4c28-a521-8999bb190d8c",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/5bf525ff-b7dc-4c28-a521-8999bb190d8c/application",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5c14deb5-a115-4ac0-948d-eeaf0ef19698",
@@ -1298,7 +1370,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/5c14deb5-a115-4ac0-948d-eeaf0ef19698",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/5c14deb5-a115-4ac0-948d-eeaf0ef19698/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5d287e14-c3fe-4442-8924-bcff052e7244",
@@ -1316,7 +1388,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/5d287e14-c3fe-4442-8924-bcff052e7244",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/5d287e14-c3fe-4442-8924-bcff052e7244/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5d974c58-7b42-4a5b-bb85-419e45e51d3b",
@@ -1334,7 +1406,25 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/5d974c58-7b42-4a5b-bb85-419e45e51d3b",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/5d974c58-7b42-4a5b-bb85-419e45e51d3b/application",
       "first_seen": "2026-11-27T16:35:48Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
+    },
+    {
+      "id": "5e4c9ed6-545d-4c18-aaf6-659cf27174ba",
+      "title": "Commercial Account Executive - Switzerland and Austria",
+      "company": "ClickHouse",
+      "location": "Germany",
+      "remote": "remote",
+      "department": "Go-To-Market",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-22",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/clickhouse/5e4c9ed6-545d-4c18-aaf6-659cf27174ba",
+      "apply_url": "https://jobs.ashbyhq.com/clickhouse/5e4c9ed6-545d-4c18-aaf6-659cf27174ba/application",
+      "first_seen": "2026-12-23T13:41:22Z",
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "6173edaa-8a5c-4156-be07-7ccc0c5f23b6",
@@ -1352,7 +1442,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/6173edaa-8a5c-4156-be07-7ccc0c5f23b6",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/6173edaa-8a5c-4156-be07-7ccc0c5f23b6/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "61e84a36-77b0-4ff2-b506-2d3db63081be",
@@ -1370,7 +1460,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/61e84a36-77b0-4ff2-b506-2d3db63081be",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/61e84a36-77b0-4ff2-b506-2d3db63081be/application",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "62e56a74-e1a8-4cbd-8314-a6f9788a4dd2",
@@ -1388,7 +1478,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/62e56a74-e1a8-4cbd-8314-a6f9788a4dd2",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/62e56a74-e1a8-4cbd-8314-a6f9788a4dd2/application",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "67fba178-9f96-4dcf-ba3e-9c8d57765f42",
@@ -1406,7 +1496,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/67fba178-9f96-4dcf-ba3e-9c8d57765f42",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/67fba178-9f96-4dcf-ba3e-9c8d57765f42/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "685848f9-336f-4331-bfab-31b6acaf2a9f",
@@ -1424,7 +1514,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "68a6a77c-f289-474f-987c-42bea4faca40",
@@ -1442,7 +1532,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/68a6a77c-f289-474f-987c-42bea4faca40",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/68a6a77c-f289-474f-987c-42bea4faca40/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "6ac48ac0-de03-4897-b956-b6567493d44b",
@@ -1460,7 +1550,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/6ac48ac0-de03-4897-b956-b6567493d44b",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/6ac48ac0-de03-4897-b956-b6567493d44b/application",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "6b2709a0-ee6b-481a-b72c-87a669acd055",
@@ -1478,7 +1568,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/6b2709a0-ee6b-481a-b72c-87a669acd055",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/6b2709a0-ee6b-481a-b72c-87a669acd055/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "6c29a351-b02c-4134-8bab-bf7dbbf9d07f",
@@ -1496,7 +1586,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/6c29a351-b02c-4134-8bab-bf7dbbf9d07f",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/6c29a351-b02c-4134-8bab-bf7dbbf9d07f/application",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "73b9f159-1493-40d1-a61c-555fd6faa76e",
@@ -1514,7 +1604,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/73b9f159-1493-40d1-a61c-555fd6faa76e",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/73b9f159-1493-40d1-a61c-555fd6faa76e/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "75561c67-9c76-4f45-b1a3-70848470bd1e",
@@ -1532,7 +1622,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/75561c67-9c76-4f45-b1a3-70848470bd1e",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/75561c67-9c76-4f45-b1a3-70848470bd1e/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "76810230-09bb-41e7-9afe-7e18e9611816",
@@ -1550,7 +1640,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/76810230-09bb-41e7-9afe-7e18e9611816",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/76810230-09bb-41e7-9afe-7e18e9611816/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "77bd10be-b4f0-4ca7-8e64-403be164a0da",
@@ -1568,7 +1658,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/77bd10be-b4f0-4ca7-8e64-403be164a0da",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/77bd10be-b4f0-4ca7-8e64-403be164a0da/application",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "77e0d072-f70b-40ef-8be2-a09c9337141c",
@@ -1586,7 +1676,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/77e0d072-f70b-40ef-8be2-a09c9337141c",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/77e0d072-f70b-40ef-8be2-a09c9337141c/application",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "784a9e20-d061-440e-a3d6-1ae69126bffd",
@@ -1604,7 +1694,25 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/784a9e20-d061-440e-a3d6-1ae69126bffd",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/784a9e20-d061-440e-a3d6-1ae69126bffd/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
+    },
+    {
+      "id": "7a07de01-2b68-4269-a18f-339978e4ad9c",
+      "title": "Commercial Account Executive - Italy",
+      "company": "ClickHouse",
+      "location": "Italy",
+      "remote": "remote",
+      "department": "Go-To-Market",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-22",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/clickhouse/7a07de01-2b68-4269-a18f-339978e4ad9c",
+      "apply_url": "https://jobs.ashbyhq.com/clickhouse/7a07de01-2b68-4269-a18f-339978e4ad9c/application",
+      "first_seen": "2026-12-23T13:41:22Z",
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "7c25b401-3ea0-4dd4-aae0-bd19abf91bdd",
@@ -1622,7 +1730,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/7c25b401-3ea0-4dd4-aae0-bd19abf91bdd",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/7c25b401-3ea0-4dd4-aae0-bd19abf91bdd/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "7cc69253-b0e2-4ca4-bb13-d3f0ccb7be93",
@@ -1640,7 +1748,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/7cc69253-b0e2-4ca4-bb13-d3f0ccb7be93",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/7cc69253-b0e2-4ca4-bb13-d3f0ccb7be93/application",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "7fac50b9-451c-46bc-a348-a6f043a1136e",
@@ -1658,7 +1766,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/7fac50b9-451c-46bc-a348-a6f043a1136e",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/7fac50b9-451c-46bc-a348-a6f043a1136e/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "7fb1aca5-b7d2-463b-aac0-28b75cfbec7d",
@@ -1676,7 +1784,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/7fb1aca5-b7d2-463b-aac0-28b75cfbec7d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/7fb1aca5-b7d2-463b-aac0-28b75cfbec7d/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8053823a-c5f3-4c00-9aae-15439f08cf6d",
@@ -1694,7 +1802,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/8053823a-c5f3-4c00-9aae-15439f08cf6d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/8053823a-c5f3-4c00-9aae-15439f08cf6d/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "80791932-d554-4b66-8999-c6ad2ec1dd01",
@@ -1712,7 +1820,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/80791932-d554-4b66-8999-c6ad2ec1dd01",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/80791932-d554-4b66-8999-c6ad2ec1dd01/application",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "80ce3e2e-bc01-403c-b836-043d1302feff",
@@ -1730,7 +1838,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/80ce3e2e-bc01-403c-b836-043d1302feff",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/80ce3e2e-bc01-403c-b836-043d1302feff/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "81db5297-3b6b-4790-9cf3-544cf4238ef0",
@@ -1748,7 +1856,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/81db5297-3b6b-4790-9cf3-544cf4238ef0",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/81db5297-3b6b-4790-9cf3-544cf4238ef0/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "84b6515f-6afb-4503-b73c-3dcc1bc17cb4",
@@ -1766,7 +1874,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/84b6515f-6afb-4503-b73c-3dcc1bc17cb4",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/84b6515f-6afb-4503-b73c-3dcc1bc17cb4/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "85d9f172-9641-4c5b-93d6-cad36f62e732",
@@ -1784,7 +1892,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/85d9f172-9641-4c5b-93d6-cad36f62e732",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/85d9f172-9641-4c5b-93d6-cad36f62e732/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "863956bc-9a2e-4531-ba9e-45c409e4f1ca",
@@ -1802,7 +1910,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/863956bc-9a2e-4531-ba9e-45c409e4f1ca",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/863956bc-9a2e-4531-ba9e-45c409e4f1ca/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "870b82b7-6550-45b4-90a3-4019226b0470",
@@ -1820,7 +1928,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/870b82b7-6550-45b4-90a3-4019226b0470",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/870b82b7-6550-45b4-90a3-4019226b0470/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "874ab976-6e27-4d89-9e16-8ae452bbaaac",
@@ -1838,7 +1946,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/874ab976-6e27-4d89-9e16-8ae452bbaaac",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/874ab976-6e27-4d89-9e16-8ae452bbaaac/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "87be5888-afac-4871-93e5-c1444db52afb",
@@ -1856,7 +1964,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/87be5888-afac-4871-93e5-c1444db52afb",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/87be5888-afac-4871-93e5-c1444db52afb/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "87d1ccb6-a4e0-4f01-b2ff-2f15e540f589",
@@ -1874,7 +1982,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/87d1ccb6-a4e0-4f01-b2ff-2f15e540f589",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/87d1ccb6-a4e0-4f01-b2ff-2f15e540f589/application",
       "first_seen": "2026-12-16T17:09:51Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8b1abfc9-0df7-4c7d-ad69-761850304df5",
@@ -1892,7 +2000,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/8b1abfc9-0df7-4c7d-ad69-761850304df5",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/8b1abfc9-0df7-4c7d-ad69-761850304df5/application",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8b482d33-9aa4-487e-ba9e-129d2fd9139d",
@@ -1910,7 +2018,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/8b482d33-9aa4-487e-ba9e-129d2fd9139d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/8b482d33-9aa4-487e-ba9e-129d2fd9139d/application",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8bad579f-818e-4409-9269-b012b82b2064",
@@ -1928,7 +2036,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/8bad579f-818e-4409-9269-b012b82b2064",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/8bad579f-818e-4409-9269-b012b82b2064/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8c08b004-6d17-4122-893a-202516305af6",
@@ -1946,7 +2054,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/8c08b004-6d17-4122-893a-202516305af6",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/8c08b004-6d17-4122-893a-202516305af6/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8d7ef0a5-5a0a-4598-b39d-c4c0ac011547",
@@ -1964,7 +2072,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/8d7ef0a5-5a0a-4598-b39d-c4c0ac011547",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/8d7ef0a5-5a0a-4598-b39d-c4c0ac011547/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "91f94db3-1740-4c78-831a-82e76b539748",
@@ -1982,7 +2090,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/91f94db3-1740-4c78-831a-82e76b539748",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/91f94db3-1740-4c78-831a-82e76b539748/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "922afa03-58bc-4e1a-b563-9bc9db0ce029",
@@ -2000,7 +2108,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/922afa03-58bc-4e1a-b563-9bc9db0ce029",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/922afa03-58bc-4e1a-b563-9bc9db0ce029/application",
       "first_seen": "2026-12-16T17:09:51Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "92b716c8-3d5c-44d1-8422-dc178fef25f6",
@@ -2018,7 +2126,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/92b716c8-3d5c-44d1-8422-dc178fef25f6",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/92b716c8-3d5c-44d1-8422-dc178fef25f6/application",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "92e03020-45c8-4585-b308-2b9a856b91a2",
@@ -2036,7 +2144,25 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/92e03020-45c8-4585-b308-2b9a856b91a2",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/92e03020-45c8-4585-b308-2b9a856b91a2/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
+    },
+    {
+      "id": "92fb3d8c-202a-47d0-9f69-0329766b159b",
+      "title": "Commercial Account Executive - Sweden",
+      "company": "ClickHouse",
+      "location": "Sweden",
+      "remote": "remote",
+      "department": "Go-To-Market",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-22",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/clickhouse/92fb3d8c-202a-47d0-9f69-0329766b159b",
+      "apply_url": "https://jobs.ashbyhq.com/clickhouse/92fb3d8c-202a-47d0-9f69-0329766b159b/application",
+      "first_seen": "2026-12-23T13:41:22Z",
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "93797c26-90bb-42c9-8674-c33529059fe5",
@@ -2054,7 +2180,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/93797c26-90bb-42c9-8674-c33529059fe5",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/93797c26-90bb-42c9-8674-c33529059fe5/application",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "937e8607-2683-477b-8fa1-c41e28187d58",
@@ -2072,7 +2198,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/937e8607-2683-477b-8fa1-c41e28187d58",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/937e8607-2683-477b-8fa1-c41e28187d58/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "9477c9e5-0745-47e8-b8be-15371da2bdae",
@@ -2090,7 +2216,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/9477c9e5-0745-47e8-b8be-15371da2bdae",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/9477c9e5-0745-47e8-b8be-15371da2bdae/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "94996a25-9e50-455e-beda-3f3cdbf16a99",
@@ -2108,7 +2234,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/94996a25-9e50-455e-beda-3f3cdbf16a99",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/94996a25-9e50-455e-beda-3f3cdbf16a99/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "94b1d888-598a-4ad3-97e1-284cb56af5fa",
@@ -2126,7 +2252,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/94b1d888-598a-4ad3-97e1-284cb56af5fa",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/94b1d888-598a-4ad3-97e1-284cb56af5fa/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "950e2c98-9ce1-4d4e-9c79-e11814eb7df6",
@@ -2144,7 +2270,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/950e2c98-9ce1-4d4e-9c79-e11814eb7df6",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/950e2c98-9ce1-4d4e-9c79-e11814eb7df6/application",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "96178d88-9e95-4919-8eca-330b94dd4954",
@@ -2162,7 +2288,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/96178d88-9e95-4919-8eca-330b94dd4954",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/96178d88-9e95-4919-8eca-330b94dd4954/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "962f45f3-d8d3-4073-add2-af763f7c3ffb",
@@ -2180,7 +2306,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/962f45f3-d8d3-4073-add2-af763f7c3ffb",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/962f45f3-d8d3-4073-add2-af763f7c3ffb/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "973dfa24-171d-498f-80b7-638223a46eab",
@@ -2198,7 +2324,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/973dfa24-171d-498f-80b7-638223a46eab",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/973dfa24-171d-498f-80b7-638223a46eab/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "9758b742-f787-47ff-8f42-c0402c5cc64f",
@@ -2216,7 +2342,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/9758b742-f787-47ff-8f42-c0402c5cc64f",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/9758b742-f787-47ff-8f42-c0402c5cc64f/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "999e3811-e002-49f8-88b0-2d418b16cc80",
@@ -2234,7 +2360,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/999e3811-e002-49f8-88b0-2d418b16cc80",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/999e3811-e002-49f8-88b0-2d418b16cc80/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "9a1a6474-87ca-4b19-bf3f-7f52dcfcc6af",
@@ -2252,7 +2378,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/9a1a6474-87ca-4b19-bf3f-7f52dcfcc6af",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/9a1a6474-87ca-4b19-bf3f-7f52dcfcc6af/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "9a571673-6f44-430e-b3ab-aaec64f64e3c",
@@ -2270,25 +2396,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/9a571673-6f44-430e-b3ab-aaec64f64e3c",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/9a571673-6f44-430e-b3ab-aaec64f64e3c/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "9a84365b-a447-42f0-8aa0-2deb2170d9f8",
-      "title": "Senior Product Manager, SQL Console",
-      "company": "ClickHouse",
-      "location": "United States",
-      "remote": "remote",
-      "department": "Product",
-      "employment_type": "FULL_TIME",
-      "salary_text": "$180K - $270K",
-      "salary_source": "ashby",
-      "posted": "2026-10-01",
-      "updated": "",
-      "deadline": "",
-      "source_url": "https://jobs.ashbyhq.com/clickhouse/9a84365b-a447-42f0-8aa0-2deb2170d9f8",
-      "apply_url": "https://jobs.ashbyhq.com/clickhouse/9a84365b-a447-42f0-8aa0-2deb2170d9f8/application",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "9ad96e23-63c7-464c-8006-f7d3aaeaaf83",
@@ -2306,7 +2414,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/9ad96e23-63c7-464c-8006-f7d3aaeaaf83",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/9ad96e23-63c7-464c-8006-f7d3aaeaaf83/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "9b55104c-6579-4bd2-9589-afdfe2c2450c",
@@ -2324,7 +2432,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/9b55104c-6579-4bd2-9589-afdfe2c2450c",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/9b55104c-6579-4bd2-9589-afdfe2c2450c/application",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "9d3e1529-5164-4fb1-b73a-b1b772bb890c",
@@ -2342,7 +2450,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/9d3e1529-5164-4fb1-b73a-b1b772bb890c",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/9d3e1529-5164-4fb1-b73a-b1b772bb890c/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "9e205698-0e50-42e5-8783-a79a7ff7efaa",
@@ -2360,7 +2468,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/9e205698-0e50-42e5-8783-a79a7ff7efaa",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/9e205698-0e50-42e5-8783-a79a7ff7efaa/application",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "9fbe839e-6ccf-436d-8d83-7a0b3481bfc8",
@@ -2378,7 +2486,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/9fbe839e-6ccf-436d-8d83-7a0b3481bfc8",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/9fbe839e-6ccf-436d-8d83-7a0b3481bfc8/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "a1159cde-3628-4b5e-aa4b-7b9e73f1dafc",
@@ -2396,7 +2504,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/a1159cde-3628-4b5e-aa4b-7b9e73f1dafc",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/a1159cde-3628-4b5e-aa4b-7b9e73f1dafc/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "a11e0267-85fb-4eaa-920b-849edbb5b625",
@@ -2414,7 +2522,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/a11e0267-85fb-4eaa-920b-849edbb5b625",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/a11e0267-85fb-4eaa-920b-849edbb5b625/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "a2568e6c-5105-46f9-8a05-097083042696",
@@ -2432,7 +2540,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/a2568e6c-5105-46f9-8a05-097083042696",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/a2568e6c-5105-46f9-8a05-097083042696/application",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "a3a9cebb-e3ee-4eb0-80e8-dfaca76b9948",
@@ -2450,7 +2558,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/a3a9cebb-e3ee-4eb0-80e8-dfaca76b9948",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/a3a9cebb-e3ee-4eb0-80e8-dfaca76b9948/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "a5f52613-9ad7-4536-a0eb-649cf7cd21e2",
@@ -2468,7 +2576,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/a5f52613-9ad7-4536-a0eb-649cf7cd21e2",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/a5f52613-9ad7-4536-a0eb-649cf7cd21e2/application",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "a68db3e5-0ec3-472a-8597-8586f40d43a5",
@@ -2486,7 +2594,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/a68db3e5-0ec3-472a-8597-8586f40d43a5",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/a68db3e5-0ec3-472a-8597-8586f40d43a5/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "a7182394-b016-4681-8e76-e71ad22cbe02",
@@ -2504,7 +2612,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/a7182394-b016-4681-8e76-e71ad22cbe02",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/a7182394-b016-4681-8e76-e71ad22cbe02/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "aaff0a7c-1790-44eb-bebe-e86cb0df3396",
@@ -2522,7 +2630,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/aaff0a7c-1790-44eb-bebe-e86cb0df3396",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/aaff0a7c-1790-44eb-bebe-e86cb0df3396/application",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "acaa223a-663e-445f-85f7-a5a4eb7f4f05",
@@ -2540,7 +2648,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/acaa223a-663e-445f-85f7-a5a4eb7f4f05",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/acaa223a-663e-445f-85f7-a5a4eb7f4f05/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "adf52ecd-e075-4a65-89b9-d129960b67f5",
@@ -2558,7 +2666,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/adf52ecd-e075-4a65-89b9-d129960b67f5",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/adf52ecd-e075-4a65-89b9-d129960b67f5/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "ae1fb5e8-3557-40c1-b850-681a679601c6",
@@ -2576,7 +2684,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/ae1fb5e8-3557-40c1-b850-681a679601c6",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/ae1fb5e8-3557-40c1-b850-681a679601c6/application",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "aefd66e4-d812-48b3-a9f6-160e19882136",
@@ -2594,7 +2702,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/aefd66e4-d812-48b3-a9f6-160e19882136",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/aefd66e4-d812-48b3-a9f6-160e19882136/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "af27c13b-e61a-4c56-8c63-a12037c4465f",
@@ -2612,7 +2720,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/af27c13b-e61a-4c56-8c63-a12037c4465f",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/af27c13b-e61a-4c56-8c63-a12037c4465f/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "af586494-e4d1-48ed-b734-5b7f51902f04",
@@ -2630,7 +2738,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/af586494-e4d1-48ed-b734-5b7f51902f04",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/af586494-e4d1-48ed-b734-5b7f51902f04/application",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "b10f5461-a5c0-4e5f-a8a1-7b705a92153d",
@@ -2648,7 +2756,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/b10f5461-a5c0-4e5f-a8a1-7b705a92153d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/b10f5461-a5c0-4e5f-a8a1-7b705a92153d/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "b14a26ad-26e6-4d8b-be1a-b00517da3b41",
@@ -2666,7 +2774,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/b14a26ad-26e6-4d8b-be1a-b00517da3b41",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/b14a26ad-26e6-4d8b-be1a-b00517da3b41/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "b196cca6-6cb3-4019-8d0f-1eaa7850bc07",
@@ -2684,7 +2792,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/b196cca6-6cb3-4019-8d0f-1eaa7850bc07",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/b196cca6-6cb3-4019-8d0f-1eaa7850bc07/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "b1d83314-030f-4335-88d6-8f440ee0039d",
@@ -2702,7 +2810,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/b1d83314-030f-4335-88d6-8f440ee0039d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/b1d83314-030f-4335-88d6-8f440ee0039d/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "b2ac526a-4dd3-4a32-83cb-9bfe41189632",
@@ -2720,7 +2828,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/b2ac526a-4dd3-4a32-83cb-9bfe41189632",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/b2ac526a-4dd3-4a32-83cb-9bfe41189632/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "b2df834b-fff8-46fa-80a3-f5ad7e7e0b96",
@@ -2738,7 +2846,25 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/b2df834b-fff8-46fa-80a3-f5ad7e7e0b96",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/b2df834b-fff8-46fa-80a3-f5ad7e7e0b96/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
+    },
+    {
+      "id": "b3e1ff90-2e09-4dce-a426-d60c72f564c4",
+      "title": "Senior Manager, Solution Architecture - SEMEA and Israel",
+      "company": "ClickHouse",
+      "location": "France",
+      "remote": "remote",
+      "department": "Go-To-Market",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-22",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/clickhouse/b3e1ff90-2e09-4dce-a426-d60c72f564c4",
+      "apply_url": "https://jobs.ashbyhq.com/clickhouse/b3e1ff90-2e09-4dce-a426-d60c72f564c4/application",
+      "first_seen": "2026-12-23T13:41:22Z",
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "b3e6d985-b540-456c-8eee-edfd79580572",
@@ -2756,7 +2882,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/b3e6d985-b540-456c-8eee-edfd79580572",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/b3e6d985-b540-456c-8eee-edfd79580572/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "b4d10dc3-451a-4ed2-bc22-d4ae050d03d0",
@@ -2774,7 +2900,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/b4d10dc3-451a-4ed2-bc22-d4ae050d03d0",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/b4d10dc3-451a-4ed2-bc22-d4ae050d03d0/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "b66b5501-17ca-4887-878b-c3c5a7273142",
@@ -2792,7 +2918,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/b66b5501-17ca-4887-878b-c3c5a7273142",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/b66b5501-17ca-4887-878b-c3c5a7273142/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "b69a9efb-c309-47b9-b787-8e975c40a1e3",
@@ -2810,7 +2936,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/b69a9efb-c309-47b9-b787-8e975c40a1e3",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/b69a9efb-c309-47b9-b787-8e975c40a1e3/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "b7f5dcb7-3a15-4d26-9b6c-69840a1c3092",
@@ -2828,7 +2954,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/b7f5dcb7-3a15-4d26-9b6c-69840a1c3092",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/b7f5dcb7-3a15-4d26-9b6c-69840a1c3092/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "b9328336-950b-402c-bd15-ad42d905aaa0",
@@ -2846,7 +2972,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/b9328336-950b-402c-bd15-ad42d905aaa0",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/b9328336-950b-402c-bd15-ad42d905aaa0/application",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "bb1fec39-20ad-4a0d-8cf4-a3745fccd2cd",
@@ -2864,7 +2990,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/bb1fec39-20ad-4a0d-8cf4-a3745fccd2cd",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/bb1fec39-20ad-4a0d-8cf4-a3745fccd2cd/application",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "bb8248a9-1beb-4a80-b7ec-8f270493702d",
@@ -2882,7 +3008,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/bb8248a9-1beb-4a80-b7ec-8f270493702d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/bb8248a9-1beb-4a80-b7ec-8f270493702d/application",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "bb889838-df22-41da-a66c-40b070ba598b",
@@ -2900,7 +3026,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/bb889838-df22-41da-a66c-40b070ba598b",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/bb889838-df22-41da-a66c-40b070ba598b/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "bdb81a3b-dd72-4785-a908-9fd394025f73",
@@ -2918,7 +3044,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/bdb81a3b-dd72-4785-a908-9fd394025f73",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/bdb81a3b-dd72-4785-a908-9fd394025f73/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "bf41aec7-162d-4e97-bcbe-44e4febb877e",
@@ -2936,7 +3062,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/bf41aec7-162d-4e97-bcbe-44e4febb877e",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/bf41aec7-162d-4e97-bcbe-44e4febb877e/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "bf739683-ec10-4a25-b891-6fb005683302",
@@ -2954,7 +3080,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/bf739683-ec10-4a25-b891-6fb005683302",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/bf739683-ec10-4a25-b891-6fb005683302/application",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "c3617664-a679-406a-8fd5-71d51a407243",
@@ -2972,7 +3098,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/c3617664-a679-406a-8fd5-71d51a407243",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/c3617664-a679-406a-8fd5-71d51a407243/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "c3a55a5b-479c-409c-b5c5-8e0eec6b25f2",
@@ -2990,7 +3116,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/c3a55a5b-479c-409c-b5c5-8e0eec6b25f2",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/c3a55a5b-479c-409c-b5c5-8e0eec6b25f2/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "c3a6792a-cbb1-46ae-8412-8807b8a4847a",
@@ -3008,7 +3134,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/c3a6792a-cbb1-46ae-8412-8807b8a4847a",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/c3a6792a-cbb1-46ae-8412-8807b8a4847a/application",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "c4bb5a89-45de-4761-8d19-f8207faf49ea",
@@ -3026,7 +3152,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/c4bb5a89-45de-4761-8d19-f8207faf49ea",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/c4bb5a89-45de-4761-8d19-f8207faf49ea/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "c832d609-ec6c-4f0f-8808-269e804846b6",
@@ -3044,7 +3170,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/c832d609-ec6c-4f0f-8808-269e804846b6",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/c832d609-ec6c-4f0f-8808-269e804846b6/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "c90e381e-b407-42c7-ae1b-6d2af457ced9",
@@ -3062,7 +3188,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/c90e381e-b407-42c7-ae1b-6d2af457ced9",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/c90e381e-b407-42c7-ae1b-6d2af457ced9/application",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "c98f0562-9232-48f2-8b51-b7e4bcc2a97b",
@@ -3080,7 +3206,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/c98f0562-9232-48f2-8b51-b7e4bcc2a97b",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/c98f0562-9232-48f2-8b51-b7e4bcc2a97b/application",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "cad55156-d34b-4071-9c0f-c730a1d09d55",
@@ -3098,7 +3224,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/cad55156-d34b-4071-9c0f-c730a1d09d55",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/cad55156-d34b-4071-9c0f-c730a1d09d55/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "cad91277-e84a-498b-875d-ebc15eba0c2b",
@@ -3116,7 +3242,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/cad91277-e84a-498b-875d-ebc15eba0c2b",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/cad91277-e84a-498b-875d-ebc15eba0c2b/application",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "caf49f06-ed35-4637-9372-f4df114e852f",
@@ -3134,7 +3260,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/caf49f06-ed35-4637-9372-f4df114e852f",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/caf49f06-ed35-4637-9372-f4df114e852f/application",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "cb09d347-5369-4f84-87cd-6ae5b84097c7",
@@ -3152,7 +3278,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/cb09d347-5369-4f84-87cd-6ae5b84097c7",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/cb09d347-5369-4f84-87cd-6ae5b84097c7/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "cbbb4347-341f-4100-8241-2d317ae7effe",
@@ -3170,7 +3296,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/cbbb4347-341f-4100-8241-2d317ae7effe",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/cbbb4347-341f-4100-8241-2d317ae7effe/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "ccb0fdf1-6223-4ecf-80a4-2060bdd721c6",
@@ -3180,7 +3306,7 @@
       "remote": "hybrid",
       "department": "Go-To-Market",
       "employment_type": "FULL_TIME",
-      "salary_text": "$240K - $290K",
+      "salary_text": "$220K - $280K",
       "salary_source": "ashby",
       "posted": "2026-12-08",
       "updated": "",
@@ -3188,7 +3314,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/ccb0fdf1-6223-4ecf-80a4-2060bdd721c6",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/ccb0fdf1-6223-4ecf-80a4-2060bdd721c6/application",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "cd764fbe-9455-4d9c-84ee-837b63c1d32d",
@@ -3206,7 +3332,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/cd764fbe-9455-4d9c-84ee-837b63c1d32d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/cd764fbe-9455-4d9c-84ee-837b63c1d32d/application",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "cdca3956-daa8-4d45-a5ea-c599924b7e2f",
@@ -3224,7 +3350,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/cdca3956-daa8-4d45-a5ea-c599924b7e2f",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/cdca3956-daa8-4d45-a5ea-c599924b7e2f/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "cf36e6db-3939-4ff0-8bcf-a3bb200d9e46",
@@ -3242,7 +3368,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/cf36e6db-3939-4ff0-8bcf-a3bb200d9e46",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/cf36e6db-3939-4ff0-8bcf-a3bb200d9e46/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "d043980e-6f82-4baf-8dea-8e20fee3e63e",
@@ -3260,7 +3386,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/d043980e-6f82-4baf-8dea-8e20fee3e63e",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/d043980e-6f82-4baf-8dea-8e20fee3e63e/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "d10194a8-a919-49ec-8beb-b2f13e5098dd",
@@ -3278,7 +3404,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/d10194a8-a919-49ec-8beb-b2f13e5098dd",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/d10194a8-a919-49ec-8beb-b2f13e5098dd/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "d1339d58-daaf-4ac6-9c48-87b0361be11d",
@@ -3296,7 +3422,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/d1339d58-daaf-4ac6-9c48-87b0361be11d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/d1339d58-daaf-4ac6-9c48-87b0361be11d/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "d1c758d9-f738-4b47-82b6-5900504c2928",
@@ -3314,7 +3440,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/d1c758d9-f738-4b47-82b6-5900504c2928",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/d1c758d9-f738-4b47-82b6-5900504c2928/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "d22fc071-6bc9-4bb1-af0b-5b23b360b2a9",
@@ -3332,7 +3458,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/d22fc071-6bc9-4bb1-af0b-5b23b360b2a9",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/d22fc071-6bc9-4bb1-af0b-5b23b360b2a9/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "d2d57fe8-0fe1-4436-b646-d361493e3b9b",
@@ -3342,7 +3468,7 @@
       "remote": "hybrid",
       "department": "Go-To-Market",
       "employment_type": "FULL_TIME",
-      "salary_text": "$240K - $260K",
+      "salary_text": "$220K - $260K",
       "salary_source": "ashby",
       "posted": "2026-11-24",
       "updated": "",
@@ -3350,7 +3476,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/d2d57fe8-0fe1-4436-b646-d361493e3b9b",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/d2d57fe8-0fe1-4436-b646-d361493e3b9b/application",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "d363e98e-f5a0-490c-9477-af00120e69a1",
@@ -3368,7 +3494,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/d363e98e-f5a0-490c-9477-af00120e69a1",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/d363e98e-f5a0-490c-9477-af00120e69a1/application",
       "first_seen": "2026-12-17T12:56:52Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "d4f2f359-428b-40bf-9eba-46a2ff4b267c",
@@ -3386,7 +3512,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/d4f2f359-428b-40bf-9eba-46a2ff4b267c",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/d4f2f359-428b-40bf-9eba-46a2ff4b267c/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "d624eea0-6241-49a5-95d9-c084451ea191",
@@ -3404,7 +3530,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/d624eea0-6241-49a5-95d9-c084451ea191",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/d624eea0-6241-49a5-95d9-c084451ea191/application",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "da6f6da1-eabf-4647-ab1c-6e138b14a6fe",
@@ -3422,7 +3548,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/da6f6da1-eabf-4647-ab1c-6e138b14a6fe",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/da6f6da1-eabf-4647-ab1c-6e138b14a6fe/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "dabecba2-7464-4fee-ac62-ead8df2c49d4",
@@ -3440,7 +3566,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/dabecba2-7464-4fee-ac62-ead8df2c49d4",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/dabecba2-7464-4fee-ac62-ead8df2c49d4/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "db498a8c-c8d8-405b-b86a-0943a5122e7d",
@@ -3458,7 +3584,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/db498a8c-c8d8-405b-b86a-0943a5122e7d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/db498a8c-c8d8-405b-b86a-0943a5122e7d/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "dd1eb66c-b6ab-4afa-9aff-7c6c254a6554",
@@ -3476,7 +3602,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/dd1eb66c-b6ab-4afa-9aff-7c6c254a6554",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/dd1eb66c-b6ab-4afa-9aff-7c6c254a6554/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "de617ed2-7ce7-4e2c-bfad-bb4d811e5e8b",
@@ -3494,7 +3620,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/de617ed2-7ce7-4e2c-bfad-bb4d811e5e8b",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/de617ed2-7ce7-4e2c-bfad-bb4d811e5e8b/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "dff279b0-4b9d-4aad-b2bf-9385dbeedd8a",
@@ -3512,7 +3638,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/dff279b0-4b9d-4aad-b2bf-9385dbeedd8a",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/dff279b0-4b9d-4aad-b2bf-9385dbeedd8a/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "e0a5ee0f-44b9-4b96-8504-b576cc843966",
@@ -3530,7 +3656,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/e0a5ee0f-44b9-4b96-8504-b576cc843966",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/e0a5ee0f-44b9-4b96-8504-b576cc843966/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "e1a83e12-d19b-40e8-b946-18d5a88b8f1c",
@@ -3548,7 +3674,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/e1a83e12-d19b-40e8-b946-18d5a88b8f1c",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/e1a83e12-d19b-40e8-b946-18d5a88b8f1c/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "e294a839-0c55-4fc1-8208-0c1df496fd00",
@@ -3566,7 +3692,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/e294a839-0c55-4fc1-8208-0c1df496fd00",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/e294a839-0c55-4fc1-8208-0c1df496fd00/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "e4b96bc5-fdd1-477a-908d-815bf03dce0a",
@@ -3584,7 +3710,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/e4b96bc5-fdd1-477a-908d-815bf03dce0a",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/e4b96bc5-fdd1-477a-908d-815bf03dce0a/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "e6ea501b-70dc-4d50-8e53-68ec87139b6d",
@@ -3602,7 +3728,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/e6ea501b-70dc-4d50-8e53-68ec87139b6d",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/e6ea501b-70dc-4d50-8e53-68ec87139b6d/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "e863d643-244a-422a-b750-292e0a0d555f",
@@ -3620,7 +3746,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/e863d643-244a-422a-b750-292e0a0d555f",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/e863d643-244a-422a-b750-292e0a0d555f/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "e925f04f-0aec-43ca-972c-9391f7a98dde",
@@ -3638,7 +3764,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/e925f04f-0aec-43ca-972c-9391f7a98dde",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/e925f04f-0aec-43ca-972c-9391f7a98dde/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "ea6fc34f-47de-4e78-9469-79d3c17fe032",
@@ -3656,7 +3782,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/ea6fc34f-47de-4e78-9469-79d3c17fe032",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/ea6fc34f-47de-4e78-9469-79d3c17fe032/application",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "ea70d072-40d5-48c9-a3cd-921a768cdbe1",
@@ -3674,7 +3800,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/ea70d072-40d5-48c9-a3cd-921a768cdbe1",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/ea70d072-40d5-48c9-a3cd-921a768cdbe1/application",
       "first_seen": "2026-12-16T17:09:51Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "ead3a360-720d-45b1-92ef-33ec5083eb02",
@@ -3692,7 +3818,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/ead3a360-720d-45b1-92ef-33ec5083eb02",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/ead3a360-720d-45b1-92ef-33ec5083eb02/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "eb0f2127-9dd0-4a3b-8f7d-f0d4f728312c",
@@ -3710,7 +3836,25 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/eb0f2127-9dd0-4a3b-8f7d-f0d4f728312c",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/eb0f2127-9dd0-4a3b-8f7d-f0d4f728312c/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
+    },
+    {
+      "id": "ee15d669-2eda-4484-a87b-b5ab172fd283",
+      "title": "Staff Product Manager, Compliance",
+      "company": "ClickHouse",
+      "location": "United States",
+      "remote": "remote",
+      "department": "Product",
+      "employment_type": "FULL_TIME",
+      "salary_text": "$200K - $290K",
+      "salary_source": "ashby",
+      "posted": "2026-12-22",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/clickhouse/ee15d669-2eda-4484-a87b-b5ab172fd283",
+      "apply_url": "https://jobs.ashbyhq.com/clickhouse/ee15d669-2eda-4484-a87b-b5ab172fd283/application",
+      "first_seen": "2026-12-23T13:41:22Z",
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "ee2aa455-86fb-4bb5-9686-7dec004fabac",
@@ -3728,7 +3872,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/ee2aa455-86fb-4bb5-9686-7dec004fabac",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/ee2aa455-86fb-4bb5-9686-7dec004fabac/application",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "f038a7b6-2329-4d27-aeca-7c93fdb043c8",
@@ -3746,7 +3890,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/f038a7b6-2329-4d27-aeca-7c93fdb043c8",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/f038a7b6-2329-4d27-aeca-7c93fdb043c8/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "f21b7a8f-cbf2-47ad-93b6-7d4e9e3f648a",
@@ -3764,7 +3908,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/f21b7a8f-cbf2-47ad-93b6-7d4e9e3f648a",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/f21b7a8f-cbf2-47ad-93b6-7d4e9e3f648a/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "f3ac2b80-9c1b-4a73-93e8-c325de226b29",
@@ -3782,7 +3926,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/f3ac2b80-9c1b-4a73-93e8-c325de226b29",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/f3ac2b80-9c1b-4a73-93e8-c325de226b29/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "f4a68601-c202-42fe-ab4d-3e7be7ec437e",
@@ -3800,7 +3944,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/f4a68601-c202-42fe-ab4d-3e7be7ec437e",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/f4a68601-c202-42fe-ab4d-3e7be7ec437e/application",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "f51d6dca-3f98-47a9-bf5e-4bbcdc0e08e6",
@@ -3818,7 +3962,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/f51d6dca-3f98-47a9-bf5e-4bbcdc0e08e6",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/f51d6dca-3f98-47a9-bf5e-4bbcdc0e08e6/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "f60d15b9-2abf-4b13-838d-bdbbb741124a",
@@ -3836,7 +3980,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/f60d15b9-2abf-4b13-838d-bdbbb741124a",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/f60d15b9-2abf-4b13-838d-bdbbb741124a/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "f6b9608e-6f42-4d0a-8a90-2cf7cc669e9b",
@@ -3854,7 +3998,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/f6b9608e-6f42-4d0a-8a90-2cf7cc669e9b",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/f6b9608e-6f42-4d0a-8a90-2cf7cc669e9b/application",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "f8d77096-72a6-41bd-bea5-af2932e394fd",
@@ -3872,7 +4016,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/f8d77096-72a6-41bd-bea5-af2932e394fd",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/f8d77096-72a6-41bd-bea5-af2932e394fd/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "fc4109da-0a8c-4636-b8b7-a10680c29e49",
@@ -3890,7 +4034,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/fc4109da-0a8c-4636-b8b7-a10680c29e49",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/fc4109da-0a8c-4636-b8b7-a10680c29e49/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "fd1e8b68-744d-480b-b38c-42ee999ecc6e",
@@ -3908,7 +4052,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/fd1e8b68-744d-480b-b38c-42ee999ecc6e",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/fd1e8b68-744d-480b-b38c-42ee999ecc6e/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "fd8daa96-8c56-4f15-9817-ce55e97a8964",
@@ -3926,7 +4070,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/fd8daa96-8c56-4f15-9817-ce55e97a8964",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/fd8daa96-8c56-4f15-9817-ce55e97a8964/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "fe15d143-e60a-43cd-b4bb-58d08ecbe859",
@@ -3944,7 +4088,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/fe15d143-e60a-43cd-b4bb-58d08ecbe859",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/fe15d143-e60a-43cd-b4bb-58d08ecbe859/application",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "fe7a2a60-f8cf-4b46-8c15-1b29364eadf5",
@@ -3962,7 +4106,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/fe7a2a60-f8cf-4b46-8c15-1b29364eadf5",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/fe7a2a60-f8cf-4b46-8c15-1b29364eadf5/application",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "fe8430ad-2150-4838-ae36-535aa659b389",
@@ -3980,7 +4124,7 @@
       "source_url": "https://jobs.ashbyhq.com/clickhouse/fe8430ad-2150-4838-ae36-535aa659b389",
       "apply_url": "https://jobs.ashbyhq.com/clickhouse/fe8430ad-2150-4838-ae36-535aa659b389/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     }
   ],
   "ats": "ashby",

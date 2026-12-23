@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-22T13:55:35Z",
+  "checked_at": "2026-12-23T13:41:22Z",
   "failed_at": null,
-  "etag": "W/\"6fbb777bdcc43a784a93dbcf32073c9c\"",
+  "etag": "W/\"5381432d6d027e64617b08f51c5c2b56\"",
   "jobs": [
     {
       "id": "4004375008",
@@ -20,7 +20,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4004375008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4004375008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4004393008",
@@ -38,7 +38,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4004393008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4004393008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4044189008",
@@ -56,7 +56,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4044189008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4044189008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069289008",
@@ -74,7 +74,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069289008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069289008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069302008",
@@ -92,25 +92,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069302008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069302008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4069308008",
-      "title": "Ice Cream Server - Arts District",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "300 S Santa Fe Ave, Suite R, Los Angeles, CA 90013",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2024-08-05",
-      "updated": "2026-10-05",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069308008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069308008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069313008",
@@ -128,7 +110,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069313008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069313008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069317008",
@@ -146,7 +128,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069317008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069317008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069323008",
@@ -164,7 +146,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069323008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069323008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069326008",
@@ -182,7 +164,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069326008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069326008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069353008",
@@ -200,25 +182,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069353008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069353008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4069354008",
-      "title": "Ice Cream Server - Fairfax",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "420 N Fairfax Avenue, Los Angeles, CA 90036",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2025-01-15",
-      "updated": "2026-08-17",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069354008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069354008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069472008",
@@ -236,25 +200,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069472008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069472008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4069497008",
-      "title": "Ice Cream Server - Franklin Village",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "5915 Franklin Ave, Los Angeles, CA 90028",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2025-08-06",
-      "updated": "2026-11-03",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069497008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069497008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069502008",
@@ -272,7 +218,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069502008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069502008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069506008",
@@ -290,7 +236,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069506008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069506008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069511008",
@@ -308,7 +254,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069511008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069511008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069549008",
@@ -326,7 +272,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069549008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069549008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069556008",
@@ -344,7 +290,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069556008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069556008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4069559008",
@@ -362,61 +308,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069559008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069559008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4069561008",
-      "title": "Ice Cream Server - Studio City",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "12833 Ventura Blvd, Suite 149, Studio City, CA 91604",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2024-10-17",
-      "updated": "2026-11-23",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069561008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069561008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4069616008",
-      "title": "Ice Cream Server - WestBend- Fort Worth",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "1621 River Run, Suite WB-C141, Fort Worth, TX 76107",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2024-07-09",
-      "updated": "2026-08-17",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069616008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069616008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4069620008",
-      "title": "Ice Cream Server - Woodland Hills",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "20929 Ventura Blvd, Suite 24, Woodland Hills, CA 91364",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2024-12-18",
-      "updated": "2026-10-28",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069620008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4069620008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4070155008",
@@ -434,7 +326,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4070155008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4070155008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4070173008",
@@ -452,25 +344,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4070173008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4070173008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4070295008",
-      "title": "Ice Cream Server - Santa Monica",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "1415 Montana Ave, Space #24, Santa Monica, CA 90401",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2024-08-30",
-      "updated": "2026-08-17",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4070295008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4070295008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4070308008",
@@ -488,7 +362,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4070308008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4070308008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4077460008",
@@ -506,7 +380,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4077460008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4077460008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4108505008",
@@ -524,7 +398,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4108505008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4108505008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4113794008",
@@ -542,7 +416,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4113794008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4113794008",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4113797008",
@@ -560,7 +434,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4113797008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4113797008",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4113818008",
@@ -578,7 +452,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4113818008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4113818008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4113826008",
@@ -596,25 +470,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4113826008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4113826008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4113828008",
-      "title": "Ice Cream Server - Park Slope",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "304 5th Avenue, Brooklyn, NY 11215",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2025-01-29",
-      "updated": "2026-11-23",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4113828008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4113828008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4115150008",
@@ -632,7 +488,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4115150008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4115150008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4115151008",
@@ -650,25 +506,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4115151008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4115151008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4115965008",
-      "title": "Ice Cream Server - UTC La Jolla",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "4301 La Jolla Village Dr, Suite 2035, San Diego, CA 92122",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2024-08-30",
-      "updated": "2026-08-17",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4115965008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4115965008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4117875008",
@@ -686,7 +524,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4117875008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4117875008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4132603008",
@@ -704,7 +542,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4132603008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4132603008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4137255008",
@@ -722,7 +560,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4137255008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4137255008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4137256008",
@@ -740,7 +578,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4137256008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4137256008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4143813008",
@@ -758,7 +596,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143813008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143813008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4143814008",
@@ -776,25 +614,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143814008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143814008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4143825008",
-      "title": "Ice Cream Server - Astoria",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "33-01 Ditmars Blvd, Astoria, NY 11105",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2025-02-19",
-      "updated": "2026-09-16",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143825008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143825008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4143832008",
@@ -812,25 +632,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143832008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143832008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4143857008",
-      "title": "Ice Cream Server - Bergen St",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "81 Bergen St, Brooklyn, NY 11201",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2025-02-04",
-      "updated": "2026-08-17",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143857008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143857008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4143873008",
@@ -848,7 +650,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143873008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143873008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4143874008",
@@ -866,7 +668,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143874008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143874008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4143877008",
@@ -884,7 +686,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143877008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143877008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4143878008",
@@ -902,25 +704,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143878008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4143878008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4147328008",
-      "title": "Ice Cream Server - Miami Beach",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "1600 Collins Avenue, Miami Beach, FL 33139",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2024-10-04",
-      "updated": "2026-09-29",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4147328008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4147328008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4176236008",
@@ -938,7 +722,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4176236008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4176236008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4180713008",
@@ -956,7 +740,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180713008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180713008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4180714008",
@@ -974,7 +758,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180714008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180714008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4180715008",
@@ -992,7 +776,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180715008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180715008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4180719008",
@@ -1010,7 +794,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180719008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180719008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4180720008",
@@ -1028,7 +812,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180720008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180720008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4180721008",
@@ -1046,7 +830,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180721008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180721008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4180722008",
@@ -1064,7 +848,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180722008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4180722008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4351640008",
@@ -1082,7 +866,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4351640008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4351640008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4351685008",
@@ -1100,25 +884,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4351685008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4351685008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4459057008",
-      "title": "Ice Cream Server - Edgehill Village",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "1200 Villa Pl Ste 113, Nashville, TN 37212",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2025-01-07",
-      "updated": "2026-11-04",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4459057008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4459057008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4483621008",
@@ -1136,7 +902,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4483621008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4483621008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4485428008",
@@ -1154,7 +920,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4485428008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4485428008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4497738008",
@@ -1172,7 +938,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4497738008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4497738008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4522929008",
@@ -1190,7 +956,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4522929008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4522929008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4523085008",
@@ -1208,7 +974,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4523085008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4523085008",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4523090008",
@@ -1226,7 +992,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4523090008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4523090008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4523095008",
@@ -1244,7 +1010,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4523095008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4523095008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4685634008",
@@ -1262,7 +1028,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4685634008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4685634008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4694695008",
@@ -1280,7 +1046,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4694695008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4694695008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4694716008",
@@ -1298,7 +1064,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4694716008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4694716008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4694720008",
@@ -1316,25 +1082,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4694720008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4694720008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4694724008",
-      "title": "Ice Cream Server - Willis Tower",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "233 S Wacker Drive Chicago, IL 60606",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2025-06-23",
-      "updated": "2026-08-17",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4694724008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4694724008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4785481008",
@@ -1352,7 +1100,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4785481008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4785481008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4799624008",
@@ -1370,25 +1118,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4799624008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4799624008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4799634008",
-      "title": "Ice Cream Server - Ardmore",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "32 Parking Plaza, Unit 104, Ardmore, PA 19003",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2025-07-23",
-      "updated": "2026-08-17",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4799634008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4799634008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4799637008",
@@ -1406,7 +1136,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4799637008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4799637008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4799638008",
@@ -1424,25 +1154,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4799638008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4799638008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4817764008",
-      "title": "Ice Cream Server - Wicker Park",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "1555 N. Damen Avenue Chicago, IL 60622",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2025-07-23",
-      "updated": "2026-08-17",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4817764008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4817764008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4820739008",
@@ -1460,7 +1172,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4820739008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4820739008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4825994008",
@@ -1478,25 +1190,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4825994008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4825994008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "4826019008",
-      "title": "Ice Cream Server - Mary Brickell Village",
-      "company": "Van Leeuwen Ice Cream",
-      "location": "900 S Miami Ave 172, Miami, FL 33130",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2025-08-26",
-      "updated": "2026-09-29",
-      "deadline": "",
-      "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4826019008",
-      "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4826019008",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4826022008",
@@ -1514,7 +1208,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4826022008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4826022008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "4826025008",
@@ -1532,7 +1226,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4826025008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=4826025008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5078530008",
@@ -1550,7 +1244,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5078530008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5078530008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5080223008",
@@ -1568,7 +1262,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5080223008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5080223008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5131427008",
@@ -1586,7 +1280,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5131427008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5131427008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5173390008",
@@ -1604,7 +1298,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5173390008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5173390008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5174694008",
@@ -1622,7 +1316,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5174694008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5174694008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5175732008",
@@ -1640,7 +1334,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5175732008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5175732008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5185227008",
@@ -1658,7 +1352,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5185227008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5185227008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5185319008",
@@ -1676,7 +1370,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5185319008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5185319008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5469813008",
@@ -1694,7 +1388,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5469813008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5469813008",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "5497483008",
@@ -1712,7 +1406,7 @@
       "source_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5497483008",
       "apply_url": "https://vanleeuwenicecream.com/jobs/?gh_jid=5497483008",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     }
   ],
   "ats": "greenhouse",

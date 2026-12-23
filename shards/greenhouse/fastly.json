@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-22T13:55:35Z",
+  "checked_at": "2026-12-23T13:41:22Z",
   "failed_at": null,
-  "etag": "W/\"27ccb21306394bcfbbeacf1cc01f8a7c\"",
+  "etag": "W/\"9fd7ee7dfc4e99afb17eeb832603b877\"",
   "jobs": [
     {
       "id": "7901940",
@@ -15,12 +15,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-05-11",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=7901940",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=7901940",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8079946",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-22",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8079946",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8079946",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8089199",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-27",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8089199",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8089199",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8105433",
@@ -69,12 +69,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-04",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8105433",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8105433",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8153142",
@@ -87,12 +87,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-08",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8153142",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8153142",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8180885",
@@ -105,12 +105,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-15",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8180885",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8180885",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8220907",
@@ -123,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-22",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8220907",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8220907",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8226276",
@@ -141,12 +141,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-25",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8226276",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8226276",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8237484",
@@ -159,12 +159,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-28",
-      "updated": "2026-12-11",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8237484",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8237484",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8237553",
@@ -177,12 +177,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-13",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8237553",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8237553",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8239218",
@@ -200,7 +200,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8239218",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8239218",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8260034",
@@ -213,12 +213,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8260034",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8260034",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8263424",
@@ -231,12 +231,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-08",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8263424",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8263424",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8280745",
@@ -254,7 +254,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8280745",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8280745",
       "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8284458",
@@ -267,12 +267,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-15",
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284458",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284458",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8284505",
@@ -285,12 +285,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-15",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284505",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8284505",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8300769",
@@ -303,12 +303,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-27",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8300769",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8300769",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8301586",
@@ -321,12 +321,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-20",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8301586",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8301586",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8334023",
@@ -339,12 +339,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-30",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8334023",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8334023",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8337296",
@@ -357,12 +357,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-04",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8337296",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8337296",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8337806",
@@ -375,12 +375,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-04",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8337806",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8337806",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8347932",
@@ -398,7 +398,7 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8347932",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8347932",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8349719",
@@ -411,12 +411,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-04",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8349719",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8349719",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8371972",
@@ -429,12 +429,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8371972",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8371972",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8373849",
@@ -447,12 +447,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-12",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8373849",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8373849",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8399827",
@@ -465,12 +465,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-19",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8399827",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8399827",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8399830",
@@ -483,12 +483,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-19",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8399830",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8399830",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8404656",
@@ -501,30 +501,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8404656",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8404656",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-22T13:55:35Z"
-    },
-    {
-      "id": "8407013",
-      "title": "Tech Compliance Lead (FedRAMP)",
-      "company": "Fastly",
-      "location": "Denver, CO; San Francisco, CA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-23",
-      "updated": "2026-12-09",
-      "deadline": "",
-      "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8407013",
-      "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8407013",
-      "first_seen": "2026-11-23T18:00:07Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8412456",
@@ -537,12 +519,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-01",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8412456",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8412456",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8412485",
@@ -555,12 +537,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-01",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8412485",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8412485",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8431214",
@@ -573,12 +555,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-01",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8431214",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8431214",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8441910",
@@ -591,16 +573,16 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-03",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8441910",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8441910",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8443426",
-      "title": "Sr Director, Chief of Staff to Chief Product Officer",
+      "title": "Senior Director, Chief of Staff to Chief Product Officer",
       "company": "Fastly",
       "location": "Denver, CO; New York City, NY; San Francisco, CA",
       "remote": "unspecified",
@@ -609,12 +591,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-08",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8443426",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8443426",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8446667",
@@ -627,12 +609,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-04",
-      "updated": "2026-12-15",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8446667",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8446667",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8461754",
@@ -645,12 +627,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-09",
-      "updated": "2026-12-10",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8461754",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8461754",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8463979",
@@ -663,12 +645,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-08",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8463979",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8463979",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8464191",
@@ -681,12 +663,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-08",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8464191",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8464191",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8464881",
@@ -699,12 +681,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-11",
-      "updated": "2026-12-15",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8464881",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8464881",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8465421",
@@ -717,12 +699,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-08",
-      "updated": "2026-12-09",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8465421",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8465421",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8469408",
@@ -735,12 +717,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8469408",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8469408",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8471893",
@@ -753,12 +735,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-09",
-      "updated": "2026-12-10",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8471893",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8471893",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8476390",
@@ -771,12 +753,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-14",
-      "updated": "2026-12-16",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8476390",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8476390",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8477237",
@@ -789,12 +771,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8477237",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8477237",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8486174",
@@ -807,12 +789,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-17",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8486174",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8486174",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8496807",
@@ -825,12 +807,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8496807",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8496807",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8499580",
@@ -843,12 +825,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8499580",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8499580",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8499644",
@@ -861,12 +843,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "deadline": "",
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8499644",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8499644",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
     },
     {
       "id": "8505979",
@@ -884,7 +866,43 @@
       "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8505979",
       "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8505979",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-22T13:55:35Z"
+      "last_checked": "2026-12-23T13:41:22Z"
+    },
+    {
+      "id": "8509154",
+      "title": "Senior Software Engineer - Security Products",
+      "company": "Fastly",
+      "location": "Denver, CO; New York City, NY; San Francisco, CA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-22",
+      "updated": "2026-12-22",
+      "deadline": "",
+      "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8509154",
+      "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8509154",
+      "first_seen": "2026-12-23T13:41:22Z",
+      "last_checked": "2026-12-23T13:41:22Z"
+    },
+    {
+      "id": "8509640",
+      "title": "Commercial Account Executive - Media & Entertainment",
+      "company": "Fastly",
+      "location": "Denver, CO; San Francisco, CA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-22",
+      "updated": "2026-12-22",
+      "deadline": "",
+      "source_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8509640",
+      "apply_url": "https://www.fastly.com/about/jobs/apply?gh_jid=8509640",
+      "first_seen": "2026-12-23T13:41:22Z",
+      "last_checked": "2026-12-23T13:41:22Z"
     }
   ],
   "ats": "greenhouse",
