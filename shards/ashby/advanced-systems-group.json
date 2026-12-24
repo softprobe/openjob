@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-23T13:41:22Z",
+  "checked_at": "2026-12-24T13:46:38Z",
   "failed_at": null,
   "etag": "W/\"job-board:aa36c34336bffcaa6d5d0fa77d4fc089f9bda19fe9a7135cbbb8daf0a8d58a47\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/0424d5e9-2d45-4b2c-bd3f-76a9ed867de4",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/0424d5e9-2d45-4b2c-bd3f-76a9ed867de4/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "0c22e52e-7baf-4415-be01-f60504fe895b",
@@ -38,7 +38,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/0c22e52e-7baf-4415-be01-f60504fe895b",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/0c22e52e-7baf-4415-be01-f60504fe895b/application",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "0fca15e3-073d-492d-ba23-faaaf5837587",
@@ -56,7 +56,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/0fca15e3-073d-492d-ba23-faaaf5837587",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/0fca15e3-073d-492d-ba23-faaaf5837587/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "24910404-af46-41f7-8494-a4b6355d5709",
@@ -74,7 +74,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/24910404-af46-41f7-8494-a4b6355d5709",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/24910404-af46-41f7-8494-a4b6355d5709/application",
       "first_seen": "2026-12-23T13:41:22Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "27dd9536-9843-43b8-b1c5-a7e0d9aacea6",
@@ -92,7 +92,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/27dd9536-9843-43b8-b1c5-a7e0d9aacea6",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/27dd9536-9843-43b8-b1c5-a7e0d9aacea6/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "2fa0a6fd-efca-4ff8-b382-a67869d83c84",
@@ -110,7 +110,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/2fa0a6fd-efca-4ff8-b382-a67869d83c84",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/2fa0a6fd-efca-4ff8-b382-a67869d83c84/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "3d1e7dda-c6fa-45f2-96bb-beede7c98e4b",
@@ -128,7 +128,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/3d1e7dda-c6fa-45f2-96bb-beede7c98e4b",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/3d1e7dda-c6fa-45f2-96bb-beede7c98e4b/application",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4a9a978d-daab-42bd-b8b4-c02059f34488",
@@ -146,7 +146,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/4a9a978d-daab-42bd-b8b4-c02059f34488",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/4a9a978d-daab-42bd-b8b4-c02059f34488/application",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4d6d2e4a-7fa6-4938-8c2b-42255cd37864",
@@ -164,7 +164,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/4d6d2e4a-7fa6-4938-8c2b-42255cd37864",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/4d6d2e4a-7fa6-4938-8c2b-42255cd37864/application",
       "first_seen": "2026-12-20T12:06:37Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "518da581-abae-4b0f-a544-1f69db26dae1",
@@ -182,7 +182,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/518da581-abae-4b0f-a544-1f69db26dae1",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/518da581-abae-4b0f-a544-1f69db26dae1/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "56273871-6f33-45e0-a6b1-db8388ccc0f4",
@@ -200,7 +200,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/56273871-6f33-45e0-a6b1-db8388ccc0f4",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/56273871-6f33-45e0-a6b1-db8388ccc0f4/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "65d8a80d-65ad-41a9-bba3-a9055959edd0",
@@ -218,7 +218,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/65d8a80d-65ad-41a9-bba3-a9055959edd0",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/65d8a80d-65ad-41a9-bba3-a9055959edd0/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "6f804754-0610-4371-ac38-999aed01dab6",
@@ -236,7 +236,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/6f804754-0610-4371-ac38-999aed01dab6",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/6f804754-0610-4371-ac38-999aed01dab6/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "804e5004-dd23-456c-9d71-833908c11ba6",
@@ -254,7 +254,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/804e5004-dd23-456c-9d71-833908c11ba6",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/804e5004-dd23-456c-9d71-833908c11ba6/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8db3089e-96e6-4f33-a82e-4d8dc417cfc3",
@@ -272,7 +272,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/8db3089e-96e6-4f33-a82e-4d8dc417cfc3",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/8db3089e-96e6-4f33-a82e-4d8dc417cfc3/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "9ba069d9-7daa-4ef8-98ee-2658e25782a5",
@@ -290,7 +290,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/9ba069d9-7daa-4ef8-98ee-2658e25782a5",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/9ba069d9-7daa-4ef8-98ee-2658e25782a5/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "9d0e5d6f-a721-44a5-8216-3a610c7f223e",
@@ -308,7 +308,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/9d0e5d6f-a721-44a5-8216-3a610c7f223e",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/9d0e5d6f-a721-44a5-8216-3a610c7f223e/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "9fb3d9b0-ab96-4185-9daf-d50caac5953e",
@@ -326,7 +326,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/9fb3d9b0-ab96-4185-9daf-d50caac5953e",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/9fb3d9b0-ab96-4185-9daf-d50caac5953e/application",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "a22e7fde-e418-4884-a3e7-1b3ceed38342",
@@ -344,7 +344,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/a22e7fde-e418-4884-a3e7-1b3ceed38342",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/a22e7fde-e418-4884-a3e7-1b3ceed38342/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "a4223175-1288-4156-992e-d6bc8fdb76f4",
@@ -362,7 +362,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/a4223175-1288-4156-992e-d6bc8fdb76f4",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/a4223175-1288-4156-992e-d6bc8fdb76f4/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "aa45e3e4-fcf1-4a04-92ad-da02fa0680c0",
@@ -380,7 +380,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/aa45e3e4-fcf1-4a04-92ad-da02fa0680c0",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/aa45e3e4-fcf1-4a04-92ad-da02fa0680c0/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "b94f4b15-cd51-4aef-9075-e319ff001018",
@@ -398,7 +398,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/b94f4b15-cd51-4aef-9075-e319ff001018",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/b94f4b15-cd51-4aef-9075-e319ff001018/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "b9774506-54d4-45ac-8924-52dc8846ac77",
@@ -416,7 +416,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/b9774506-54d4-45ac-8924-52dc8846ac77",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/b9774506-54d4-45ac-8924-52dc8846ac77/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "c35cea3a-9bc5-4065-bcca-73db6bcae4db",
@@ -434,7 +434,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/c35cea3a-9bc5-4065-bcca-73db6bcae4db",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/c35cea3a-9bc5-4065-bcca-73db6bcae4db/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "c7c2cedc-f291-439f-81a6-0d45e5d341a1",
@@ -452,7 +452,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/c7c2cedc-f291-439f-81a6-0d45e5d341a1",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/c7c2cedc-f291-439f-81a6-0d45e5d341a1/application",
       "first_seen": "2026-12-17T12:56:52Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "c88c8b73-7283-4627-a6c0-6eb62fe2feb4",
@@ -470,7 +470,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/c88c8b73-7283-4627-a6c0-6eb62fe2feb4",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/c88c8b73-7283-4627-a6c0-6eb62fe2feb4/application",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "cc71da55-c15c-4758-ac85-59625376385c",
@@ -488,7 +488,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/cc71da55-c15c-4758-ac85-59625376385c",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/cc71da55-c15c-4758-ac85-59625376385c/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "d269b45a-fb49-415e-9c35-b8057413130c",
@@ -506,7 +506,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/d269b45a-fb49-415e-9c35-b8057413130c",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/d269b45a-fb49-415e-9c35-b8057413130c/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "db3bb428-cbff-4676-80f7-98015f433411",
@@ -524,7 +524,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/db3bb428-cbff-4676-80f7-98015f433411",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/db3bb428-cbff-4676-80f7-98015f433411/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "e311aed9-dedf-4e0f-97e9-f9b9d745244f",
@@ -542,7 +542,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/e311aed9-dedf-4e0f-97e9-f9b9d745244f",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/e311aed9-dedf-4e0f-97e9-f9b9d745244f/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "e85f3529-b0a7-4af2-a092-75528bee7ae8",
@@ -560,7 +560,7 @@
       "source_url": "https://jobs.ashbyhq.com/advanced-systems-group/e85f3529-b0a7-4af2-a092-75528bee7ae8",
       "apply_url": "https://jobs.ashbyhq.com/advanced-systems-group/e85f3529-b0a7-4af2-a092-75528bee7ae8/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     }
   ],
   "ats": "ashby",

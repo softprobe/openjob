@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-23T13:41:22Z",
+  "checked_at": "2026-12-24T13:46:38Z",
   "failed_at": null,
-  "etag": "W/\"9b230bd4040b9e6ad0a269b2642859ac\"",
+  "etag": "W/\"faaff3a39a877a3de0ae9e2e09dbb1a3\"",
   "jobs": [
     {
       "id": "4779989101",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4779989101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4779989101",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4821828101",
@@ -38,25 +38,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4821828101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/4821828101",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-23T13:41:22Z"
-    },
-    {
-      "id": "5042226101",
-      "title": "Floor Lead - Back of House Operations",
-      "company": "Gymshark",
-      "location": "New York, New York, United States",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-19",
-      "updated": "2026-12-17",
-      "deadline": "",
-      "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5042226101",
-      "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5042226101",
-      "first_seen": "2026-12-17T12:56:52Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "5044086101",
@@ -74,7 +56,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5044086101",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "5075969101",
@@ -92,7 +74,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5075969101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5075969101",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "5082014101",
@@ -110,7 +92,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5082014101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5082014101",
       "first_seen": "2026-12-23T13:41:22Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "5084304101",
@@ -128,7 +110,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5084304101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5084304101",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "5085595101",
@@ -146,7 +128,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5085595101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5085595101",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "5085631101",
@@ -164,7 +146,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5085631101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5085631101",
       "first_seen": "2026-12-23T13:41:22Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "5087110101",
@@ -182,7 +164,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5087110101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5087110101",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "5087200101",
@@ -200,7 +182,7 @@
       "source_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5087200101",
       "apply_url": "https://job-boards.eu.greenhouse.io/gymshark/jobs/5087200101",
       "first_seen": "2026-12-23T13:41:22Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     }
   ],
   "ats": "greenhouse",

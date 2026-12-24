@@ -1,9 +1,27 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-23T13:41:22Z",
+  "checked_at": "2026-12-24T13:46:38Z",
   "failed_at": null,
-  "etag": "W/\"704789f49972f35c067a6ec3aaf95f12\"",
+  "etag": "W/\"6272c4f5f36b704fd6364dedb78980a5\"",
   "jobs": [
+    {
+      "id": "4686251006",
+      "title": "Head of Research & Development",
+      "company": "Aegis Ventures",
+      "location": "Remote",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-23",
+      "updated": "2026-12-23",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4686251006",
+      "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4686251006",
+      "first_seen": "2026-12-24T13:46:38Z",
+      "last_checked": "2026-12-24T13:46:38Z"
+    },
     {
       "id": "4686285006",
       "title": "Account Executive",
@@ -20,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4686285006",
       "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4686285006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4686290006",
@@ -38,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4686290006",
       "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4686290006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4686292006",
@@ -56,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4686292006",
       "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4686292006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4686295006",
@@ -74,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4686295006",
       "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4686295006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4686298006",
@@ -92,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4686298006",
       "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4686298006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4701414006",
@@ -110,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4701414006",
       "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4701414006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4713686006",
@@ -123,12 +141,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-15",
-      "updated": "2026-10-27",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4713686006",
       "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4713686006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4714383006",
@@ -146,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4714383006",
       "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4714383006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4723904006",
@@ -164,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4723904006",
       "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4723904006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4724277006",
@@ -182,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4724277006",
       "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4724277006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4726462006",
@@ -200,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4726462006",
       "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4726462006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4730663006",
@@ -218,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4730663006",
       "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4730663006",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4731947006",
@@ -236,7 +254,25 @@
       "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4731947006",
       "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4731947006",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
+    },
+    {
+      "id": "4738527006",
+      "title": "QA Coordinator",
+      "company": "Aegis Ventures",
+      "location": "Remote within the U.S.",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-23",
+      "updated": "2026-12-23",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4738527006",
+      "apply_url": "https://job-boards.greenhouse.io/aegisventures/jobs/4738527006",
+      "first_seen": "2026-12-24T13:46:38Z",
+      "last_checked": "2026-12-24T13:46:38Z"
     }
   ],
   "ats": "greenhouse",

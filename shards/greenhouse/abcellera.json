@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-23T13:41:22Z",
+  "checked_at": "2026-12-24T13:46:38Z",
   "failed_at": null,
-  "etag": "W/\"cc07182048a7fc06a760a209645c6c1b\"",
+  "etag": "W/\"64e47833698051ce77ee9534c2f32caa\"",
   "jobs": [
     {
       "id": "6578101003",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/6578101003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/6578101003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "7751915003",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/7751915003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/7751915003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "7751935003",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/7751935003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/7751935003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "7982660003",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/7982660003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/7982660003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "7984864003",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/7984864003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/7984864003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "7997648003",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/7997648003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/7997648003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "7998872003",
@@ -128,7 +128,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/7998872003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/7998872003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8002795003",
@@ -146,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8002795003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8002795003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8005904003",
@@ -164,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8005904003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8005904003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8005913003",
@@ -182,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8005913003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8005913003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8007420003",
@@ -200,25 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8007420003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8007420003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
-    },
-    {
-      "id": "8015798003",
-      "title": "Senior QC Data Reviewer",
-      "company": "AbCellera",
-      "location": "Vancouver",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-07",
-      "updated": "2026-11-04",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8015798003",
-      "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8015798003",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8015874003",
@@ -236,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8015874003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8015874003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8016018003",
@@ -254,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8016018003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8016018003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8017337003",
@@ -272,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8017337003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8017337003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8020415003",
@@ -290,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8020415003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8020415003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8021010003",
@@ -308,25 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8021010003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8021010003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
-    },
-    {
-      "id": "8042325003",
-      "title": "Director, CMC Quality",
-      "company": "AbCellera",
-      "location": "Vancouver",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-22",
-      "updated": "2026-11-04",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8042325003",
-      "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8042325003",
-      "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8043274003",
@@ -344,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8043274003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8043274003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8043453003",
@@ -362,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8043453003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8043453003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8196014003",
@@ -380,7 +344,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8196014003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8196014003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8196021003",
@@ -398,7 +362,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8196021003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8196021003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8198904003",
@@ -416,7 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8198904003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8198904003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8199423003",
@@ -434,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8199423003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8199423003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8201113003",
@@ -452,7 +416,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8201113003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8201113003",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8214460003",
@@ -470,7 +434,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8214460003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8214460003",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8214472003",
@@ -488,7 +452,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8214472003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8214472003",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8216700003",
@@ -506,7 +470,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8216700003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8216700003",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8220033003",
@@ -524,7 +488,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8220033003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8220033003",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8220098003",
@@ -542,7 +506,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8220098003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8220098003",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8237481003",
@@ -560,7 +524,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8237481003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8237481003",
       "first_seen": "2026-12-17T12:56:52Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8238009003",
@@ -578,7 +542,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8238009003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8238009003",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8238021003",
@@ -596,7 +560,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8238021003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8238021003",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8238026003",
@@ -614,7 +578,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8238026003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8238026003",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8238032003",
@@ -632,7 +596,7 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8238032003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8238032003",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8238186003",
@@ -650,7 +614,115 @@
       "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8238186003",
       "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8238186003",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
+    },
+    {
+      "id": "8242709003",
+      "title": "Senior QC Data Reviewer",
+      "company": "AbCellera",
+      "location": "Vancouver",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-23",
+      "updated": "2026-12-23",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8242709003",
+      "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8242709003",
+      "first_seen": "2026-12-24T13:46:38Z",
+      "last_checked": "2026-12-24T13:46:38Z"
+    },
+    {
+      "id": "8242710003",
+      "title": "Director, CMC Quality",
+      "company": "AbCellera",
+      "location": "Vancouver",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-23",
+      "updated": "2026-12-23",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8242710003",
+      "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8242710003",
+      "first_seen": "2026-12-24T13:46:38Z",
+      "last_checked": "2026-12-24T13:46:38Z"
+    },
+    {
+      "id": "8242716003",
+      "title": "External QA Specialist/Manager",
+      "company": "AbCellera",
+      "location": "Vancouver",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-23",
+      "updated": "2026-12-23",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8242716003",
+      "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8242716003",
+      "first_seen": "2026-12-24T13:46:38Z",
+      "last_checked": "2026-12-24T13:46:38Z"
+    },
+    {
+      "id": "8242719003",
+      "title": "QA Operations Manager (12-month contract)",
+      "company": "AbCellera",
+      "location": "Vancouver",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "CONTRACTOR",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-23",
+      "updated": "2026-12-23",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8242719003",
+      "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8242719003",
+      "first_seen": "2026-12-24T13:46:38Z",
+      "last_checked": "2026-12-24T13:46:38Z"
+    },
+    {
+      "id": "8242725003",
+      "title": "Quality and Compliance Specialist/Manager",
+      "company": "AbCellera",
+      "location": "Vancouver",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-23",
+      "updated": "2026-12-23",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8242725003",
+      "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8242725003",
+      "first_seen": "2026-12-24T13:46:38Z",
+      "last_checked": "2026-12-24T13:46:38Z"
+    },
+    {
+      "id": "8242728003",
+      "title": "Batch Disposition Manager",
+      "company": "AbCellera",
+      "location": "Vancouver",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-23",
+      "updated": "2026-12-23",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/abcellera/jobs/8242728003",
+      "apply_url": "https://job-boards.greenhouse.io/abcellera/jobs/8242728003",
+      "first_seen": "2026-12-24T13:46:38Z",
+      "last_checked": "2026-12-24T13:46:38Z"
     }
   ],
   "ats": "greenhouse",

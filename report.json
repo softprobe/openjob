@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-23T13:41:22Z",
+  "generated": "2026-12-24T13:46:38Z",
   "publish": true,
   "companies": 369,
-  "jobs": 31504,
+  "jobs": 31422,
   "before": {
-    "greenhouse": 12356,
-    "moka": 13938,
+    "greenhouse": 12273,
+    "moka": 13932,
     "workable": 5,
-    "ashby": 3533,
-    "lever": 1780
+    "lever": 1767,
+    "ashby": 3527
   },
   "after": {
-    "greenhouse": 12273,
-    "ashby": 3527,
-    "lever": 1767,
-    "moka": 13932,
-    "workable": 5
+    "greenhouse": 12233,
+    "ashby": 3509,
+    "lever": 1766,
+    "moka": 13907,
+    "workable": 7
   },
   "dropped": [],
   "hidden": [
@@ -60,6 +60,11 @@
       "ats": "greenhouse",
       "board": "abnormalsecurity",
       "slug": "abnormal"
+    },
+    {
+      "ats": "lever",
+      "board": "aeva",
+      "slug": "aeva-inc"
     },
     {
       "ats": "greenhouse",

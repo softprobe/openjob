@@ -1,27 +1,9 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-23T13:41:22Z",
+  "checked_at": "2026-12-24T13:46:38Z",
   "failed_at": null,
-  "etag": "W/\"61de68a37055ec5b5377d377a6bd99d9\"",
+  "etag": "W/\"144610fa86faec4b69d281f94ced2110\"",
   "jobs": [
-    {
-      "id": "5995653004",
-      "title": "Sales Development Representative (SDR)",
-      "company": "Awardco",
-      "location": "Lindon, Utah",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-05-13",
-      "updated": "2026-10-20",
-      "deadline": "",
-      "source_url": "https://award.co/position?gh_jid=5995653004",
-      "apply_url": "https://award.co/position?gh_jid=5995653004",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
-    },
     {
       "id": "6253652004",
       "title": "Senior Systems Engineer, Finance & Revenue",
@@ -38,7 +20,7 @@
       "source_url": "https://award.co/position?gh_jid=6253652004",
       "apply_url": "https://award.co/position?gh_jid=6253652004",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "6289976004",
@@ -56,7 +38,7 @@
       "source_url": "https://award.co/position?gh_jid=6289976004",
       "apply_url": "https://award.co/position?gh_jid=6289976004",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     }
   ],
   "ats": "greenhouse",

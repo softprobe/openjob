@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-23T13:41:22Z",
+  "checked_at": "2026-12-24T13:46:38Z",
   "failed_at": null,
-  "etag": "W/\"7797dad503ca3a994e00244784b429a7\"",
+  "etag": "W/\"83aa30578b2c26ad22cdfe41b0251b32\"",
   "jobs": [
     {
       "id": "4136487009",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4136487009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4136487009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4140569009",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140569009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140569009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4140877009",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140877009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140877009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4140893009",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140893009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140893009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4140898009",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140898009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140898009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4140911009",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140911009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4140911009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4317251009",
@@ -123,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-14",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4317251009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4317251009",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4318337009",
@@ -141,12 +141,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-15",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4318337009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4318337009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4395330009",
@@ -159,12 +159,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-03",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4395330009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4395330009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4443978009",
@@ -177,12 +177,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-09",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4443978009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4443978009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4450583009",
@@ -195,12 +195,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-13",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4450583009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4450583009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4474885009",
@@ -213,12 +213,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-02",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4474885009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4474885009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4477567009",
@@ -231,12 +231,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4477567009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4477567009",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4537535009",
@@ -249,12 +249,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-08",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4537535009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4537535009",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4540258009",
@@ -267,12 +267,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-21",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540258009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540258009",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4540525009",
@@ -285,12 +285,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-09",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540525009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540525009",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4540611009",
@@ -303,12 +303,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-08",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540611009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540611009",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4540947009",
@@ -321,12 +321,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-08",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540947009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4540947009",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4541057009",
@@ -339,12 +339,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-08",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4541057009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4541057009",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4558975009",
@@ -357,12 +357,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-17",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4558975009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4558975009",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "4562240009",
@@ -375,12 +375,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-21",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/navapbc/jobs/4562240009",
       "apply_url": "https://job-boards.greenhouse.io/navapbc/jobs/4562240009",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     }
   ],
   "ats": "greenhouse",

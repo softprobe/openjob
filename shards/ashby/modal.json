@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-23T13:41:22Z",
+  "checked_at": "2026-12-24T13:46:38Z",
   "failed_at": null,
-  "etag": "W/\"job-board:07c468d597e689ab1a87da534ff3747d1c385d08351aefc567f6517bd5075a64\"",
+  "etag": "W/\"job-board:1580c368d445c65b54766690bb0fc30991f9a297fdc2f303ee8f9adfb600f0b0\"",
   "jobs": [
     {
       "id": "053ff040-7701-40fb-b349-2f8ea5f870d6",
@@ -20,7 +20,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/053ff040-7701-40fb-b349-2f8ea5f870d6",
       "apply_url": "https://jobs.ashbyhq.com/modal/053ff040-7701-40fb-b349-2f8ea5f870d6/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "0656b9d5-fea1-4838-a291-8e5316058319",
@@ -38,7 +38,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/0656b9d5-fea1-4838-a291-8e5316058319",
       "apply_url": "https://jobs.ashbyhq.com/modal/0656b9d5-fea1-4838-a291-8e5316058319/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "071da781-5891-4db4-8a71-0e5f86f2b46f",
@@ -56,7 +56,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/071da781-5891-4db4-8a71-0e5f86f2b46f",
       "apply_url": "https://jobs.ashbyhq.com/modal/071da781-5891-4db4-8a71-0e5f86f2b46f/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "0aa753bb-3e80-45e1-a4d6-08edd730bd65",
@@ -74,7 +74,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/0aa753bb-3e80-45e1-a4d6-08edd730bd65",
       "apply_url": "https://jobs.ashbyhq.com/modal/0aa753bb-3e80-45e1-a4d6-08edd730bd65/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "0d9c249b-f305-4b0e-b325-3242ac7274e7",
@@ -92,7 +92,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/0d9c249b-f305-4b0e-b325-3242ac7274e7",
       "apply_url": "https://jobs.ashbyhq.com/modal/0d9c249b-f305-4b0e-b325-3242ac7274e7/application",
       "first_seen": "2026-11-30T19:04:32Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "1dffcf2e-32e1-4caa-a1ca-21ad416d4598",
@@ -110,7 +110,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/1dffcf2e-32e1-4caa-a1ca-21ad416d4598",
       "apply_url": "https://jobs.ashbyhq.com/modal/1dffcf2e-32e1-4caa-a1ca-21ad416d4598/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "21227978-6373-480f-a700-53cad135d8c4",
@@ -128,7 +128,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/21227978-6373-480f-a700-53cad135d8c4",
       "apply_url": "https://jobs.ashbyhq.com/modal/21227978-6373-480f-a700-53cad135d8c4/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "225b43d8-ef14-4082-b16e-005c74b42957",
@@ -146,7 +146,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/225b43d8-ef14-4082-b16e-005c74b42957",
       "apply_url": "https://jobs.ashbyhq.com/modal/225b43d8-ef14-4082-b16e-005c74b42957/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "23311dfd-2a80-40dc-a41c-1ff7202e15a2",
@@ -164,7 +164,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/23311dfd-2a80-40dc-a41c-1ff7202e15a2",
       "apply_url": "https://jobs.ashbyhq.com/modal/23311dfd-2a80-40dc-a41c-1ff7202e15a2/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "26039f3d-4b95-4534-9e62-0c4d2c6d462d",
@@ -182,7 +182,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/26039f3d-4b95-4534-9e62-0c4d2c6d462d",
       "apply_url": "https://jobs.ashbyhq.com/modal/26039f3d-4b95-4534-9e62-0c4d2c6d462d/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "265d6127-dd34-433b-819a-1f935572c7d8",
@@ -200,7 +200,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/265d6127-dd34-433b-819a-1f935572c7d8",
       "apply_url": "https://jobs.ashbyhq.com/modal/265d6127-dd34-433b-819a-1f935572c7d8/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "2b9460ee-8b4a-4e14-9d35-15b936c20d37",
@@ -218,7 +218,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/2b9460ee-8b4a-4e14-9d35-15b936c20d37",
       "apply_url": "https://jobs.ashbyhq.com/modal/2b9460ee-8b4a-4e14-9d35-15b936c20d37/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "2f5d046a-bd5f-44bb-a606-98bf13577c69",
@@ -236,7 +236,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/2f5d046a-bd5f-44bb-a606-98bf13577c69",
       "apply_url": "https://jobs.ashbyhq.com/modal/2f5d046a-bd5f-44bb-a606-98bf13577c69/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "33d8409e-0dbf-47bd-8c38-eb704932a02c",
@@ -254,7 +254,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/33d8409e-0dbf-47bd-8c38-eb704932a02c",
       "apply_url": "https://jobs.ashbyhq.com/modal/33d8409e-0dbf-47bd-8c38-eb704932a02c/application",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "34858ff6-aecf-4c58-9574-ed67ebf700c8",
@@ -272,7 +272,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/34858ff6-aecf-4c58-9574-ed67ebf700c8",
       "apply_url": "https://jobs.ashbyhq.com/modal/34858ff6-aecf-4c58-9574-ed67ebf700c8/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "38888294-6bc7-4dab-b072-6d0f0c2ed79a",
@@ -290,7 +290,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a",
       "apply_url": "https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "3b3c6c42-326e-40c5-b78d-9f556739513b",
@@ -308,7 +308,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/3b3c6c42-326e-40c5-b78d-9f556739513b",
       "apply_url": "https://jobs.ashbyhq.com/modal/3b3c6c42-326e-40c5-b78d-9f556739513b/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "3c5c84c6-141d-44d2-8f33-8eaaf067c774",
@@ -326,7 +326,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/3c5c84c6-141d-44d2-8f33-8eaaf067c774",
       "apply_url": "https://jobs.ashbyhq.com/modal/3c5c84c6-141d-44d2-8f33-8eaaf067c774/application",
       "first_seen": "2026-11-24T17:38:09Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "3c7256a2-12e6-4d92-9470-6332e361f38b",
@@ -344,7 +344,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/3c7256a2-12e6-4d92-9470-6332e361f38b",
       "apply_url": "https://jobs.ashbyhq.com/modal/3c7256a2-12e6-4d92-9470-6332e361f38b/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "3ed4e7e4-1765-481b-a1aa-199d1d6d079c",
@@ -362,7 +362,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/3ed4e7e4-1765-481b-a1aa-199d1d6d079c",
       "apply_url": "https://jobs.ashbyhq.com/modal/3ed4e7e4-1765-481b-a1aa-199d1d6d079c/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "431c499b-6120-42f0-a60d-e1bcac3b919b",
@@ -380,7 +380,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/431c499b-6120-42f0-a60d-e1bcac3b919b",
       "apply_url": "https://jobs.ashbyhq.com/modal/431c499b-6120-42f0-a60d-e1bcac3b919b/application",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "44b57790-528e-4f97-8613-03564316be8a",
@@ -398,7 +398,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/44b57790-528e-4f97-8613-03564316be8a",
       "apply_url": "https://jobs.ashbyhq.com/modal/44b57790-528e-4f97-8613-03564316be8a/application",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "546c9eb1-aaf7-47ba-8e9d-0bcd443b3e94",
@@ -416,7 +416,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/546c9eb1-aaf7-47ba-8e9d-0bcd443b3e94",
       "apply_url": "https://jobs.ashbyhq.com/modal/546c9eb1-aaf7-47ba-8e9d-0bcd443b3e94/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "5778babc-3f59-4b5f-9c60-10bc2b9a32e3",
@@ -434,7 +434,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/5778babc-3f59-4b5f-9c60-10bc2b9a32e3",
       "apply_url": "https://jobs.ashbyhq.com/modal/5778babc-3f59-4b5f-9c60-10bc2b9a32e3/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "60632beb-2b6d-4c21-a7aa-2905c6b42fc0",
@@ -452,7 +452,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/60632beb-2b6d-4c21-a7aa-2905c6b42fc0",
       "apply_url": "https://jobs.ashbyhq.com/modal/60632beb-2b6d-4c21-a7aa-2905c6b42fc0/application",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "6195f552-ca6f-4540-b7f6-e7e6054e47ad",
@@ -470,7 +470,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/6195f552-ca6f-4540-b7f6-e7e6054e47ad",
       "apply_url": "https://jobs.ashbyhq.com/modal/6195f552-ca6f-4540-b7f6-e7e6054e47ad/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "670abc68-f1a0-415e-ac90-8bd477746d9b",
@@ -488,7 +488,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/670abc68-f1a0-415e-ac90-8bd477746d9b",
       "apply_url": "https://jobs.ashbyhq.com/modal/670abc68-f1a0-415e-ac90-8bd477746d9b/application",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "6da6f042-62fa-4bf9-8a3e-c1e9d5c1206b",
@@ -506,7 +506,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/6da6f042-62fa-4bf9-8a3e-c1e9d5c1206b",
       "apply_url": "https://jobs.ashbyhq.com/modal/6da6f042-62fa-4bf9-8a3e-c1e9d5c1206b/application",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1",
@@ -524,7 +524,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1",
       "apply_url": "https://jobs.ashbyhq.com/modal/6dd5313e-4c9e-4b6c-a7ee-65b8dc12dda1/application",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "71b9ac77-5daf-4a9e-8a84-7e949d103fd5",
@@ -542,7 +542,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/71b9ac77-5daf-4a9e-8a84-7e949d103fd5",
       "apply_url": "https://jobs.ashbyhq.com/modal/71b9ac77-5daf-4a9e-8a84-7e949d103fd5/application",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "73c97bbc-8e27-4c5d-b38b-90b3afdb0d93",
@@ -560,7 +560,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/73c97bbc-8e27-4c5d-b38b-90b3afdb0d93",
       "apply_url": "https://jobs.ashbyhq.com/modal/73c97bbc-8e27-4c5d-b38b-90b3afdb0d93/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "73fa75fd-1426-4f16-a582-4e3004c30449",
@@ -578,7 +578,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/73fa75fd-1426-4f16-a582-4e3004c30449",
       "apply_url": "https://jobs.ashbyhq.com/modal/73fa75fd-1426-4f16-a582-4e3004c30449/application",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "77dbf5ea-aafb-4cf5-a460-39c4e94ca5d9",
@@ -596,7 +596,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/77dbf5ea-aafb-4cf5-a460-39c4e94ca5d9",
       "apply_url": "https://jobs.ashbyhq.com/modal/77dbf5ea-aafb-4cf5-a460-39c4e94ca5d9/application",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "7c3aaece-ef84-4e28-95c0-bd1be33d567b",
@@ -614,7 +614,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/7c3aaece-ef84-4e28-95c0-bd1be33d567b",
       "apply_url": "https://jobs.ashbyhq.com/modal/7c3aaece-ef84-4e28-95c0-bd1be33d567b/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "7db771eb-e379-47fe-974f-765a8780dc10",
@@ -632,7 +632,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/7db771eb-e379-47fe-974f-765a8780dc10",
       "apply_url": "https://jobs.ashbyhq.com/modal/7db771eb-e379-47fe-974f-765a8780dc10/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "84467a68-6876-4730-9d80-6c6f3d0c2d71",
@@ -650,7 +650,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/84467a68-6876-4730-9d80-6c6f3d0c2d71",
       "apply_url": "https://jobs.ashbyhq.com/modal/84467a68-6876-4730-9d80-6c6f3d0c2d71/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8d5641a6-6ef0-4afd-8997-a805a6b9ef95",
@@ -668,7 +668,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/8d5641a6-6ef0-4afd-8997-a805a6b9ef95",
       "apply_url": "https://jobs.ashbyhq.com/modal/8d5641a6-6ef0-4afd-8997-a805a6b9ef95/application",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "8de60620-09bf-4905-910f-a290814a29ee",
@@ -686,7 +686,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/8de60620-09bf-4905-910f-a290814a29ee",
       "apply_url": "https://jobs.ashbyhq.com/modal/8de60620-09bf-4905-910f-a290814a29ee/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "9571f3e7-2374-48bc-a7df-ed121a93566d",
@@ -704,7 +704,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/9571f3e7-2374-48bc-a7df-ed121a93566d",
       "apply_url": "https://jobs.ashbyhq.com/modal/9571f3e7-2374-48bc-a7df-ed121a93566d/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "9a56f61e-a6f7-4f0e-b8f5-a588be8d05d9",
@@ -722,7 +722,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/9a56f61e-a6f7-4f0e-b8f5-a588be8d05d9",
       "apply_url": "https://jobs.ashbyhq.com/modal/9a56f61e-a6f7-4f0e-b8f5-a588be8d05d9/application",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "9b33ebe7-e829-4f03-97ba-5c94dbd7daf6",
@@ -740,7 +740,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/9b33ebe7-e829-4f03-97ba-5c94dbd7daf6",
       "apply_url": "https://jobs.ashbyhq.com/modal/9b33ebe7-e829-4f03-97ba-5c94dbd7daf6/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "9fadb51f-ce11-41b1-84d5-470e66cc8ee9",
@@ -758,7 +758,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/9fadb51f-ce11-41b1-84d5-470e66cc8ee9",
       "apply_url": "https://jobs.ashbyhq.com/modal/9fadb51f-ce11-41b1-84d5-470e66cc8ee9/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "a0aaf9f3-baea-4030-879e-2004183fa5c1",
@@ -776,7 +776,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/a0aaf9f3-baea-4030-879e-2004183fa5c1",
       "apply_url": "https://jobs.ashbyhq.com/modal/a0aaf9f3-baea-4030-879e-2004183fa5c1/application",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "a4b8b2b6-5d0c-4ba6-9256-b84be84fb79e",
@@ -794,7 +794,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/a4b8b2b6-5d0c-4ba6-9256-b84be84fb79e",
       "apply_url": "https://jobs.ashbyhq.com/modal/a4b8b2b6-5d0c-4ba6-9256-b84be84fb79e/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "a518f2cd-e0c7-4105-9004-d7971f7b1daf",
@@ -812,7 +812,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/a518f2cd-e0c7-4105-9004-d7971f7b1daf",
       "apply_url": "https://jobs.ashbyhq.com/modal/a518f2cd-e0c7-4105-9004-d7971f7b1daf/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "a5d0e0e2-8d15-491d-9169-64be23f62034",
@@ -830,7 +830,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/a5d0e0e2-8d15-491d-9169-64be23f62034",
       "apply_url": "https://jobs.ashbyhq.com/modal/a5d0e0e2-8d15-491d-9169-64be23f62034/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "a65dfb39-8d01-477f-88b6-738395a4f878",
@@ -848,7 +848,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/a65dfb39-8d01-477f-88b6-738395a4f878",
       "apply_url": "https://jobs.ashbyhq.com/modal/a65dfb39-8d01-477f-88b6-738395a4f878/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "aa4c345a-66e1-45b7-8c75-b7b4a0662eaa",
@@ -866,7 +866,25 @@
       "source_url": "https://jobs.ashbyhq.com/modal/aa4c345a-66e1-45b7-8c75-b7b4a0662eaa",
       "apply_url": "https://jobs.ashbyhq.com/modal/aa4c345a-66e1-45b7-8c75-b7b4a0662eaa/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
+    },
+    {
+      "id": "ac089ee9-8db7-4b42-91cc-f5529feeceba",
+      "title": "Revenue Accountant",
+      "company": "Modal",
+      "location": "San Francisco",
+      "remote": "remote",
+      "department": "G&A Department",
+      "employment_type": "FULL_TIME",
+      "salary_text": "$230K - $280K",
+      "salary_source": "ashby",
+      "posted": "2026-12-23",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/modal/ac089ee9-8db7-4b42-91cc-f5529feeceba",
+      "apply_url": "https://jobs.ashbyhq.com/modal/ac089ee9-8db7-4b42-91cc-f5529feeceba/application",
+      "first_seen": "2026-12-24T13:46:38Z",
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "af17da5e-23ca-4802-854d-5f0546e1ed32",
@@ -884,7 +902,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/af17da5e-23ca-4802-854d-5f0546e1ed32",
       "apply_url": "https://jobs.ashbyhq.com/modal/af17da5e-23ca-4802-854d-5f0546e1ed32/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "af5561ec-4641-4e9f-9edb-6074dc4ca2fc",
@@ -902,7 +920,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/af5561ec-4641-4e9f-9edb-6074dc4ca2fc",
       "apply_url": "https://jobs.ashbyhq.com/modal/af5561ec-4641-4e9f-9edb-6074dc4ca2fc/application",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "b16126e4-cf92-4db9-955e-0da6eec0574d",
@@ -920,7 +938,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/b16126e4-cf92-4db9-955e-0da6eec0574d",
       "apply_url": "https://jobs.ashbyhq.com/modal/b16126e4-cf92-4db9-955e-0da6eec0574d/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "b803aa07-a634-4424-b131-0fc27ff29db5",
@@ -938,7 +956,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/b803aa07-a634-4424-b131-0fc27ff29db5",
       "apply_url": "https://jobs.ashbyhq.com/modal/b803aa07-a634-4424-b131-0fc27ff29db5/application",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "b94c4578-2d6d-4e86-b0f1-3f8c95ddebe0",
@@ -956,7 +974,25 @@
       "source_url": "https://jobs.ashbyhq.com/modal/b94c4578-2d6d-4e86-b0f1-3f8c95ddebe0",
       "apply_url": "https://jobs.ashbyhq.com/modal/b94c4578-2d6d-4e86-b0f1-3f8c95ddebe0/application",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
+    },
+    {
+      "id": "c429f591-7a07-4c7a-b096-7c8b6b05d026",
+      "title": "GTM Associate",
+      "company": "Modal",
+      "location": "London",
+      "remote": "unspecified",
+      "department": "GTM Department",
+      "employment_type": "FULL_TIME",
+      "salary_text": "$120K - $180K",
+      "salary_source": "ashby",
+      "posted": "2026-12-23",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/modal/c429f591-7a07-4c7a-b096-7c8b6b05d026",
+      "apply_url": "https://jobs.ashbyhq.com/modal/c429f591-7a07-4c7a-b096-7c8b6b05d026/application",
+      "first_seen": "2026-12-24T13:46:38Z",
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "cbbbee50-3d3b-4873-8ae8-ff4b885b8e54",
@@ -974,7 +1010,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/cbbbee50-3d3b-4873-8ae8-ff4b885b8e54",
       "apply_url": "https://jobs.ashbyhq.com/modal/cbbbee50-3d3b-4873-8ae8-ff4b885b8e54/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "d150d29c-c23d-4611-b439-e7ccecf2a051",
@@ -992,7 +1028,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/d150d29c-c23d-4611-b439-e7ccecf2a051",
       "apply_url": "https://jobs.ashbyhq.com/modal/d150d29c-c23d-4611-b439-e7ccecf2a051/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "d33a46c8-44d8-4bf4-bdca-dd11c0a48588",
@@ -1010,7 +1046,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/d33a46c8-44d8-4bf4-bdca-dd11c0a48588",
       "apply_url": "https://jobs.ashbyhq.com/modal/d33a46c8-44d8-4bf4-bdca-dd11c0a48588/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "dce10ddf-9ee6-402c-b6ae-136073fd670f",
@@ -1028,7 +1064,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/dce10ddf-9ee6-402c-b6ae-136073fd670f",
       "apply_url": "https://jobs.ashbyhq.com/modal/dce10ddf-9ee6-402c-b6ae-136073fd670f/application",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "dd6fe63b-8265-474e-b1f0-fcc1c5a28daf",
@@ -1046,7 +1082,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/dd6fe63b-8265-474e-b1f0-fcc1c5a28daf",
       "apply_url": "https://jobs.ashbyhq.com/modal/dd6fe63b-8265-474e-b1f0-fcc1c5a28daf/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "df9c593c-54db-4164-978c-deaea19536e7",
@@ -1064,7 +1100,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/df9c593c-54db-4164-978c-deaea19536e7",
       "apply_url": "https://jobs.ashbyhq.com/modal/df9c593c-54db-4164-978c-deaea19536e7/application",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "e1915603-d9de-4760-b445-c266a1080499",
@@ -1082,7 +1118,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/e1915603-d9de-4760-b445-c266a1080499",
       "apply_url": "https://jobs.ashbyhq.com/modal/e1915603-d9de-4760-b445-c266a1080499/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "e2524dd4-da40-47ce-9626-6d9778258a2e",
@@ -1100,7 +1136,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/e2524dd4-da40-47ce-9626-6d9778258a2e",
       "apply_url": "https://jobs.ashbyhq.com/modal/e2524dd4-da40-47ce-9626-6d9778258a2e/application",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "ea379b3c-f903-40ac-944f-25d74268b3cd",
@@ -1118,7 +1154,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/ea379b3c-f903-40ac-944f-25d74268b3cd",
       "apply_url": "https://jobs.ashbyhq.com/modal/ea379b3c-f903-40ac-944f-25d74268b3cd/application",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "ead55e1a-873d-4837-8450-95fe8f4c8931",
@@ -1136,7 +1172,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/ead55e1a-873d-4837-8450-95fe8f4c8931",
       "apply_url": "https://jobs.ashbyhq.com/modal/ead55e1a-873d-4837-8450-95fe8f4c8931/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "ebce1f95-fcb3-4cfc-9bcd-34da7a1461bf",
@@ -1154,7 +1190,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/ebce1f95-fcb3-4cfc-9bcd-34da7a1461bf",
       "apply_url": "https://jobs.ashbyhq.com/modal/ebce1f95-fcb3-4cfc-9bcd-34da7a1461bf/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "f0354c1c-5136-4903-96c0-0b630d024ce2",
@@ -1172,7 +1208,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/f0354c1c-5136-4903-96c0-0b630d024ce2",
       "apply_url": "https://jobs.ashbyhq.com/modal/f0354c1c-5136-4903-96c0-0b630d024ce2/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "f309f14a-064c-43fd-bef4-bef17be8525d",
@@ -1190,7 +1226,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/f309f14a-064c-43fd-bef4-bef17be8525d",
       "apply_url": "https://jobs.ashbyhq.com/modal/f309f14a-064c-43fd-bef4-bef17be8525d/application",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "f3b0e8e8-d7f5-441c-9a83-d7711543f541",
@@ -1208,7 +1244,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/f3b0e8e8-d7f5-441c-9a83-d7711543f541",
       "apply_url": "https://jobs.ashbyhq.com/modal/f3b0e8e8-d7f5-441c-9a83-d7711543f541/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "f3c5a8dc-97ae-4f51-9bf7-cb41689b8ab2",
@@ -1226,7 +1262,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/f3c5a8dc-97ae-4f51-9bf7-cb41689b8ab2",
       "apply_url": "https://jobs.ashbyhq.com/modal/f3c5a8dc-97ae-4f51-9bf7-cb41689b8ab2/application",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "f8e08f46-4617-4eff-b97f-c825a3914aaa",
@@ -1244,7 +1280,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/f8e08f46-4617-4eff-b97f-c825a3914aaa",
       "apply_url": "https://jobs.ashbyhq.com/modal/f8e08f46-4617-4eff-b97f-c825a3914aaa/application",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "f9e33bda-1f49-4da1-8e22-d0a10a9a0f36",
@@ -1262,7 +1298,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/f9e33bda-1f49-4da1-8e22-d0a10a9a0f36",
       "apply_url": "https://jobs.ashbyhq.com/modal/f9e33bda-1f49-4da1-8e22-d0a10a9a0f36/application",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "ff172c99-c76a-4e32-8f96-22045392f3a7",
@@ -1280,7 +1316,7 @@
       "source_url": "https://jobs.ashbyhq.com/modal/ff172c99-c76a-4e32-8f96-22045392f3a7",
       "apply_url": "https://jobs.ashbyhq.com/modal/ff172c99-c76a-4e32-8f96-22045392f3a7/application",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     }
   ],
   "ats": "ashby",

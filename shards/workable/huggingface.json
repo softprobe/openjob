@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-23T13:41:22Z",
+  "checked_at": "2026-12-24T13:46:38Z",
   "failed_at": null,
   "etag": null,
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://apply.workable.com/j/0BD8C06DB3",
       "apply_url": "https://apply.workable.com/j/0BD8C06DB3/apply",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "19A136F8E2",
@@ -38,7 +38,7 @@
       "source_url": "https://apply.workable.com/j/19A136F8E2",
       "apply_url": "https://apply.workable.com/j/19A136F8E2/apply",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "81B46579FE",
@@ -56,7 +56,43 @@
       "source_url": "https://apply.workable.com/j/81B46579FE",
       "apply_url": "https://apply.workable.com/j/81B46579FE/apply",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
+    },
+    {
+      "id": "8BAF068A58",
+      "title": "Trust & Safety Legal Operations Specialist - EMEA Remote",
+      "company": "Hugging Face",
+      "location": "Paris, Île-de-France, France",
+      "remote": "remote",
+      "department": "Open Source",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-23",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://apply.workable.com/j/8BAF068A58",
+      "apply_url": "https://apply.workable.com/j/8BAF068A58/apply",
+      "first_seen": "2026-12-24T13:46:38Z",
+      "last_checked": "2026-12-24T13:46:38Z"
+    },
+    {
+      "id": "B702FCB6B1",
+      "title": "Trust & Safety Legal Operations Specialist - US Remote",
+      "company": "Hugging Face",
+      "location": "New York, New York, United States",
+      "remote": "remote",
+      "department": "Open Source",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-23",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://apply.workable.com/j/B702FCB6B1",
+      "apply_url": "https://apply.workable.com/j/B702FCB6B1/apply",
+      "first_seen": "2026-12-24T13:46:38Z",
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "DB4D7C0EC8",
@@ -74,7 +110,7 @@
       "source_url": "https://apply.workable.com/j/DB4D7C0EC8",
       "apply_url": "https://apply.workable.com/j/DB4D7C0EC8/apply",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     },
     {
       "id": "F88446C814",
@@ -92,7 +128,7 @@
       "source_url": "https://apply.workable.com/j/F88446C814",
       "apply_url": "https://apply.workable.com/j/F88446C814/apply",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-23T13:41:22Z"
+      "last_checked": "2026-12-24T13:46:38Z"
     }
   ],
   "ats": "workable",
