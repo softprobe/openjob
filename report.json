@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-24T13:46:38Z",
+  "generated": "2026-12-25T13:40:40Z",
   "publish": true,
   "companies": 369,
-  "jobs": 31422,
+  "jobs": 31345,
   "before": {
-    "greenhouse": 12273,
-    "moka": 13932,
-    "workable": 5,
-    "lever": 1767,
-    "ashby": 3527
+    "greenhouse": 12233,
+    "moka": 13907,
+    "workable": 7,
+    "ashby": 3509,
+    "lever": 1766
   },
   "after": {
-    "greenhouse": 12233,
-    "ashby": 3509,
-    "lever": 1766,
-    "moka": 13907,
+    "greenhouse": 12215,
+    "ashby": 3498,
+    "lever": 1762,
+    "moka": 13863,
     "workable": 7
   },
   "dropped": [],
@@ -62,11 +62,6 @@
       "slug": "abnormal"
     },
     {
-      "ats": "lever",
-      "board": "aeva",
-      "slug": "aeva-inc"
-    },
-    {
       "ats": "greenhouse",
       "board": "amca",
       "slug": "amca"
@@ -77,9 +72,24 @@
       "slug": "amec"
     },
     {
+      "ats": "lever",
+      "board": "brightonjones",
+      "slug": "brighton-jones"
+    },
+    {
       "ats": "ashby",
       "board": "cursor",
       "slug": "cursor"
+    },
+    {
+      "ats": "moka",
+      "board": "dahua",
+      "slug": "dahua"
+    },
+    {
+      "ats": "moka",
+      "board": "hengrui",
+      "slug": "hengrui"
     },
     {
       "ats": "greenhouse",

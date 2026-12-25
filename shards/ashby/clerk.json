@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-24T13:46:38Z",
+  "checked_at": "2026-12-25T13:40:40Z",
   "failed_at": null,
   "etag": "W/\"job-board:fab0f874d26131bb9886110f8d38b4e5c9358d66496a4a55d88c0f50ce1e229d\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://jobs.ashbyhq.com/Clerk/ed66dfef-9fd9-4f8d-9f28-1eb89788d033",
       "apply_url": "https://jobs.ashbyhq.com/Clerk/ed66dfef-9fd9-4f8d-9f28-1eb89788d033/application",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-24T13:46:38Z"
+      "last_checked": "2026-12-25T13:40:40Z"
     }
   ],
   "ats": "ashby",

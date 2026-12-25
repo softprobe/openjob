@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-24T13:46:38Z",
+  "checked_at": "2026-12-25T13:40:40Z",
   "failed_at": null,
   "etag": "W/\"af24f343518eda3f83f96e469e7eb774\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/chompscareers/jobs/5250244007",
       "apply_url": "https://job-boards.greenhouse.io/chompscareers/jobs/5250244007",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-24T13:46:38Z"
+      "last_checked": "2026-12-25T13:40:40Z"
     },
     {
       "id": "5298390007",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/chompscareers/jobs/5298390007",
       "apply_url": "https://job-boards.greenhouse.io/chompscareers/jobs/5298390007",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-24T13:46:38Z"
+      "last_checked": "2026-12-25T13:40:40Z"
     },
     {
       "id": "5324837007",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/chompscareers/jobs/5324837007",
       "apply_url": "https://job-boards.greenhouse.io/chompscareers/jobs/5324837007",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-24T13:46:38Z"
+      "last_checked": "2026-12-25T13:40:40Z"
     },
     {
       "id": "5333624007",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/chompscareers/jobs/5333624007",
       "apply_url": "https://job-boards.greenhouse.io/chompscareers/jobs/5333624007",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-24T13:46:38Z"
+      "last_checked": "2026-12-25T13:40:40Z"
     }
   ],
   "ats": "greenhouse",

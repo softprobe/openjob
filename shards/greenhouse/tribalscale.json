@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-24T13:46:38Z",
+  "checked_at": "2026-12-25T13:40:40Z",
   "failed_at": null,
-  "etag": "W/\"870ec90955f6ca00baef98f91a66a827\"",
+  "etag": "W/\"712cebb05480e803dd44aeb97e101df2\"",
   "jobs": [
     {
       "id": "4045308006",
@@ -20,25 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4045308006",
       "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4045308006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-24T13:46:38Z"
-    },
-    {
-      "id": "4706731006",
-      "title": "Senior Agentic Engineer - JavaScript",
-      "company": "TribalScale",
-      "location": "Toronto, Ontario, Canada",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-08-24",
-      "updated": "2026-11-25",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4706731006",
-      "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4706731006",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-24T13:46:38Z"
+      "last_checked": "2026-12-25T13:40:40Z"
     },
     {
       "id": "4721970006",
@@ -56,25 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4721970006",
       "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4721970006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-24T13:46:38Z"
-    },
-    {
-      "id": "4722054006",
-      "title": "Forward Deployed Engineer (New York)",
-      "company": "TribalScale",
-      "location": "New York, NY, USA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-14",
-      "updated": "2026-12-22",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4722054006",
-      "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4722054006",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-24T13:46:38Z"
+      "last_checked": "2026-12-25T13:40:40Z"
     },
     {
       "id": "4722058006",
@@ -92,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4722058006",
       "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4722058006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-24T13:46:38Z"
+      "last_checked": "2026-12-25T13:40:40Z"
     },
     {
       "id": "4722069006",
@@ -110,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4722069006",
       "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4722069006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-24T13:46:38Z"
+      "last_checked": "2026-12-25T13:40:40Z"
     },
     {
       "id": "4724239006",
@@ -128,43 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4724239006",
       "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4724239006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-24T13:46:38Z"
-    },
-    {
-      "id": "4724247006",
-      "title": "Forward Deployed Full Stack Engineer (Active Secret Clearance)",
-      "company": "TribalScale",
-      "location": "Washington, District of Columbia, United States",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-23",
-      "updated": "2026-12-10",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4724247006",
-      "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4724247006",
-      "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-24T13:46:38Z"
-    },
-    {
-      "id": "4731215006",
-      "title": "AI Engineer - Agent Infrastructure & AI Workflow",
-      "company": "TribalScale",
-      "location": "Miami, Florida, United States",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-20",
-      "updated": "2026-12-22",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4731215006",
-      "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4731215006",
-      "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-24T13:46:38Z"
+      "last_checked": "2026-12-25T13:40:40Z"
     }
   ],
   "ats": "greenhouse",
