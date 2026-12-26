@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-25T13:40:40Z",
+  "checked_at": "2026-12-26T12:56:33Z",
   "failed_at": null,
   "etag": "W/\"b20d0f43618b7f813b5448a046702759\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/digible/jobs/6255686004",
       "apply_url": "https://job-boards.greenhouse.io/digible/jobs/6255686004",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-25T13:40:40Z"
+      "last_checked": "2026-12-26T12:56:33Z"
     }
   ],
   "ats": "greenhouse",

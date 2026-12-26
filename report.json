@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-25T13:40:40Z",
+  "generated": "2026-12-26T12:56:33Z",
   "publish": true,
   "companies": 369,
-  "jobs": 31345,
+  "jobs": 31351,
   "before": {
-    "greenhouse": 12233,
-    "moka": 13907,
+    "greenhouse": 12215,
+    "moka": 13863,
     "workable": 7,
-    "ashby": 3509,
-    "lever": 1766
+    "ashby": 3498,
+    "lever": 1762
   },
   "after": {
-    "greenhouse": 12215,
+    "greenhouse": 12226,
     "ashby": 3498,
-    "lever": 1762,
-    "moka": 13863,
+    "lever": 1758,
+    "moka": 13862,
     "workable": 7
   },
   "dropped": [],
@@ -72,9 +72,14 @@
       "slug": "amec"
     },
     {
-      "ats": "lever",
-      "board": "brightonjones",
-      "slug": "brighton-jones"
+      "ats": "moka",
+      "board": "beigene",
+      "slug": "beigene"
+    },
+    {
+      "ats": "moka",
+      "board": "cambricon",
+      "slug": "cambricon"
     },
     {
       "ats": "ashby",
@@ -83,8 +88,8 @@
     },
     {
       "ats": "moka",
-      "board": "dahua",
-      "slug": "dahua"
+      "board": "geely",
+      "slug": "geely"
     },
     {
       "ats": "moka",
@@ -92,9 +97,19 @@
       "slug": "hengrui"
     },
     {
+      "ats": "moka",
+      "board": "leyuansu",
+      "slug": "leyuansu"
+    },
+    {
       "ats": "greenhouse",
       "board": "liberate",
       "slug": "liberate"
+    },
+    {
+      "ats": "moka",
+      "board": "meitu",
+      "slug": "meitu"
     },
     {
       "ats": "greenhouse",
@@ -102,9 +117,39 @@
       "slug": "safari-ai"
     },
     {
+      "ats": "moka",
+      "board": "sinopharm",
+      "slug": "sinopharm"
+    },
+    {
+      "ats": "moka",
+      "board": "smoore",
+      "slug": "smoore"
+    },
+    {
+      "ats": "moka",
+      "board": "step",
+      "slug": "step"
+    },
+    {
+      "ats": "moka",
+      "board": "vanke",
+      "slug": "vanke"
+    },
+    {
       "ats": "greenhouse",
       "board": "xai",
       "slug": "xai"
+    },
+    {
+      "ats": "moka",
+      "board": "yoozoo",
+      "slug": "yoozoo"
+    },
+    {
+      "ats": "moka",
+      "board": "zjshc",
+      "slug": "zjshc"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-25T13:40:40Z",
+  "checked_at": "2026-12-26T12:56:33Z",
   "failed_at": null,
   "etag": "W/\"712cebb05480e803dd44aeb97e101df2\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4045308006",
       "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4045308006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-25T13:40:40Z"
+      "last_checked": "2026-12-26T12:56:33Z"
     },
     {
       "id": "4721970006",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4721970006",
       "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4721970006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-25T13:40:40Z"
+      "last_checked": "2026-12-26T12:56:33Z"
     },
     {
       "id": "4722058006",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4722058006",
       "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4722058006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-25T13:40:40Z"
+      "last_checked": "2026-12-26T12:56:33Z"
     },
     {
       "id": "4722069006",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4722069006",
       "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4722069006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-25T13:40:40Z"
+      "last_checked": "2026-12-26T12:56:33Z"
     },
     {
       "id": "4724239006",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4724239006",
       "apply_url": "https://job-boards.greenhouse.io/tribalscale/jobs/4724239006",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2026-12-25T13:40:40Z"
+      "last_checked": "2026-12-26T12:56:33Z"
     }
   ],
   "ats": "greenhouse",
