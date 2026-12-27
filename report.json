@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-26T12:56:33Z",
+  "generated": "2026-12-27T13:08:46Z",
   "publish": true,
   "companies": 369,
-  "jobs": 31351,
+  "jobs": 31341,
   "before": {
-    "greenhouse": 12215,
-    "moka": 13863,
+    "greenhouse": 12226,
+    "moka": 13862,
     "workable": 7,
     "ashby": 3498,
-    "lever": 1762
+    "lever": 1758
   },
   "after": {
-    "greenhouse": 12226,
-    "ashby": 3498,
+    "greenhouse": 12232,
+    "ashby": 3499,
     "lever": 1758,
-    "moka": 13862,
+    "moka": 13845,
     "workable": 7
   },
   "dropped": [],
@@ -72,34 +72,9 @@
       "slug": "amec"
     },
     {
-      "ats": "moka",
-      "board": "beigene",
-      "slug": "beigene"
-    },
-    {
-      "ats": "moka",
-      "board": "cambricon",
-      "slug": "cambricon"
-    },
-    {
       "ats": "ashby",
       "board": "cursor",
       "slug": "cursor"
-    },
-    {
-      "ats": "moka",
-      "board": "geely",
-      "slug": "geely"
-    },
-    {
-      "ats": "moka",
-      "board": "hengrui",
-      "slug": "hengrui"
-    },
-    {
-      "ats": "moka",
-      "board": "leyuansu",
-      "slug": "leyuansu"
     },
     {
       "ats": "greenhouse",
@@ -107,49 +82,14 @@
       "slug": "liberate"
     },
     {
-      "ats": "moka",
-      "board": "meitu",
-      "slug": "meitu"
-    },
-    {
       "ats": "greenhouse",
       "board": "safariai",
       "slug": "safari-ai"
     },
     {
-      "ats": "moka",
-      "board": "sinopharm",
-      "slug": "sinopharm"
-    },
-    {
-      "ats": "moka",
-      "board": "smoore",
-      "slug": "smoore"
-    },
-    {
-      "ats": "moka",
-      "board": "step",
-      "slug": "step"
-    },
-    {
-      "ats": "moka",
-      "board": "vanke",
-      "slug": "vanke"
-    },
-    {
       "ats": "greenhouse",
       "board": "xai",
       "slug": "xai"
-    },
-    {
-      "ats": "moka",
-      "board": "yoozoo",
-      "slug": "yoozoo"
-    },
-    {
-      "ats": "moka",
-      "board": "zjshc",
-      "slug": "zjshc"
     }
   ]
 }
