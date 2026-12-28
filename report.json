@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-27T13:08:46Z",
+  "generated": "2026-12-28T16:30:19Z",
   "publish": true,
   "companies": 369,
-  "jobs": 31341,
+  "jobs": 31294,
   "before": {
-    "greenhouse": 12226,
-    "moka": 13862,
+    "greenhouse": 12232,
+    "moka": 13845,
     "workable": 7,
-    "ashby": 3498,
+    "ashby": 3499,
     "lever": 1758
   },
   "after": {
-    "greenhouse": 12232,
-    "ashby": 3499,
-    "lever": 1758,
-    "moka": 13845,
+    "greenhouse": 12208,
+    "ashby": 3492,
+    "lever": 1755,
+    "moka": 13832,
     "workable": 7
   },
   "dropped": [],
