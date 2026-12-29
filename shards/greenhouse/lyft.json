@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-28T16:30:19Z",
+  "checked_at": "2026-12-29T14:57:27Z",
   "failed_at": null,
-  "etag": "W/\"910915d300062c33d482f90ff1e50388\"",
+  "etag": "W/\"a5e4fd93fd57a63e223c7b9dda3a113e\"",
   "jobs": [
     {
       "id": "8445493002",
@@ -15,12 +15,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-03-04",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8445493002?gh_jid=8445493002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8445493002?gh_jid=8445493002",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8503985002",
@@ -33,12 +33,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-04-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8503985002?gh_jid=8503985002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8503985002?gh_jid=8503985002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8603653002",
@@ -51,12 +51,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-23",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8603653002?gh_jid=8603653002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8603653002?gh_jid=8603653002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8614717002",
@@ -69,12 +69,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-30",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8614717002?gh_jid=8614717002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8614717002?gh_jid=8614717002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8627439002",
@@ -87,12 +87,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-13",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8627439002?gh_jid=8627439002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8627439002?gh_jid=8627439002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8638164002",
@@ -105,12 +105,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-21",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8638164002?gh_jid=8638164002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8638164002?gh_jid=8638164002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8648040002",
@@ -123,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-07-28",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8648040002?gh_jid=8648040002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8648040002?gh_jid=8648040002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8662205002",
@@ -141,12 +141,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-05",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8662205002?gh_jid=8662205002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8684440002",
@@ -159,12 +159,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-06",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8684440002?gh_jid=8684440002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8684440002?gh_jid=8684440002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8693500002",
@@ -177,12 +177,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-10",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8693500002?gh_jid=8693500002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8693500002?gh_jid=8693500002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8733597002",
@@ -195,12 +195,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-01",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8733597002?gh_jid=8733597002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8733597002?gh_jid=8733597002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8733655002",
@@ -213,12 +213,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-25",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8733655002?gh_jid=8733655002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8733655002?gh_jid=8733655002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8734166002",
@@ -231,12 +231,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-20",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8734166002?gh_jid=8734166002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8734166002?gh_jid=8734166002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8743513002",
@@ -249,12 +249,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-28",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8743513002?gh_jid=8743513002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8743513002?gh_jid=8743513002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8743515002",
@@ -267,12 +267,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-08-28",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8743515002?gh_jid=8743515002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8743515002?gh_jid=8743515002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8767697002",
@@ -285,12 +285,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8767723002",
@@ -303,30 +303,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
-    },
-    {
-      "id": "8790623002",
-      "title": "Business Systems Engineer, Intelligent Automation",
-      "company": "Lyft",
-      "location": "Toronto, Canada",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-09-11",
-      "updated": "2026-12-14",
-      "deadline": "",
-      "source_url": "https://app.careerpuck.com/job-board/lyft/job/8790623002?gh_jid=8790623002",
-      "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8790623002?gh_jid=8790623002",
-      "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8795875002",
@@ -339,12 +321,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8795875002?gh_jid=8795875002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8795875002?gh_jid=8795875002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8796124002",
@@ -357,12 +339,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8797069002",
@@ -375,12 +357,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8797819002",
@@ -393,12 +375,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8797819002?gh_jid=8797819002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8797859002",
@@ -411,12 +393,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8802332002",
@@ -429,12 +411,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8806580002",
@@ -447,12 +429,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8806580002?gh_jid=8806580002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8806580002?gh_jid=8806580002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8806969002",
@@ -465,12 +447,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8806969002?gh_jid=8806969002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8806969002?gh_jid=8806969002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8817900002",
@@ -483,12 +465,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-24",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8817930002",
@@ -501,12 +483,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-28",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8817932002",
@@ -519,12 +501,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-28",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8817932002?gh_jid=8817932002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8817932002?gh_jid=8817932002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8817974002",
@@ -537,12 +519,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-06",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8831430002",
@@ -555,12 +537,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-23",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8831430002?gh_jid=8831430002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8831430002?gh_jid=8831430002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8853037002",
@@ -573,12 +555,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-29",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8853037002?gh_jid=8853037002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8853037002?gh_jid=8853037002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8856440002",
@@ -591,12 +573,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-09-30",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8856440002?gh_jid=8856440002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8856440002?gh_jid=8856440002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8856443002",
@@ -609,12 +591,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-01",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8856443002?gh_jid=8856443002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8856443002?gh_jid=8856443002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8857056002",
@@ -627,12 +609,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-05",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8857056002?gh_jid=8857056002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8857056002?gh_jid=8857056002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8862007002",
@@ -645,12 +627,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-02",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8862215002",
@@ -663,12 +645,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-02",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8872290002",
@@ -681,12 +663,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-06",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8872290002?gh_jid=8872290002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8872290002?gh_jid=8872290002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8880066002",
@@ -699,48 +681,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-08",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8880066002?gh_jid=8880066002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8880066002?gh_jid=8880066002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
-    },
-    {
-      "id": "8900191002",
-      "title": "Program Manager, AV Safety Policy & Programs",
-      "company": "Lyft",
-      "location": "San Francisco, CA",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-20",
-      "updated": "2026-12-14",
-      "deadline": "",
-      "source_url": "https://app.careerpuck.com/job-board/lyft/job/8900191002?gh_jid=8900191002",
-      "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8900191002?gh_jid=8900191002",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
-    },
-    {
-      "id": "8900349002",
-      "title": "Program Manager, AV Safety Policy & Programs",
-      "company": "Lyft",
-      "location": "New York, NY",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-10-20",
-      "updated": "2026-12-14",
-      "deadline": "",
-      "source_url": "https://app.careerpuck.com/job-board/lyft/job/8900349002?gh_jid=8900349002",
-      "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8900349002?gh_jid=8900349002",
-      "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8902979002",
@@ -753,12 +699,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-26",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8902979002?gh_jid=8902979002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8902979002?gh_jid=8902979002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8903751002",
@@ -771,12 +717,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-26",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8903751002?gh_jid=8903751002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8903751002?gh_jid=8903751002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8908002002",
@@ -789,12 +735,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8908002002?gh_jid=8908002002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8908002002?gh_jid=8908002002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8908003002",
@@ -807,12 +753,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-23",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8908003002?gh_jid=8908003002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8908003002?gh_jid=8908003002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8908005002",
@@ -825,12 +771,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8908005002?gh_jid=8908005002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8908005002?gh_jid=8908005002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8908913002",
@@ -843,12 +789,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8908913002?gh_jid=8908913002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8908913002?gh_jid=8908913002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8908930002",
@@ -861,12 +807,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8908930002?gh_jid=8908930002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8908930002?gh_jid=8908930002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8910495002",
@@ -879,12 +825,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-26",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8910495002?gh_jid=8910495002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8910495002?gh_jid=8910495002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8916924002",
@@ -897,12 +843,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-26",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8916924002?gh_jid=8916924002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8916924002?gh_jid=8916924002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8917426002",
@@ -915,12 +861,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-28",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8917426002?gh_jid=8917426002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8917426002?gh_jid=8917426002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8917641002",
@@ -933,12 +879,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8917641002?gh_jid=8917641002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8917641002?gh_jid=8917641002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8917801002",
@@ -951,12 +897,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8917801002?gh_jid=8917801002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8917801002?gh_jid=8917801002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8921758002",
@@ -969,12 +915,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-28",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8921758002?gh_jid=8921758002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8921758002?gh_jid=8921758002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8922068002",
@@ -987,12 +933,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-28",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8922068002?gh_jid=8922068002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8922068002?gh_jid=8922068002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8925465002",
@@ -1005,12 +951,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-30",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8925465002?gh_jid=8925465002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8925465002?gh_jid=8925465002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8925486002",
@@ -1023,12 +969,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-30",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8925486002?gh_jid=8925486002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8925486002?gh_jid=8925486002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8925493002",
@@ -1041,12 +987,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-30",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8925493002?gh_jid=8925493002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8925493002?gh_jid=8925493002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8925496002",
@@ -1059,12 +1005,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-30",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8925496002?gh_jid=8925496002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8925496002?gh_jid=8925496002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8927146002",
@@ -1077,12 +1023,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-03",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8927146002?gh_jid=8927146002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8927146002?gh_jid=8927146002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8927263002",
@@ -1095,12 +1041,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-03",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8927263002?gh_jid=8927263002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8927263002?gh_jid=8927263002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8927340002",
@@ -1113,12 +1059,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-09",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8927340002?gh_jid=8927340002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8927340002?gh_jid=8927340002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8927794002",
@@ -1131,12 +1077,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-03",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8927794002?gh_jid=8927794002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8927794002?gh_jid=8927794002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8927798002",
@@ -1149,12 +1095,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-03",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8927798002?gh_jid=8927798002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8927798002?gh_jid=8927798002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8927801002",
@@ -1167,12 +1113,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-13",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8927801002?gh_jid=8927801002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8927801002?gh_jid=8927801002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8936180002",
@@ -1185,12 +1131,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-10",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8936180002?gh_jid=8936180002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8936180002?gh_jid=8936180002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8938458002",
@@ -1203,12 +1149,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-12",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8938458002?gh_jid=8938458002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8938458002?gh_jid=8938458002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8938484002",
@@ -1221,12 +1167,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-12",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8938484002?gh_jid=8938484002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8938484002?gh_jid=8938484002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8938558002",
@@ -1239,12 +1185,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-12",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8938558002?gh_jid=8938558002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8938558002?gh_jid=8938558002",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8938627002",
@@ -1257,12 +1203,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-12",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8938627002?gh_jid=8938627002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8938627002?gh_jid=8938627002",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8943100002",
@@ -1275,12 +1221,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-13",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8943100002?gh_jid=8943100002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8943100002?gh_jid=8943100002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8943123002",
@@ -1293,12 +1239,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-13",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8943123002?gh_jid=8943123002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8943123002?gh_jid=8943123002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8943182002",
@@ -1311,12 +1257,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-13",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8943182002?gh_jid=8943182002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8943182002?gh_jid=8943182002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8944658002",
@@ -1329,12 +1275,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8944658002?gh_jid=8944658002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8944658002?gh_jid=8944658002",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8948514002",
@@ -1347,12 +1293,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8948514002?gh_jid=8948514002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8948514002?gh_jid=8948514002",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8948517002",
@@ -1365,12 +1311,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8948517002?gh_jid=8948517002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8948517002?gh_jid=8948517002",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8948757002",
@@ -1383,12 +1329,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8948757002?gh_jid=8948757002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8948757002?gh_jid=8948757002",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8948773002",
@@ -1401,12 +1347,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8948773002?gh_jid=8948773002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8948773002?gh_jid=8948773002",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8948820002",
@@ -1419,12 +1365,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8948820002?gh_jid=8948820002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8948820002?gh_jid=8948820002",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8948822002",
@@ -1437,12 +1383,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8948822002?gh_jid=8948822002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8948822002?gh_jid=8948822002",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8950102002",
@@ -1455,12 +1401,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8950102002?gh_jid=8950102002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8950102002?gh_jid=8950102002",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8950105002",
@@ -1473,12 +1419,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8950105002?gh_jid=8950105002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8950105002?gh_jid=8950105002",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8952091002",
@@ -1491,12 +1437,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-19",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8952091002?gh_jid=8952091002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8952091002?gh_jid=8952091002",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8952093002",
@@ -1509,12 +1455,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-19",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8952093002?gh_jid=8952093002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8952093002?gh_jid=8952093002",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8952130002",
@@ -1527,12 +1473,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8952130002?gh_jid=8952130002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8952130002?gh_jid=8952130002",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8952244002",
@@ -1545,12 +1491,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-19",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8952244002?gh_jid=8952244002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8952244002?gh_jid=8952244002",
       "first_seen": "2026-11-20T15:23:49Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8957597002",
@@ -1563,12 +1509,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-20",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8957597002?gh_jid=8957597002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8957597002?gh_jid=8957597002",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8957800002",
@@ -1581,12 +1527,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-30",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8957800002?gh_jid=8957800002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8957800002?gh_jid=8957800002",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8965928002",
@@ -1599,12 +1545,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-30",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8965928002?gh_jid=8965928002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8965928002?gh_jid=8965928002",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8965930002",
@@ -1617,12 +1563,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-30",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8965930002?gh_jid=8965930002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8965930002?gh_jid=8965930002",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8965932002",
@@ -1635,12 +1581,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-02",
-      "updated": "2026-12-16",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8965932002?gh_jid=8965932002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8965932002?gh_jid=8965932002",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8965996002",
@@ -1653,12 +1599,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-16",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8965996002?gh_jid=8965996002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8965996002?gh_jid=8965996002",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8966023002",
@@ -1671,12 +1617,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-30",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8966023002?gh_jid=8966023002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8966023002?gh_jid=8966023002",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8966035002",
@@ -1689,12 +1635,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-30",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8966035002?gh_jid=8966035002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8966035002?gh_jid=8966035002",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8966058002",
@@ -1707,12 +1653,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-30",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8966058002?gh_jid=8966058002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8966058002?gh_jid=8966058002",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8966062002",
@@ -1725,12 +1671,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-30",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8966062002?gh_jid=8966062002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8966062002?gh_jid=8966062002",
       "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8966127002",
@@ -1743,12 +1689,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-02",
-      "updated": "2026-12-16",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8966127002?gh_jid=8966127002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8966127002?gh_jid=8966127002",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8967056002",
@@ -1761,12 +1707,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-03",
-      "updated": "2026-12-21",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8967056002?gh_jid=8967056002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8967056002?gh_jid=8967056002",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8971149002",
@@ -1779,12 +1725,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-04",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8971149002?gh_jid=8971149002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8971149002?gh_jid=8971149002",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8971621002",
@@ -1797,12 +1743,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8971621002?gh_jid=8971621002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8971621002?gh_jid=8971621002",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8971624002",
@@ -1815,12 +1761,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-04",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8971624002?gh_jid=8971624002",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8971627002",
@@ -1833,12 +1779,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-07",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8971627002?gh_jid=8971627002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8971627002?gh_jid=8971627002",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8971629002",
@@ -1851,12 +1797,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-03",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8971629002?gh_jid=8971629002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8971629002?gh_jid=8971629002",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8971632002",
@@ -1869,12 +1815,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-03",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8971632002?gh_jid=8971632002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8971632002?gh_jid=8971632002",
       "first_seen": "2026-12-04T14:45:47Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8971712002",
@@ -1887,12 +1833,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8971712002?gh_jid=8971712002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8971712002?gh_jid=8971712002",
       "first_seen": "2026-12-23T13:41:22Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8971779002",
@@ -1905,12 +1851,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-04",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8971779002?gh_jid=8971779002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8971779002?gh_jid=8971779002",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8971781002",
@@ -1923,12 +1869,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-10",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8971781002?gh_jid=8971781002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8971781002?gh_jid=8971781002",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8971800002",
@@ -1941,12 +1887,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-04",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8971800002?gh_jid=8971800002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8971800002?gh_jid=8971800002",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8977408002",
@@ -1959,12 +1905,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-09",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8977408002?gh_jid=8977408002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8977408002?gh_jid=8977408002",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8977410002",
@@ -1977,12 +1923,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-10",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8977410002?gh_jid=8977410002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8977410002?gh_jid=8977410002",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8977479002",
@@ -1995,12 +1941,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-09",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8977479002?gh_jid=8977479002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8977479002?gh_jid=8977479002",
       "first_seen": "2026-12-09T20:50:07Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8977512002",
@@ -2013,12 +1959,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-10",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8977512002?gh_jid=8977512002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8977512002?gh_jid=8977512002",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8979058002",
@@ -2031,12 +1977,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-09",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8979058002?gh_jid=8979058002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8979058002?gh_jid=8979058002",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8979067002",
@@ -2049,12 +1995,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-10",
-      "updated": "2026-12-23",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8979067002?gh_jid=8979067002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8979067002?gh_jid=8979067002",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8979257002",
@@ -2067,12 +2013,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-10",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8979257002?gh_jid=8979257002",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8980082002",
@@ -2085,12 +2031,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8980082002?gh_jid=8980082002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8980082002?gh_jid=8980082002",
       "first_seen": "2026-12-23T13:41:22Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8982324002",
@@ -2103,12 +2049,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8982324002?gh_jid=8982324002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8982324002?gh_jid=8982324002",
       "first_seen": "2026-12-17T12:56:52Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8982327002",
@@ -2121,12 +2067,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8982327002?gh_jid=8982327002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8982327002?gh_jid=8982327002",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8982329002",
@@ -2139,12 +2085,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-11",
-      "updated": "2026-12-21",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8982329002?gh_jid=8982329002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8982329002?gh_jid=8982329002",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8982342002",
@@ -2157,12 +2103,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8982342002?gh_jid=8982342002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8982342002?gh_jid=8982342002",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8982345002",
@@ -2175,12 +2121,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8982345002?gh_jid=8982345002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8982345002?gh_jid=8982345002",
       "first_seen": "2026-12-24T13:46:38Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8982346002",
@@ -2193,12 +2139,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8982346002?gh_jid=8982346002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8982346002?gh_jid=8982346002",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8984324002",
@@ -2211,12 +2157,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8984324002?gh_jid=8984324002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8984324002?gh_jid=8984324002",
       "first_seen": "2026-12-12T22:04:29Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8984326002",
@@ -2229,12 +2175,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-11",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8984326002?gh_jid=8984326002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8984326002?gh_jid=8984326002",
       "first_seen": "2026-12-12T22:04:29Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8984772002",
@@ -2247,12 +2193,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8984772002?gh_jid=8984772002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8984772002?gh_jid=8984772002",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8985681002",
@@ -2265,12 +2211,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8985681002?gh_jid=8985681002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8985681002?gh_jid=8985681002",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8985701002",
@@ -2283,12 +2229,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8985701002?gh_jid=8985701002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8985701002?gh_jid=8985701002",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8985801002",
@@ -2301,12 +2247,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8985801002?gh_jid=8985801002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8985801002?gh_jid=8985801002",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8986952002",
@@ -2319,12 +2265,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002",
       "first_seen": "2026-12-17T12:56:52Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8988738002",
@@ -2337,12 +2283,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8989165002",
@@ -2355,12 +2301,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8989165002?gh_jid=8989165002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8989165002?gh_jid=8989165002",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8989741002",
@@ -2373,12 +2319,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8989741002?gh_jid=8989741002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8989741002?gh_jid=8989741002",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8989760002",
@@ -2391,12 +2337,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8989760002?gh_jid=8989760002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8989760002?gh_jid=8989760002",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8989764002",
@@ -2409,12 +2355,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-17",
-      "updated": "2026-12-18",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8989764002?gh_jid=8989764002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8989764002?gh_jid=8989764002",
       "first_seen": "2026-12-18T12:38:11Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8993190002",
@@ -2427,12 +2373,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8993190002?gh_jid=8993190002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8993190002?gh_jid=8993190002",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8993363002",
@@ -2445,12 +2391,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8993363002?gh_jid=8993363002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8993363002?gh_jid=8993363002",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8993375002",
@@ -2463,12 +2409,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8993375002?gh_jid=8993375002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8993375002?gh_jid=8993375002",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8995065002",
@@ -2481,12 +2427,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8995065002?gh_jid=8995065002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8995065002?gh_jid=8995065002",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8995092002",
@@ -2499,12 +2445,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8995092002?gh_jid=8995092002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8995092002?gh_jid=8995092002",
       "first_seen": "2026-12-28T16:30:19Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8995187002",
@@ -2517,12 +2463,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8995187002?gh_jid=8995187002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8995187002?gh_jid=8995187002",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8995229002",
@@ -2535,12 +2481,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-23",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8995229002?gh_jid=8995229002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8995229002?gh_jid=8995229002",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8995297002",
@@ -2553,12 +2499,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8995297002?gh_jid=8995297002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8995297002?gh_jid=8995297002",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8995335002",
@@ -2571,12 +2517,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8995335002?gh_jid=8995335002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8995335002?gh_jid=8995335002",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8995376002",
@@ -2589,12 +2535,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8995376002?gh_jid=8995376002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8995376002?gh_jid=8995376002",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8995392002",
@@ -2607,12 +2553,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8995392002?gh_jid=8995392002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8995392002?gh_jid=8995392002",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8995781002",
@@ -2625,12 +2571,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002",
       "first_seen": "2026-12-24T13:46:38Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8995808002",
@@ -2643,12 +2589,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002",
       "first_seen": "2026-12-24T13:46:38Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8996593002",
@@ -2661,12 +2607,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8996593002?gh_jid=8996593002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8996593002?gh_jid=8996593002",
       "first_seen": "2026-12-23T13:41:22Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8996620002",
@@ -2679,12 +2625,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8996620002?gh_jid=8996620002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8996620002?gh_jid=8996620002",
       "first_seen": "2026-12-23T13:41:22Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8996621002",
@@ -2697,12 +2643,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8996621002?gh_jid=8996621002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8996621002?gh_jid=8996621002",
       "first_seen": "2026-12-23T13:41:22Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
     },
     {
       "id": "8996624002",
@@ -2715,12 +2661,30 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://app.careerpuck.com/job-board/lyft/job/8996624002?gh_jid=8996624002",
       "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8996624002?gh_jid=8996624002",
       "first_seen": "2026-12-23T13:41:22Z",
-      "last_checked": "2026-12-28T16:30:19Z"
+      "last_checked": "2026-12-29T14:57:27Z"
+    },
+    {
+      "id": "9001162002",
+      "title": "Director, Chief of Staff, Chief People Officer",
+      "company": "Lyft",
+      "location": "San Francisco, CA",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-28",
+      "updated": "2026-12-29",
+      "deadline": "",
+      "source_url": "https://app.careerpuck.com/job-board/lyft/job/9001162002?gh_jid=9001162002",
+      "apply_url": "https://app.careerpuck.com/job-board/lyft/job/9001162002?gh_jid=9001162002",
+      "first_seen": "2026-12-29T14:57:27Z",
+      "last_checked": "2026-12-29T14:57:27Z"
     }
   ],
   "ats": "greenhouse",
