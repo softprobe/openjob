@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-29T14:57:27Z",
+  "generated": "2026-12-30T14:14:20Z",
   "publish": true,
   "companies": 369,
-  "jobs": 31091,
+  "jobs": 30467,
   "before": {
-    "greenhouse": 12208,
-    "moka": 13832,
+    "greenhouse": 12167,
+    "moka": 13686,
     "workable": 7,
-    "ashby": 3492,
-    "lever": 1755
+    "ashby": 3495,
+    "lever": 1736
   },
   "after": {
-    "greenhouse": 12167,
-    "ashby": 3495,
-    "lever": 1736,
-    "moka": 13686,
+    "greenhouse": 12157,
+    "ashby": 3500,
+    "lever": 1739,
+    "moka": 13064,
     "workable": 7
   },
   "dropped": [],
@@ -83,8 +83,18 @@
     },
     {
       "ats": "greenhouse",
+      "board": "prophero",
+      "slug": "prophero"
+    },
+    {
+      "ats": "greenhouse",
       "board": "safariai",
       "slug": "safari-ai"
+    },
+    {
+      "ats": "greenhouse",
+      "board": "tribalscale",
+      "slug": "tribalscale"
     },
     {
       "ats": "greenhouse",

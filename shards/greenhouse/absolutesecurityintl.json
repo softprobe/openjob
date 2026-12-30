@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-29T14:57:27Z",
+  "checked_at": "2026-12-30T14:14:20Z",
   "failed_at": null,
-  "etag": "W/\"fe1086b9a82c6950a6ddcab97f867465\"",
+  "etag": "W/\"a6aeb111c5f040379df6a55695bc271a\"",
   "jobs": [
     {
       "id": "4287921009",
@@ -15,12 +15,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-06-16",
-      "updated": "2026-11-02",
+      "updated": "2026-12-29",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4287921009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4287921009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4287971009",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4287971009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4287971009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4288948009",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4288948009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4288948009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4290508009",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4290508009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4290508009",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4322286009",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4322286009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4322286009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4322309009",
@@ -110,7 +110,43 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4322309009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4322309009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
+    },
+    {
+      "id": "4393742009",
+      "title": "Armed Security Guard - South Gate",
+      "company": "Absolute International Security",
+      "location": "Southern California (Field Operations)",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "PART_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-09-02",
+      "updated": "2026-12-29",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4393742009",
+      "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4393742009",
+      "first_seen": "2026-12-30T14:14:20Z",
+      "last_checked": "2026-12-30T14:14:20Z"
+    },
+    {
+      "id": "4396573009",
+      "title": "Armed Security Guard - Alhambra",
+      "company": "Absolute International Security",
+      "location": "Southern California (Field Operations)",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "PART_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-09-04",
+      "updated": "2026-12-29",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4396573009",
+      "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4396573009",
+      "first_seen": "2026-12-30T14:14:20Z",
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4434564009",
@@ -128,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4434564009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4434564009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4434566009",
@@ -146,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4434566009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4434566009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4450124009",
@@ -164,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4450124009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4450124009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4450899009",
@@ -182,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4450899009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4450899009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4458528009",
@@ -200,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4458528009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4458528009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4458608009",
@@ -218,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4458608009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4458608009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4459833009",
@@ -236,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4459833009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4459833009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4468417009",
@@ -254,7 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4468417009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4468417009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4469361009",
@@ -272,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4469361009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4469361009",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4469372009",
@@ -290,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4469372009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4469372009",
       "first_seen": "2026-12-22T13:55:35Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4471488009",
@@ -308,7 +344,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4471488009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4471488009",
       "first_seen": "2026-12-29T14:57:27Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4512522009",
@@ -326,7 +362,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4512522009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4512522009",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4521631009",
@@ -344,7 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4521631009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4521631009",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4522235009",
@@ -362,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4522235009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4522235009",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4522669009",
@@ -380,25 +416,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4522669009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4522669009",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-29T14:57:27Z"
-    },
-    {
-      "id": "4526855009",
-      "title": "Unarmed Security Guard Vehicle Patrol - Mecca",
-      "company": "Absolute International Security",
-      "location": "Southern California (Field Operations)",
-      "remote": "unspecified",
-      "department": "",
-      "employment_type": "FULL_TIME",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-30",
-      "updated": "2026-11-30",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4526855009",
-      "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4526855009",
-      "first_seen": "2026-12-02T02:16:13Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4554862009",
@@ -416,7 +434,7 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4554862009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4554862009",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
     },
     {
       "id": "4570761009",
@@ -434,7 +452,25 @@
       "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4570761009",
       "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4570761009",
       "first_seen": "2026-12-29T14:57:27Z",
-      "last_checked": "2026-12-29T14:57:27Z"
+      "last_checked": "2026-12-30T14:14:20Z"
+    },
+    {
+      "id": "4571732009",
+      "title": "Armed Security Guard - Los Angeles",
+      "company": "Absolute International Security",
+      "location": "Southern California (Field Operations)",
+      "remote": "unspecified",
+      "department": "",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-29",
+      "updated": "2026-12-29",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4571732009",
+      "apply_url": "https://job-boards.greenhouse.io/absolutesecurityintl/jobs/4571732009",
+      "first_seen": "2026-12-30T14:14:20Z",
+      "last_checked": "2026-12-30T14:14:20Z"
     }
   ],
   "ats": "greenhouse",
