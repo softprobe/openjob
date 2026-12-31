@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-30T14:14:20Z",
+  "generated": "2026-12-31T14:27:11Z",
   "publish": true,
   "companies": 369,
-  "jobs": 30467,
+  "jobs": 30356,
   "before": {
-    "greenhouse": 12167,
-    "moka": 13686,
+    "greenhouse": 12157,
+    "moka": 13064,
     "workable": 7,
-    "ashby": 3495,
-    "lever": 1736
+    "ashby": 3500,
+    "lever": 1739
   },
   "after": {
-    "greenhouse": 12157,
-    "ashby": 3500,
-    "lever": 1739,
-    "moka": 13064,
+    "greenhouse": 12094,
+    "ashby": 3498,
+    "lever": 1737,
+    "moka": 13020,
     "workable": 7
   },
   "dropped": [],
@@ -70,6 +70,11 @@
       "ats": "moka",
       "board": "amec",
       "slug": "amec"
+    },
+    {
+      "ats": "lever",
+      "board": "bluecatnetworks",
+      "slug": "bluecat"
     },
     {
       "ats": "ashby",

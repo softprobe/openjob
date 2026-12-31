@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-30T14:14:20Z",
+  "checked_at": "2026-12-31T14:27:11Z",
   "failed_at": null,
-  "etag": "W/\"e7bac7553643a1e0682f7238c0f2a34a\"",
+  "etag": "W/\"cc63db964215b66600e4c93dd69b3fd0\"",
   "jobs": [
     {
       "id": "7921523",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/7921523",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/7921523",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "7921645",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/7921645",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/7921645",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8105952",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8105952",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8105952",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8106006",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8106006",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8106006",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8107460",
@@ -92,7 +92,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8107460",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8107460",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8142161",
@@ -110,7 +110,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8142161",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8142161",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8142616",
@@ -123,12 +123,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-03",
-      "updated": "2026-12-04",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8142616",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8142616",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8155077",
@@ -146,7 +146,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8155077",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8155077",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8198112",
@@ -164,7 +164,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8198112",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8198112",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8198114",
@@ -182,7 +182,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8198114",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8198114",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8202652",
@@ -200,7 +200,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8202652",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8202652",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8202797",
@@ -218,7 +218,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8202797",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8202797",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8220545",
@@ -236,7 +236,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8220545",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8220545",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8223520",
@@ -254,7 +254,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8223520",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8223520",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8239648",
@@ -272,7 +272,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8239648",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8239648",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8247430",
@@ -290,7 +290,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8247430",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8247430",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8248113",
@@ -308,7 +308,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8248113",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8248113",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8248212",
@@ -326,7 +326,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8248212",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8248212",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8259822",
@@ -339,12 +339,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-24",
-      "updated": "2026-11-24",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8259822",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8259822",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8278949",
@@ -357,12 +357,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-11-03",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8278949",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8278949",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8287978",
@@ -380,7 +380,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8287978",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8287978",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8287979",
@@ -398,7 +398,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8287979",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8287979",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8287980",
@@ -416,7 +416,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8287980",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8287980",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8301275",
@@ -429,12 +429,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-11-11",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8301275",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8301275",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8303335",
@@ -452,7 +452,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8303335",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8303335",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8303336",
@@ -470,7 +470,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8303336",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8303336",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8304171",
@@ -488,7 +488,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304171",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304171",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8304172",
@@ -506,7 +506,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304172",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304172",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8304391",
@@ -524,7 +524,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304391",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304391",
       "first_seen": "2026-12-08T18:16:14Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8304489",
@@ -542,7 +542,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304489",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304489",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8304499",
@@ -560,7 +560,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304499",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8304499",
       "first_seen": "2026-12-07T19:10:12Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315175",
@@ -573,12 +573,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-11-03",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315175",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315175",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315181",
@@ -591,12 +591,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-11-03",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315181",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315181",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315185",
@@ -609,12 +609,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-11-03",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315185",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315185",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315189",
@@ -627,12 +627,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-11-03",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315189",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315189",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315191",
@@ -645,12 +645,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-11-03",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315191",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315191",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315192",
@@ -663,12 +663,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-11-03",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315192",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315192",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315195",
@@ -681,12 +681,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-11-03",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315195",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315195",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315197",
@@ -699,12 +699,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-11-03",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315197",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315197",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315198",
@@ -717,12 +717,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-10-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315198",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315198",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315203",
@@ -735,12 +735,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-10-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315203",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315203",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315204",
@@ -753,12 +753,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-10-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315204",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315204",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315221",
@@ -771,12 +771,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-10-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315221",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315221",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315278",
@@ -789,12 +789,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-10-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315278",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315278",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315350",
@@ -807,12 +807,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-10-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315350",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315350",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8315412",
@@ -825,12 +825,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-10-22",
-      "updated": "2026-10-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315412",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315412",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8324476",
@@ -848,7 +848,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8324482",
@@ -866,7 +866,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8324517",
@@ -884,7 +884,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8324517",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8324517",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8325999",
@@ -902,7 +902,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8325999",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8325999",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8328169",
@@ -915,12 +915,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-16",
-      "updated": "2026-11-16",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8328169",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8328169",
       "first_seen": "2026-11-17T11:59:50Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8334922",
@@ -938,7 +938,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8334922",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8334922",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8337384",
@@ -956,7 +956,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8337384",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8337384",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8351060",
@@ -969,12 +969,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-03",
-      "updated": "2026-12-04",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8351060",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8351060",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8351300",
@@ -992,7 +992,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8351300",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8351300",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8356685",
@@ -1010,7 +1010,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8356685",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8356685",
       "first_seen": "2026-12-05T15:33:19Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8360088",
@@ -1028,7 +1028,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360088",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360088",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8360089",
@@ -1046,7 +1046,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360089",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360089",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8360414",
@@ -1064,7 +1064,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360414",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360414",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8360433",
@@ -1082,7 +1082,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360433",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360433",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8386192",
@@ -1100,7 +1100,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8386192",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8386192",
       "first_seen": "2026-11-21T14:37:10Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8394825",
@@ -1113,12 +1113,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8394825",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8394825",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8394830",
@@ -1131,12 +1131,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8394830",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8394830",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8395579",
@@ -1149,12 +1149,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395579",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395579",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8395586",
@@ -1167,12 +1167,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395586",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395586",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8395587",
@@ -1185,12 +1185,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395587",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395587",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8395599",
@@ -1203,12 +1203,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395599",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395599",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8395602",
@@ -1221,12 +1221,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395602",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395602",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8395611",
@@ -1239,12 +1239,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395611",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395611",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8395632",
@@ -1257,12 +1257,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395632",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395632",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8395633",
@@ -1275,12 +1275,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395633",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395633",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8395637",
@@ -1293,12 +1293,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395637",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395637",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8395642",
@@ -1311,12 +1311,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395642",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395642",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8395647",
@@ -1329,12 +1329,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395647",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395647",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8395653",
@@ -1347,12 +1347,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395653",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395653",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8395665",
@@ -1365,12 +1365,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395665",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395665",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8396187",
@@ -1388,7 +1388,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396187",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396187",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8396509",
@@ -1401,12 +1401,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396509",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396509",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8396525",
@@ -1419,12 +1419,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396525",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396525",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8396542",
@@ -1437,12 +1437,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-18",
-      "updated": "2026-11-30",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396542",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396542",
       "first_seen": "2026-11-19T15:42:04Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8396578",
@@ -1455,12 +1455,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-11-17",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396578",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396578",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8396589",
@@ -1473,12 +1473,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-11-17",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396589",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396589",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8396595",
@@ -1491,12 +1491,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-11-17",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396595",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396595",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8396601",
@@ -1509,12 +1509,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-11-17",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396601",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396601",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8396602",
@@ -1527,12 +1527,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-11-17",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396602",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396602",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8396608",
@@ -1545,12 +1545,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-11-17",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396608",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396608",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8396611",
@@ -1563,12 +1563,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-17",
-      "updated": "2026-11-17",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396611",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396611",
       "first_seen": "2026-11-18T15:36:26Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8402874",
@@ -1581,30 +1581,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8402874",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8402874",
       "first_seen": "2026-11-25T17:09:22Z",
-      "last_checked": "2026-12-30T14:14:20Z"
-    },
-    {
-      "id": "8407583",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "location": "Remote US",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-11-30",
-      "updated": "2026-12-15",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8407583",
-      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8407583",
-      "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8417059",
@@ -1617,12 +1599,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417059",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417059",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8417069",
@@ -1635,12 +1617,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417069",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417069",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8417072",
@@ -1653,12 +1635,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-12-07",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417072",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417072",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8417078",
@@ -1671,12 +1653,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417078",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417078",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8417086",
@@ -1689,12 +1671,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417086",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417086",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8417089",
@@ -1707,12 +1689,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-12-07",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417089",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417089",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8417094",
@@ -1725,12 +1707,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417094",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417094",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8417097",
@@ -1743,174 +1725,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-11-25",
-      "updated": "2026-11-25",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417097",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417097",
       "first_seen": "2026-11-26T16:50:55Z",
-      "last_checked": "2026-12-30T14:14:20Z"
-    },
-    {
-      "id": "8436218",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "location": "Remote UK",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-02",
-      "updated": "2026-12-15",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436218",
-      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436218",
-      "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
-    },
-    {
-      "id": "8436219",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "location": "Remote France",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-02",
-      "updated": "2026-12-15",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436219",
-      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436219",
-      "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
-    },
-    {
-      "id": "8436224",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "location": "Remote Germany",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-02",
-      "updated": "2026-12-15",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436224",
-      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436224",
-      "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
-    },
-    {
-      "id": "8436229",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "location": "Remote Netherlands",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-02",
-      "updated": "2026-12-15",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436229",
-      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436229",
-      "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
-    },
-    {
-      "id": "8436231",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "location": "Remote Spain",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-02",
-      "updated": "2026-12-15",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436231",
-      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436231",
-      "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
-    },
-    {
-      "id": "8436250",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "location": "Remote Sweden",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-02",
-      "updated": "2026-12-15",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436250",
-      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436250",
-      "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
-    },
-    {
-      "id": "8436253",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "location": "Remote Finland",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-02",
-      "updated": "2026-12-15",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436253",
-      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436253",
-      "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
-    },
-    {
-      "id": "8436258",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "location": "Remote Belgium",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-02",
-      "updated": "2026-12-15",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436258",
-      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436258",
-      "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
-    },
-    {
-      "id": "8436311",
-      "title": "Staff Security Vulnerability Management Engineer",
-      "company": "Mozilla",
-      "location": "Remote Canada",
-      "remote": "remote",
-      "department": "",
-      "employment_type": "",
-      "salary_text": "",
-      "salary_source": "",
-      "posted": "2026-12-02",
-      "updated": "2026-12-15",
-      "deadline": "",
-      "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436311",
-      "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436311",
-      "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8462997",
@@ -1928,7 +1748,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8462997",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8462997",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8468972",
@@ -1941,12 +1761,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8468972",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8468972",
       "first_seen": "2026-12-15T01:31:10Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8471779",
@@ -1964,7 +1784,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8471779",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8471779",
       "first_seen": "2026-12-10T22:33:54Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8473186",
@@ -1982,7 +1802,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8473186",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8473186",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8487415",
@@ -2000,7 +1820,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8487415",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8487415",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8487421",
@@ -2018,7 +1838,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8487421",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8487421",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8490049",
@@ -2031,12 +1851,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490049",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490049",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8490052",
@@ -2049,12 +1869,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490052",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490052",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8490054",
@@ -2067,12 +1887,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490054",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490054",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8490056",
@@ -2085,12 +1905,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490056",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490056",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8490057",
@@ -2103,12 +1923,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490057",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490057",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8490059",
@@ -2121,12 +1941,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490059",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490059",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8490062",
@@ -2139,12 +1959,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490062",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490062",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8490136",
@@ -2157,12 +1977,12 @@
       "salary_text": "",
       "salary_source": "",
       "posted": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-31",
       "deadline": "",
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490136",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490136",
       "first_seen": "2026-12-16T02:16:34Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8498414",
@@ -2180,7 +2000,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8498414",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8498414",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8498417",
@@ -2198,7 +2018,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8498417",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8498417",
       "first_seen": "2026-12-19T11:58:02Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8502645",
@@ -2216,7 +2036,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502645",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502645",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8502647",
@@ -2234,7 +2054,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502647",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502647",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8502648",
@@ -2252,7 +2072,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502648",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502648",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8502649",
@@ -2270,7 +2090,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502649",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502649",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8502650",
@@ -2288,7 +2108,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502650",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502650",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8502653",
@@ -2306,7 +2126,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502653",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502653",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8502654",
@@ -2324,7 +2144,7 @@
       "source_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502654",
       "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502654",
       "first_seen": "2026-12-21T15:06:09Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     }
   ],
   "ats": "greenhouse",

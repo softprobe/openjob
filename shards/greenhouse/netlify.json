@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-30T14:14:20Z",
+  "checked_at": "2026-12-31T14:27:11Z",
   "failed_at": null,
-  "etag": "W/\"70343a578e37310e4e61d8804562fbe3\"",
+  "etag": "W/\"b5effe9af3147dbbd6912268de2650d1\"",
   "jobs": [
     {
       "id": "4224129002",
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/netlify/jobs/4224129002",
       "apply_url": "https://job-boards.greenhouse.io/netlify/jobs/4224129002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
     },
     {
       "id": "8859322002",
@@ -38,7 +38,25 @@
       "source_url": "https://job-boards.greenhouse.io/netlify/jobs/8859322002",
       "apply_url": "https://job-boards.greenhouse.io/netlify/jobs/8859322002",
       "first_seen": "2026-11-15T07:11:53Z",
-      "last_checked": "2026-12-30T14:14:20Z"
+      "last_checked": "2026-12-31T14:27:11Z"
+    },
+    {
+      "id": "8982721002",
+      "title": "Principal Corporate Counsel",
+      "company": "Netlify",
+      "location": "Remote",
+      "remote": "remote",
+      "department": "",
+      "employment_type": "",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-30",
+      "updated": "2026-12-30",
+      "deadline": "",
+      "source_url": "https://job-boards.greenhouse.io/netlify/jobs/8982721002",
+      "apply_url": "https://job-boards.greenhouse.io/netlify/jobs/8982721002",
+      "first_seen": "2026-12-31T14:27:11Z",
+      "last_checked": "2026-12-31T14:27:11Z"
     }
   ],
   "ats": "greenhouse",
