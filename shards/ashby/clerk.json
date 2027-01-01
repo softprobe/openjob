@@ -1,9 +1,27 @@
 {
   "status": "ok",
-  "checked_at": "2026-12-31T14:27:11Z",
+  "checked_at": "2027-01-01T14:54:11Z",
   "failed_at": null,
-  "etag": "W/\"job-board:fab0f874d26131bb9886110f8d38b4e5c9358d66496a4a55d88c0f50ce1e229d\"",
+  "etag": "W/\"job-board:6b3b784ff3c685fe23f07a3e135b4e3a5f921269fca211f856cb2b0c1b623199\"",
   "jobs": [
+    {
+      "id": "dd942c5a-e3f6-44c7-b0a6-454c85cdbb99",
+      "title": "Account Executive",
+      "company": "Clerk",
+      "location": "Remote or In-Office in San Francisco",
+      "remote": "remote",
+      "department": "Sales",
+      "employment_type": "FULL_TIME",
+      "salary_text": "",
+      "salary_source": "",
+      "posted": "2026-12-31",
+      "updated": "",
+      "deadline": "",
+      "source_url": "https://jobs.ashbyhq.com/Clerk/dd942c5a-e3f6-44c7-b0a6-454c85cdbb99",
+      "apply_url": "https://jobs.ashbyhq.com/Clerk/dd942c5a-e3f6-44c7-b0a6-454c85cdbb99/application",
+      "first_seen": "2027-01-01T14:54:11Z",
+      "last_checked": "2027-01-01T14:54:11Z"
+    },
     {
       "id": "ed66dfef-9fd9-4f8d-9f28-1eb89788d033",
       "title": "Developer Success Engineer",
@@ -20,7 +38,7 @@
       "source_url": "https://jobs.ashbyhq.com/Clerk/ed66dfef-9fd9-4f8d-9f28-1eb89788d033",
       "apply_url": "https://jobs.ashbyhq.com/Clerk/ed66dfef-9fd9-4f8d-9f28-1eb89788d033/application",
       "first_seen": "2026-12-11T23:23:09Z",
-      "last_checked": "2026-12-31T14:27:11Z"
+      "last_checked": "2027-01-01T14:54:11Z"
     }
   ],
   "ats": "ashby",

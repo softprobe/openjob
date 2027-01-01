@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-31T14:27:11Z",
+  "generated": "2027-01-01T14:54:11Z",
   "publish": true,
   "companies": 369,
-  "jobs": 30356,
+  "jobs": 30094,
   "before": {
-    "greenhouse": 12157,
-    "moka": 13064,
-    "workable": 7,
-    "ashby": 3500,
-    "lever": 1739
+    "greenhouse": 12089,
+    "moka": 13020,
+    "lever": 1737,
+    "ashby": 3498,
+    "workable": 7
   },
   "after": {
-    "greenhouse": 12094,
-    "ashby": 3498,
-    "lever": 1737,
-    "moka": 13020,
+    "greenhouse": 12074,
+    "ashby": 3496,
+    "lever": 1725,
+    "moka": 12792,
     "workable": 7
   },
   "dropped": [],
@@ -46,8 +46,18 @@
     },
     {
       "ats": "greenhouse",
+      "board": "prophero",
+      "slug": "prophero"
+    },
+    {
+      "ats": "greenhouse",
       "board": "safariai",
       "slug": "safari-ai"
+    },
+    {
+      "ats": "greenhouse",
+      "board": "tribalscale",
+      "slug": "tribalscale"
     },
     {
       "ats": "greenhouse",
@@ -72,11 +82,6 @@
       "slug": "amec"
     },
     {
-      "ats": "lever",
-      "board": "bluecatnetworks",
-      "slug": "bluecat"
-    },
-    {
       "ats": "ashby",
       "board": "cursor",
       "slug": "cursor"
@@ -85,6 +90,11 @@
       "ats": "greenhouse",
       "board": "liberate",
       "slug": "liberate"
+    },
+    {
+      "ats": "lever",
+      "board": "palantir",
+      "slug": "palantir"
     },
     {
       "ats": "greenhouse",
