@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "checked_at": "2027-01-01T14:54:11Z",
+  "checked_at": "2027-01-02T13:37:06Z",
   "failed_at": null,
   "etag": "W/\"45c3a1933c1a936881d3d810f5312035\"",
   "jobs": [
@@ -20,7 +20,7 @@
       "source_url": "https://job-boards.greenhouse.io/consumerreports/jobs/5113268007",
       "apply_url": "https://job-boards.greenhouse.io/consumerreports/jobs/5113268007",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2027-01-01T14:54:11Z"
+      "last_checked": "2027-01-02T13:37:06Z"
     },
     {
       "id": "5125371007",
@@ -38,7 +38,7 @@
       "source_url": "https://job-boards.greenhouse.io/consumerreports/jobs/5125371007",
       "apply_url": "https://job-boards.greenhouse.io/consumerreports/jobs/5125371007",
       "first_seen": "2026-11-15T13:53:32Z",
-      "last_checked": "2027-01-01T14:54:11Z"
+      "last_checked": "2027-01-02T13:37:06Z"
     },
     {
       "id": "5306876007",
@@ -56,7 +56,7 @@
       "source_url": "https://job-boards.greenhouse.io/consumerreports/jobs/5306876007",
       "apply_url": "https://job-boards.greenhouse.io/consumerreports/jobs/5306876007",
       "first_seen": "2026-12-03T07:08:55Z",
-      "last_checked": "2027-01-01T14:54:11Z"
+      "last_checked": "2027-01-02T13:37:06Z"
     },
     {
       "id": "5324898007",
@@ -74,7 +74,7 @@
       "source_url": "https://job-boards.greenhouse.io/consumerreports/jobs/5324898007",
       "apply_url": "https://job-boards.greenhouse.io/consumerreports/jobs/5324898007",
       "first_seen": "2026-12-30T14:14:20Z",
-      "last_checked": "2027-01-01T14:54:11Z"
+      "last_checked": "2027-01-02T13:37:06Z"
     }
   ],
   "ats": "greenhouse",
